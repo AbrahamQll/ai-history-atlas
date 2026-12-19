@@ -1,68 +1,1370 @@
 [
-  { "id": "homer-iliad", "yearStart": -750, "era": "antiquity", "region": "Ionia / Greece", "figure": "Homer", "initials": "HM", "lineages": ["automata"], "coords": [38.42, 27.14], "primarySourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D18", "citation": "Homer, Iliad, Book 18 (c. 8th c. BCE)" },
-  { "id": "panini-ashtadhyayi", "yearStart": -450, "era": "antiquity", "region": "Gandhāra (South Asia)", "figure": "Pāṇini", "initials": "PṆ", "lineages": ["linguistics", "formal-logic"], "coords": [33.75, 72.83], "primarySourceUrl": "https://doi.org/10.1145/363162.363165", "citation": "Ingerman, P. Z. (1967), Comm. ACM 10(3), p. 137" },
-  { "id": "mohism-logic", "yearStart": -400, "era": "antiquity", "region": "China", "figure": "Mozi & Later Mohists", "initials": "MZ", "lineages": ["formal-logic", "linguistics"], "coords": [35.41, 116.59], "primarySourceUrl": "https://plato.stanford.edu/entries/mohism/", "citation": "Mozi / Later Mohist Canons (c. 5th–3rd c. BCE)" },
-  { "id": "aristotle-politics", "yearStart": -350, "era": "antiquity", "region": "Athens, Greece", "figure": "Aristotle", "initials": "AR", "lineages": ["automata", "control"], "coords": [37.98, 23.73], "primarySourceUrl": "https://classics.mit.edu/Aristotle/politics.1.one.html", "citation": "Aristotle, Politics I.4 (1253b33–1254a1)" },
-  { "id": "aristotle-prior-analytics", "yearStart": -350, "era": "antiquity", "region": "Athens, Greece", "figure": "Aristotle", "initials": "AR", "lineages": ["formal-logic"], "coords": [37.98, 23.73], "primarySourceUrl": "https://classics.mit.edu/Aristotle/prior.html", "citation": "Aristotle, Prior Analytics (Organon)" },
-  { "id": "liezi-yan-shi", "yearStart": -300, "era": "antiquity", "region": "China", "figure": "Liezi / Yan Shi", "initials": "YS", "lineages": ["automata"], "coords": [34.62, 112.45], "primarySourceUrl": "https://plato.stanford.edu/entries/chinese-philosophy/", "citation": "Liezi, Ch. 5 (Tang Wen), ed. Zhang Zhan (4th c. CE)" },
-  { "id": "antikythera-mechanism", "yearStart": -100, "era": "antiquity", "region": "Aegean / Greece", "figure": "Hellenistic Engineers", "initials": "AK", "lineages": ["computation", "automata"], "coords": [35.87, 23.31], "primarySourceUrl": "https://www.antikythera-mechanism.gr/", "citation": "Antikythera Mechanism Research Project, Nature (Nov 2006)" },
-  { "id": "hero-alexandria", "yearStart": 60, "era": "antiquity", "region": "Alexandria, Egypt", "figure": "Hero of Alexandria", "initials": "HA", "lineages": ["automata", "control"], "coords": [31.20, 29.92], "primarySourceUrl": "https://plato.stanford.edu/entries/computing-history/", "citation": "Hero of Alexandria, Pneumatica & Automata (c. 1st c. CE)" },
-  { "id": "nyaya-sutras", "yearStart": 150, "era": "antiquity", "region": "India", "figure": "Akṣapāda Gautama", "initials": "AG", "lineages": ["formal-logic", "linguistics"], "coords": [25.60, 85.14], "primarySourceUrl": "https://plato.stanford.edu/entries/epistemology-india/", "citation": "Nyāya Sūtras (c. 2nd c. CE)" },
-  { "id": "talmud-sanhedrin", "yearStart": 500, "era": "medieval", "region": "Mesopotamia", "figure": "Rava & Rabbi Zeira", "initials": "RZ", "lineages": ["linguistics", "automata"], "coords": [33.09, 44.52], "primarySourceUrl": "https://www.sefaria.org/Sanhedrin.65b", "citation": "Babylonian Talmud, Sanhedrin 65b" },
-  { "id": "al-khwarizmi", "yearStart": 820, "era": "medieval", "region": "Baghdad (House of Wisdom)", "figure": "al-Khwārizmī", "initials": "AK", "lineages": ["formal-logic", "computation"], "coords": [33.31, 44.37], "primarySourceUrl": "https://plato.stanford.edu/entries/al-khwarizmi/", "citation": "Kitāb al-Jabr & Algoritmi de numero Indorum (c. 820 CE)" },
-  { "id": "banu-musa", "yearStart": 850, "era": "medieval", "region": "Baghdad", "figure": "Banū Mūsā Brothers", "initials": "BM", "lineages": ["automata", "control"], "coords": [33.35, 44.42], "primarySourceUrl": "https://doi.org/10.1007/978-94-009-9786-8", "citation": "Kitāb al-Ḥiyal, trans. D. R. Hill (1979)" },
-  { "id": "al-jazari-1206", "yearStart": 1206, "era": "medieval", "region": "Diyarbakır (Artuqid)", "figure": "Ismāʿīl al-Jazarī", "initials": "IJ", "lineages": ["automata", "control"], "coords": [37.91, 40.23], "primarySourceUrl": "https://doi.org/10.1007/978-94-010-2573-7", "citation": "Kitāb fī maʿrifat al-ḥiyal al-handasiyya (1206), trans. Hill (1974)" },
-  { "id": "ramon-llull-1308", "yearStart": 1308, "era": "medieval", "region": "Mallorca, Catalonia", "figure": "Ramon Llull", "initials": "RL", "lineages": ["formal-logic", "computation"], "coords": [39.57, 2.65], "primarySourceUrl": "https://plato.stanford.edu/entries/llull/", "citation": "Ars generalis ultima (1305–1308) & Ars brevis (1308)" },
-  { "id": "descartes-1637", "yearStart": 1637, "era": "early-modern", "region": "Leiden / Paris", "figure": "René Descartes", "initials": "RD", "lineages": ["automata", "linguistics"], "coords": [48.86, 2.35], "primarySourceUrl": "https://www.gutenberg.org/ebooks/59", "citation": "Discourse on the Method, Part V (1637; AT VI 56–60)" },
-  { "id": "pascaline-1642", "yearStart": 1642, "era": "early-modern", "region": "Rouen / Paris, France", "figure": "Blaise Pascal", "initials": "BP", "lineages": ["computation", "automata"], "coords": [49.44, 1.10], "primarySourceUrl": "https://plato.stanford.edu/entries/computing-history/", "citation": "Pascaline mechanical calculator (1642)" },
-  { "id": "hobbes-1651", "yearStart": 1651, "era": "early-modern", "region": "London / Paris", "figure": "Thomas Hobbes", "initials": "TH", "lineages": ["formal-logic", "computation"], "coords": [51.51, -0.13], "primarySourceUrl": "https://en.wikisource.org/wiki/Leviathan/The_First_Part#Chapter_V", "citation": "Leviathan, Part I, Ch. 5 (1651)" },
-  { "id": "leibniz-1666", "yearStart": 1666, "era": "early-modern", "region": "Leipzig / Hanover", "figure": "G. W. Leibniz", "initials": "GL", "lineages": ["formal-logic", "computation"], "coords": [52.37, 9.73], "primarySourceUrl": "https://plato.stanford.edu/entries/leibniz/", "citation": "De Arte Combinatoria (1666); Calculus Ratiocinator" },
-  { "id": "leibniz-mill-1714", "yearStart": 1714, "era": "early-modern", "region": "Vienna / Hanover", "figure": "G. W. Leibniz", "initials": "GL", "lineages": ["formal-logic", "automata"], "coords": [48.21, 16.37], "primarySourceUrl": "https://plato.stanford.edu/entries/leibniz/", "citation": "Monadology, §17 (1714)" },
-  { "id": "bayes-1763", "yearStart": 1763, "era": "early-modern", "region": "London, UK", "figure": "Thomas Bayes", "initials": "TB", "lineages": ["info-theory", "formal-logic"], "coords": [51.51, -0.10], "primarySourceUrl": "https://plato.stanford.edu/entries/bayes-theorem/", "citation": "Philosophical Transactions of the Royal Society (1763)", "formula": "P(H \\mid D) = \\frac{P(D \\mid H)\\, P(H)}{P(D)}" },
-  { "id": "jacquard-loom-1804", "yearStart": 1804, "era": "early-modern", "region": "Lyon, France", "figure": "J. M. Jacquard", "initials": "JJ", "lineages": ["computation", "automata"], "coords": [45.76, 4.83], "primarySourceUrl": "https://plato.stanford.edu/entries/computing-history/", "citation": "Jacquard punched-card loom (1804)" },
-  { "id": "babbage-analytical", "yearStart": 1837, "era": "early-modern", "region": "London, UK", "figure": "Charles Babbage", "initials": "CB", "lineages": ["computation", "automata"], "coords": [51.51, -0.14], "primarySourceUrl": "https://www.fourmilab.ch/babbage/", "citation": "Analytical Engine designs (1830s)" },
-  { "id": "lovelace-1843", "yearStart": 1843, "era": "early-modern", "region": "London, UK", "figure": "Ada Lovelace", "initials": "AL", "lineages": ["computation", "linguistics"], "coords": [51.51, -0.14], "primarySourceUrl": "https://www.fourmilab.ch/babbage/sketch.html", "citation": "Taylor's Scientific Memoirs, Vol. 3, pp. 666–731 (1843)" },
-  { "id": "boole-1854", "yearStart": 1854, "era": "early-modern", "region": "Cork, Ireland", "figure": "George Boole", "initials": "GB", "lineages": ["formal-logic", "computation"], "coords": [51.90, -8.47], "primarySourceUrl": "https://plato.stanford.edu/entries/boole/", "citation": "The Mathematical Analysis of Logic (1847); Laws of Thought (1854)", "formula": "x^2 = x, \\quad A \\land B = A \\cdot B" },
-  { "id": "frege-1879", "yearStart": 1879, "era": "early-modern", "region": "Jena, Germany", "figure": "Gottlob Frege", "initials": "GF", "lineages": ["formal-logic", "linguistics"], "coords": [50.93, 11.59], "primarySourceUrl": "https://plato.stanford.edu/entries/frege/", "citation": "Begriffsschrift (1879)", "formula": "\\forall x\\,(Human(x) \\rightarrow Mortal(x))" },
-  { "id": "godel-1931", "yearStart": 1931, "era": "foundations", "region": "Vienna, Austria", "figure": "Kurt Gödel", "initials": "KG", "lineages": ["formal-logic"], "coords": [48.21, 16.37], "primarySourceUrl": "https://plato.stanford.edu/entries/goedel-incompleteness/", "citation": "Monatshefte für Mathematik und Physik (1931)" },
-  { "id": "church-1936", "yearStart": 1936, "era": "foundations", "region": "Princeton, NJ, USA", "figure": "Alonzo Church", "initials": "AC", "lineages": ["formal-logic", "computation"], "coords": [40.35, -74.66], "primarySourceUrl": "https://plato.stanford.edu/entries/lambda-calculus/", "citation": "American Journal of Mathematics (1936)", "formula": "(\\lambda x.\\, M)\\, N \\;\\rightarrow_\\beta\\; M[x := N]" },
-  { "id": "turing-1936", "yearStart": 1936, "era": "foundations", "region": "Cambridge, UK", "figure": "Alan M. Turing", "initials": "AT", "lineages": ["computation", "formal-logic"], "coords": [52.21, 0.12], "primarySourceUrl": "https://doi.org/10.1112/plms/s2-42.1.230", "citation": "Proc. LMS, s2-42(1), pp. 230–265 (1936/1937)" },
-  { "id": "shannon-1937", "yearStart": 1937, "era": "foundations", "region": "MIT, Cambridge, MA", "figure": "Claude Shannon", "initials": "CS", "lineages": ["computation", "info-theory"], "coords": [42.36, -71.09], "primarySourceUrl": "https://dspace.mit.edu/handle/1721.1/11173", "citation": "MIT Thesis (1937); Trans. AIEE 57, pp. 713–723 (1938)" },
-  { "id": "mcculloch-pitts-1943", "yearStart": 1943, "era": "foundations", "region": "Chicago, IL, USA", "figure": "McCulloch & Pitts", "initials": "MP", "lineages": ["neural", "formal-logic"], "coords": [41.79, -87.60], "primarySourceUrl": "https://www.cs.cmu.edu/~cdm/resources/McCullochPitts1943.pdf", "citation": "Bull. Math. Biophysics 5, pp. 115–133 (1943)", "formula": "y = \\mathbf{1}\\!\\left[\\left(\\sum x_i^{\\text{exc}} \\ge \\theta\\right) \\land \\left(\\sum x_j^{\\text{inh}} = 0\\right)\\right]" },
-  { "id": "wiener-1948", "yearStart": 1948, "era": "foundations", "region": "MIT, Cambridge, MA", "figure": "Norbert Wiener", "initials": "NW", "lineages": ["control", "automata"], "coords": [42.36, -71.09], "primarySourceUrl": "https://plato.stanford.edu/entries/artificial-intelligence/", "citation": "Cybernetics (MIT Press / Hermann, 1948)" },
-  { "id": "shannon-1948", "yearStart": 1948, "era": "foundations", "region": "Bell Labs, NJ, USA", "figure": "Claude Shannon", "initials": "CS", "lineages": ["info-theory"], "coords": [40.68, -74.40], "primarySourceUrl": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf", "citation": "Bell System Tech. J. 27, pp. 379–423 & 623–656 (1948)", "formula": "H(X) = -\\sum_{x} p(x)\\log_2 p(x)" },
-  { "id": "hebb-1949", "yearStart": 1949, "era": "foundations", "region": "Montreal, Canada", "figure": "Donald Hebb", "initials": "DH", "lineages": ["neural"], "coords": [45.50, -73.57], "primarySourceUrl": "https://plato.stanford.edu/entries/connectionism/", "citation": "The Organization of Behavior (Wiley, 1949)", "formula": "\\Delta w_{ij} = \\eta\\, x_i\\, y_j" },
-  { "id": "turing-1950", "yearStart": 1950, "era": "foundations", "region": "Manchester, UK", "figure": "Alan M. Turing", "initials": "AT", "lineages": ["computation", "linguistics", "neural"], "coords": [53.48, -2.24], "primarySourceUrl": "https://doi.org/10.1093/mind/LIX.236.433", "citation": "Mind, LIX(236), pp. 433–460 (Oct 1950)" },
-  { "id": "snarc-1951", "yearStart": 1951, "era": "classical", "region": "Princeton, NJ, USA", "figure": "Minsky & Edmonds", "initials": "ME", "lineages": ["neural", "automata"], "coords": [40.35, -74.66], "primarySourceUrl": "https://plato.stanford.edu/entries/computing-history/", "citation": "SNARC stochastic neural calculator (1951)" },
-  { "id": "dartmouth-1955", "yearStart": 1955, "era": "classical", "region": "Hanover, NH, USA", "figure": "McCarthy, Minsky, Rochester & Shannon", "initials": "DM", "lineages": ["formal-logic", "computation", "linguistics", "neural"], "coords": [43.70, -72.29], "primarySourceUrl": "https://www-formal.stanford.edu/jmc/history/dartmouth.pdf", "citation": "Dartmouth Proposal (Aug 31, 1955); AI Magazine 27(4)" },
-  { "id": "logic-theorist-1956", "yearStart": 1956, "era": "classical", "region": "Pittsburgh / Santa Monica", "figure": "Newell, Simon & Shaw", "initials": "LT", "lineages": ["formal-logic", "computation"], "coords": [40.44, -79.94], "primarySourceUrl": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai", "citation": "RAND Corporation Paper P-868 (July 12, 1956)" },
-  { "id": "lisp-1958", "yearStart": 1958, "era": "classical", "region": "MIT, Cambridge, MA", "figure": "John McCarthy", "initials": "JM", "lineages": ["formal-logic", "linguistics", "computation"], "coords": [42.36, -71.09], "primarySourceUrl": "https://doi.org/10.1145/367177.367199", "citation": "Comm. ACM 3(4), pp. 184–195 (1960)" },
-  { "id": "rosenblatt-1958", "yearStart": 1958, "era": "classical", "region": "Ithaca / Buffalo, NY", "figure": "Frank Rosenblatt", "initials": "FR", "lineages": ["neural"], "coords": [42.89, -78.88], "primarySourceUrl": "https://doi.org/10.1037/h0042519", "citation": "Psychological Review 65(6), pp. 386–408 (Nov 1958)", "formula": "y = f\\!\\left(\\sum_{i=1}^{n} w_i x_i + b\\right)" },
-  { "id": "samuel-1959", "yearStart": 1959, "era": "classical", "region": "Poughkeepsie, NY (IBM)", "figure": "Arthur L. Samuel", "initials": "AS", "lineages": ["control", "computation"], "coords": [41.70, -73.92], "primarySourceUrl": "https://doi.org/10.1147/rd.33.0210", "citation": "IBM J. Res. & Dev. 3(3), pp. 210–229 (1959)" },
-  { "id": "dendral-1965", "yearStart": 1965, "era": "classical", "region": "Stanford, CA, USA", "figure": "Feigenbaum, Buchanan & Lederberg", "initials": "DD", "lineages": ["formal-logic"], "coords": [37.43, -122.17], "primarySourceUrl": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai", "citation": "Stanford DENDRAL Project (1965–1970s)" },
-  { "id": "eliza-1966", "yearStart": 1966, "era": "classical", "region": "MIT, Cambridge, MA", "figure": "Joseph Weizenbaum", "initials": "JW", "lineages": ["linguistics"], "coords": [42.36, -71.09], "primarySourceUrl": "https://doi.org/10.1145/365153.365168", "citation": "Comm. ACM 9(1), pp. 36–45 (1966)" },
-  { "id": "shakey-1966", "yearStart": 1966, "era": "classical", "region": "Menlo Park, CA (SRI)", "figure": "SRI International", "initials": "SK", "lineages": ["automata", "control", "formal-logic"], "coords": [37.45, -122.18], "primarySourceUrl": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai", "citation": "SRI Shakey the Robot / STRIPS & A* (1966–1972)" },
-  { "id": "minsky-papert-1969", "yearStart": 1969, "era": "classical", "region": "MIT, Cambridge, MA", "figure": "Minsky & Papert", "initials": "MP", "lineages": ["neural", "formal-logic"], "coords": [42.36, -71.09], "primarySourceUrl": "https://mitpress.mit.edu/9780262631112/perceptrons/", "citation": "Perceptrons (MIT Press, 1969)" },
-  { "id": "lighthill-1973", "yearStart": 1973, "era": "classical", "region": "London, UK", "figure": "Sir James Lighthill", "initials": "JL", "lineages": ["formal-logic", "control"], "coords": [51.50, -0.12], "primarySourceUrl": "https://plato.stanford.edu/entries/artificial-intelligence/", "citation": "Artificial Intelligence: A Paper Symposium (SRC, 1973)" },
-  { "id": "searle-chinese-room-1980", "yearStart": 1980, "era": "classical", "region": "Berkeley, CA, USA", "figure": "John R. Searle", "initials": "JS", "lineages": ["formal-logic", "linguistics"], "coords": [37.87, -122.26], "primarySourceUrl": "https://doi.org/10.1017/S0140525X00005756", "citation": "Behavioral and Brain Sciences 3(3), pp. 417–457 (1980)" },
-  { "id": "xcon-1980", "yearStart": 1980, "era": "classical", "region": "Maynard, MA (DEC)", "figure": "John McDermott / DEC", "initials": "XC", "lineages": ["formal-logic"], "coords": [42.43, -71.45], "primarySourceUrl": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai", "citation": "DEC XCON / R1 expert system (1980–1987)" },
-  { "id": "hopfield-1982", "yearStart": 1982, "era": "classical", "region": "Pasadena, CA (Caltech)", "figure": "John J. Hopfield", "initials": "JH", "lineages": ["neural", "info-theory"], "coords": [34.14, -118.13], "primarySourceUrl": "https://doi.org/10.1073/pnas.79.8.2554", "citation": "PNAS 79(8), pp. 2554–2558 (1982)", "formula": "E = -\\frac{1}{2} \\sum_{i,j} w_{ij} s_i s_j" },
-  { "id": "backprop-1986", "yearStart": 1986, "era": "classical", "region": "San Diego / Toronto", "figure": "Rumelhart, Hinton & Williams", "initials": "RH", "lineages": ["neural", "info-theory"], "coords": [32.88, -117.23], "primarySourceUrl": "https://doi.org/10.1038/323533a0", "citation": "Nature 323, pp. 533–536 (Oct 9, 1986)", "formula": "\\theta_{t+1} = \\theta_t - \\eta\\, \\nabla_\\theta L(\\theta_t)" },
-  { "id": "lecun-cnn-1989", "yearStart": 1989, "era": "classical", "region": "Bell Labs, Holmdel, NJ", "figure": "Yann LeCun et al.", "initials": "YL", "lineages": ["neural"], "coords": [40.37, -74.17], "primarySourceUrl": "https://doi.org/10.1162/neco.1989.1.4.541", "citation": "Neural Computation 1(4), pp. 541–551 (1989)" },
-  { "id": "deep-blue-1997", "yearStart": 1997, "era": "statistical", "region": "New York, NY (IBM)", "figure": "Campbell, Hoane & Hsu", "initials": "DB", "lineages": ["computation", "formal-logic"], "coords": [40.76, -73.98], "primarySourceUrl": "https://doi.org/10.1016/S0004-3702(01)00129-1", "citation": "Artificial Intelligence 134(1–2), pp. 57–83 (2002)" },
-  { "id": "lstm-1997", "yearStart": 1997, "era": "statistical", "region": "Munich, Germany", "figure": "Hochreiter & Schmidhuber", "initials": "HS", "lineages": ["neural", "linguistics"], "coords": [48.14, 11.58], "primarySourceUrl": "https://doi.org/10.1162/neco.1997.9.8.1735", "citation": "Neural Computation 9(8), pp. 1735–1780 (1997)" },
-  { "id": "imagenet-2009", "yearStart": 2009, "era": "statistical", "region": "Princeton / Stanford", "figure": "Deng, Fei-Fei Li et al.", "initials": "IN", "lineages": ["info-theory", "neural"], "coords": [40.35, -74.66], "primarySourceUrl": "https://doi.org/10.1109/CVPR.2009.5206848", "citation": "IEEE CVPR 2009" },
-  { "id": "alexnet-2012", "yearStart": 2012, "era": "modern", "region": "Toronto, Canada", "figure": "Krizhevsky, Sutskever & Hinton", "initials": "AX", "lineages": ["neural", "computation"], "coords": [43.66, -79.40], "primarySourceUrl": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a845b-Paper.pdf", "citation": "NeurIPS 25 (2012), 15.3% vs 26.2% top-5 error" },
-  { "id": "word2vec-2013", "yearStart": 2013, "era": "modern", "region": "Mountain View, CA", "figure": "Mikolov et al.", "initials": "WV", "lineages": ["linguistics", "neural"], "coords": [37.42, -122.08], "primarySourceUrl": "https://arxiv.org/abs/1301.3781", "citation": "arXiv:1301.3781 (2013)", "formula": "\\vec{v}_{\\text{king}} - \\vec{v}_{\\text{man}} + \\vec{v}_{\\text{woman}} \\approx \\vec{v}_{\\text{queen}}" },
-  { "id": "alphago-2016", "yearStart": 2016, "era": "modern", "region": "London, UK (DeepMind)", "figure": "Silver et al. (DeepMind)", "initials": "AG", "lineages": ["neural", "control"], "coords": [51.53, -0.12], "primarySourceUrl": "https://doi.org/10.1038/nature16961", "citation": "Nature 529 (Jan 2016)" },
-  { "id": "transformer-2017", "yearStart": 2017, "era": "modern", "region": "Mountain View, CA", "figure": "Vaswani et al.", "initials": "TF", "lineages": ["neural", "linguistics", "info-theory"], "coords": [37.42, -122.08], "primarySourceUrl": "https://arxiv.org/abs/1706.03762", "citation": "NeurIPS 30, pp. 5998–6008 (2017)", "formula": "\\mathrm{Attention}(Q,K,V) = \\mathrm{softmax}\\!\\left(\\frac{QK^T}{\\sqrt{d_k}}\\right)V" },
-  { "id": "gpt1-bert-2018", "yearStart": 2018, "era": "modern", "region": "San Francisco / Mountain View", "figure": "OpenAI / Google AI", "initials": "GB", "lineages": ["neural", "linguistics"], "coords": [37.76, -122.42], "primarySourceUrl": "https://arxiv.org/abs/1810.04805", "citation": "arXiv:1810.04805 (BERT, 2018); OpenAI GPT-1" },
-  { "id": "gpt3-2020", "yearStart": 2020, "era": "modern", "region": "San Francisco, CA", "figure": "Brown et al. (OpenAI)", "initials": "G3", "lineages": ["neural", "linguistics", "info-theory"], "coords": [37.76, -122.42], "primarySourceUrl": "https://arxiv.org/abs/2005.14165", "citation": "arXiv:2005.14165 (May 2020), 175B params" },
-  { "id": "alphafold-2021", "yearStart": 2021, "era": "modern", "region": "London, UK", "figure": "Jumper, Hassabis et al.", "initials": "AF", "lineages": ["neural", "info-theory"], "coords": [51.53, -0.12], "primarySourceUrl": "https://doi.org/10.1038/s41586-021-03819-2", "citation": "Nature 596, pp. 583–589 (July 2021)" },
-  { "id": "instructgpt-2022", "yearStart": 2022, "era": "modern", "region": "San Francisco, CA", "figure": "Ouyang et al. (OpenAI)", "initials": "RL", "lineages": ["neural", "linguistics", "control"], "coords": [37.76, -122.42], "primarySourceUrl": "https://arxiv.org/abs/2203.02155", "citation": "arXiv:2203.02155 (Mar 2022); ChatGPT (Nov 30, 2022)" },
-  { "id": "nobels-2024", "yearStart": 2024, "era": "modern", "region": "Stockholm, Sweden", "figure": "Hopfield, Hinton, Hassabis, Jumper", "initials": "NP", "lineages": ["neural", "info-theory"], "coords": [59.33, 18.07], "primarySourceUrl": "https://www.nobelprize.org/prizes/physics/2024/summary/", "citation": "Nobel Prizes in Physics & Chemistry (Oct 2024)" },
-  { "id": "openai-o1-2024", "yearStart": 2024, "era": "modern", "region": "San Francisco, CA", "figure": "OpenAI", "initials": "O1", "lineages": ["neural", "formal-logic", "control"], "coords": [37.76, -122.42], "primarySourceUrl": "https://hai.stanford.edu/ai-index", "citation": "OpenAI o1 test-time reasoning (Sept 2024)" },
-  { "id": "deepseek-r1-2025", "yearStart": 2025, "era": "modern", "region": "Hangzhou, China", "figure": "DeepSeek-AI", "initials": "R1", "lineages": ["neural", "formal-logic", "control"], "coords": [30.27, 120.15], "primarySourceUrl": "https://doi.org/10.1038/s41586-025-09422-z", "citation": "arXiv:2501.12948; Nature 645, pp. 633–638 (Sept 18, 2025)" },
-  { "id": "un-ai-panel-2026", "yearStart": 2026, "era": "modern", "region": "New York, NY (UN)", "figure": "UN General Assembly", "initials": "UN", "lineages": ["control", "formal-logic"], "coords": [40.75, -73.97], "primarySourceUrl": "https://www.un.org/en/", "citation": "UN Resolution A/RES/79/325 (Feb 12, 2026)" },
-  { "id": "frontier-2026", "yearStart": 2026, "era": "modern", "region": "Stanford, CA (Global)", "figure": "Stanford HAI", "initials": "AI", "lineages": ["formal-logic", "linguistics", "neural", "control", "computation", "info-theory"], "coords": [37.43, -122.17], "primarySourceUrl": "https://hai.stanford.edu/ai-index", "citation": "Stanford HAI 2026 AI Index Report (April 2026)" }
+  {
+    "id": "homer-iliad",
+    "yearStart": -750,
+    "era": "antiquity",
+    "region": "Ionia / Greece",
+    "figure": "Homer",
+    "initials": "HM",
+    "lineages": [
+      "automata"
+    ],
+    "coords": [
+      38.42,
+      27.14
+    ],
+    "primarySourceUrl": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D18",
+    "citation": "Homer, Iliad, Book 18 (c. 8th c. BCE)"
+  },
+  {
+    "id": "panini-ashtadhyayi",
+    "yearStart": -450,
+    "era": "antiquity",
+    "region": "Gandhāra (South Asia)",
+    "figure": "Pāṇini",
+    "initials": "PṆ",
+    "lineages": [
+      "linguistics",
+      "formal-logic"
+    ],
+    "coords": [
+      33.75,
+      72.83
+    ],
+    "primarySourceUrl": "https://doi.org/10.1145/363162.363165",
+    "citation": "Ingerman, P. Z. (1967), Comm. ACM 10(3), p. 137"
+  },
+  {
+    "id": "mohism-logic",
+    "yearStart": -400,
+    "era": "antiquity",
+    "region": "China",
+    "figure": "Mozi & Later Mohists",
+    "initials": "MZ",
+    "lineages": [
+      "formal-logic",
+      "linguistics"
+    ],
+    "coords": [
+      35.41,
+      116.59
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/mohism/",
+    "citation": "Mozi / Later Mohist Canons (c. 5th–3rd c. BCE)"
+  },
+  {
+    "id": "aristotle-politics",
+    "yearStart": -350,
+    "era": "antiquity",
+    "region": "Athens, Greece",
+    "figure": "Aristotle",
+    "initials": "AR",
+    "lineages": [
+      "automata",
+      "control"
+    ],
+    "coords": [
+      37.98,
+      23.73
+    ],
+    "primarySourceUrl": "https://classics.mit.edu/Aristotle/politics.1.one.html",
+    "citation": "Aristotle, Politics I.4 (1253b33–1254a1)",
+    "lifespan": "384–322 BCE"
+  },
+  {
+    "id": "aristotle-prior-analytics",
+    "yearStart": -350,
+    "era": "antiquity",
+    "region": "Athens, Greece",
+    "figure": "Aristotle",
+    "initials": "AR",
+    "lineages": [
+      "formal-logic"
+    ],
+    "coords": [
+      37.98,
+      23.73
+    ],
+    "primarySourceUrl": "https://classics.mit.edu/Aristotle/prior.html",
+    "citation": "Aristotle, Prior Analytics (Organon)",
+    "lifespan": "384–322 BCE"
+  },
+  {
+    "id": "liezi-yan-shi",
+    "yearStart": -300,
+    "era": "antiquity",
+    "region": "China",
+    "figure": "Liezi / Yan Shi",
+    "initials": "YS",
+    "lineages": [
+      "automata"
+    ],
+    "coords": [
+      34.62,
+      112.45
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/chinese-philosophy/",
+    "citation": "Liezi, Ch. 5 (Tang Wen), ed. Zhang Zhan (4th c. CE)"
+  },
+  {
+    "id": "antikythera-mechanism",
+    "yearStart": -100,
+    "era": "antiquity",
+    "region": "Aegean / Greece",
+    "figure": "Hellenistic Engineers",
+    "initials": "AK",
+    "lineages": [
+      "computation",
+      "automata"
+    ],
+    "coords": [
+      35.87,
+      23.31
+    ],
+    "primarySourceUrl": "https://www.antikythera-mechanism.gr/",
+    "citation": "Antikythera Mechanism Research Project, Nature (Nov 2006)"
+  },
+  {
+    "id": "hero-alexandria",
+    "yearStart": 60,
+    "era": "antiquity",
+    "region": "Alexandria, Egypt",
+    "figure": "Hero of Alexandria",
+    "initials": "HA",
+    "lineages": [
+      "automata",
+      "control"
+    ],
+    "coords": [
+      31.2,
+      29.92
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/computing-history/",
+    "citation": "Hero of Alexandria, Pneumatica & Automata (c. 1st c. CE)"
+  },
+  {
+    "id": "nyaya-sutras",
+    "yearStart": 150,
+    "era": "antiquity",
+    "region": "India",
+    "figure": "Akṣapāda Gautama",
+    "initials": "AG",
+    "lineages": [
+      "formal-logic",
+      "linguistics"
+    ],
+    "coords": [
+      25.6,
+      85.14
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/epistemology-india/",
+    "citation": "Nyāya Sūtras (c. 2nd c. CE)"
+  },
+  {
+    "id": "talmud-sanhedrin",
+    "yearStart": 500,
+    "era": "medieval",
+    "region": "Mesopotamia",
+    "figure": "Rava & Rabbi Zeira",
+    "initials": "RZ",
+    "lineages": [
+      "linguistics",
+      "automata"
+    ],
+    "coords": [
+      33.09,
+      44.52
+    ],
+    "primarySourceUrl": "https://www.sefaria.org/Sanhedrin.65b",
+    "citation": "Babylonian Talmud, Sanhedrin 65b"
+  },
+  {
+    "id": "al-khwarizmi",
+    "yearStart": 820,
+    "era": "medieval",
+    "region": "Baghdad (House of Wisdom)",
+    "figure": "Muḥammad ibn Mūsā al-Khwārizmī",
+    "initials": "AK",
+    "lineages": [
+      "formal-logic",
+      "computation"
+    ],
+    "coords": [
+      33.31,
+      44.37
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/al-khwarizmi/",
+    "citation": "Kitāb al-Jabr & Algoritmi de numero Indorum (c. 820 CE)",
+    "lifespan": "c. 780–850 CE"
+  },
+  {
+    "id": "banu-musa",
+    "yearStart": 850,
+    "era": "medieval",
+    "region": "Baghdad",
+    "figure": "Banū Mūsā (Muḥammad, Aḥmad & al-Ḥasan)",
+    "initials": "BM",
+    "lineages": [
+      "automata",
+      "control"
+    ],
+    "coords": [
+      33.35,
+      44.42
+    ],
+    "primarySourceUrl": "https://doi.org/10.1007/978-94-009-9786-8",
+    "citation": "Kitāb al-Ḥiyal, trans. D. R. Hill (1979)"
+  },
+  {
+    "id": "al-jazari-1206",
+    "yearStart": 1206,
+    "era": "medieval",
+    "region": "Diyarbakır (Artuqid)",
+    "figure": "Ismāʿīl al-Jazarī",
+    "initials": "IJ",
+    "lineages": [
+      "automata",
+      "control"
+    ],
+    "coords": [
+      37.91,
+      40.23
+    ],
+    "primarySourceUrl": "https://doi.org/10.1007/978-94-010-2573-7",
+    "citation": "Kitāb fī maʿrifat al-ḥiyal al-handasiyya (1206), trans. Hill (1974)"
+  },
+  {
+    "id": "ramon-llull-1308",
+    "yearStart": 1308,
+    "era": "medieval",
+    "region": "Mallorca, Catalonia",
+    "figure": "Ramon Llull",
+    "initials": "RL",
+    "lineages": [
+      "formal-logic",
+      "computation"
+    ],
+    "coords": [
+      39.57,
+      2.65
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/llull/",
+    "citation": "Ars generalis ultima (1305–1308) & Ars brevis (1308)",
+    "lifespan": "c. 1232–1316 CE"
+  },
+  {
+    "id": "descartes-1637",
+    "yearStart": 1637,
+    "era": "early-modern",
+    "region": "Leiden / Paris",
+    "figure": "René Descartes",
+    "initials": "RD",
+    "lineages": [
+      "automata",
+      "linguistics"
+    ],
+    "coords": [
+      48.86,
+      2.35
+    ],
+    "primarySourceUrl": "https://www.gutenberg.org/ebooks/59",
+    "citation": "Discourse on the Method, Part V (1637; AT VI 56–60; CSM I 139–140)",
+    "secondaryLinks": [
+      {
+        "label": "Wikisource Discourse Part V",
+        "url": "https://en.wikisource.org/wiki/Discourse_on_the_Method/Part_5"
+      }
+    ],
+    "lifespan": "1596–1650"
+  },
+  {
+    "id": "pascaline-1642",
+    "yearStart": 1642,
+    "era": "early-modern",
+    "region": "Rouen / Paris, France",
+    "figure": "Blaise Pascal",
+    "initials": "BP",
+    "lineages": [
+      "computation",
+      "automata"
+    ],
+    "coords": [
+      49.44,
+      1.1
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/computing-history/",
+    "citation": "Pascaline mechanical calculator (1642)",
+    "lifespan": "1623–1662"
+  },
+  {
+    "id": "hobbes-1651",
+    "yearStart": 1651,
+    "era": "early-modern",
+    "region": "London / Paris",
+    "figure": "Thomas Hobbes",
+    "initials": "TH",
+    "lineages": [
+      "formal-logic",
+      "computation"
+    ],
+    "coords": [
+      51.51,
+      -0.13
+    ],
+    "primarySourceUrl": "https://en.wikisource.org/wiki/Leviathan/The_First_Part#Chapter_V",
+    "citation": "Leviathan, Part I, Ch. 5 (1651)",
+    "lifespan": "1588–1679"
+  },
+  {
+    "id": "leibniz-1666",
+    "yearStart": 1666,
+    "era": "early-modern",
+    "region": "Leipzig / Hanover",
+    "figure": "G. W. Leibniz",
+    "initials": "GL",
+    "lineages": [
+      "formal-logic",
+      "computation"
+    ],
+    "coords": [
+      52.37,
+      9.73
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/leibniz/",
+    "citation": "De Arte Combinatoria (1666); Calculus Ratiocinator",
+    "lifespan": "1646–1716"
+  },
+  {
+    "id": "leibniz-mill-1714",
+    "yearStart": 1714,
+    "era": "early-modern",
+    "region": "Vienna / Hanover",
+    "figure": "G. W. Leibniz",
+    "initials": "GL",
+    "lineages": [
+      "formal-logic",
+      "automata"
+    ],
+    "coords": [
+      48.21,
+      16.37
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/leibniz/",
+    "citation": "Monadology, §17 (1714)",
+    "lifespan": "1646–1716"
+  },
+  {
+    "id": "bayes-1763",
+    "yearStart": 1763,
+    "era": "early-modern",
+    "region": "London, UK",
+    "figure": "Thomas Bayes",
+    "initials": "TB",
+    "lineages": [
+      "info-theory",
+      "formal-logic"
+    ],
+    "coords": [
+      51.51,
+      -0.1
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/bayes-theorem/",
+    "citation": "Philosophical Transactions of the Royal Society (1763)",
+    "formula": "P(H \\mid D) = \\frac{P(D \\mid H)\\, P(H)}{P(D)}",
+    "lifespan": "c. 1701–1761"
+  },
+  {
+    "id": "jacquard-loom-1804",
+    "yearStart": 1804,
+    "era": "early-modern",
+    "region": "Lyon, France",
+    "figure": "J. M. Jacquard",
+    "initials": "JJ",
+    "lineages": [
+      "computation",
+      "automata"
+    ],
+    "coords": [
+      45.76,
+      4.83
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/computing-history/",
+    "citation": "Jacquard punched-card loom (1804)",
+    "lifespan": "1752–1834"
+  },
+  {
+    "id": "babbage-analytical",
+    "yearStart": 1837,
+    "era": "early-modern",
+    "region": "London, UK",
+    "figure": "Charles Babbage",
+    "initials": "CB",
+    "lineages": [
+      "computation",
+      "automata"
+    ],
+    "coords": [
+      51.51,
+      -0.14
+    ],
+    "primarySourceUrl": "https://www.fourmilab.ch/babbage/",
+    "citation": "Analytical Engine designs (1830s)",
+    "lifespan": "1791–1871"
+  },
+  {
+    "id": "lovelace-1843",
+    "yearStart": 1843,
+    "era": "early-modern",
+    "region": "London, UK",
+    "figure": "Ada Lovelace",
+    "initials": "AL",
+    "lineages": [
+      "computation",
+      "linguistics"
+    ],
+    "coords": [
+      51.51,
+      -0.14
+    ],
+    "primarySourceUrl": "https://www.fourmilab.ch/babbage/sketch.html",
+    "citation": "Taylor's Scientific Memoirs, Vol. 3, pp. 666–731 (1843)",
+    "lifespan": "1815–1852"
+  },
+  {
+    "id": "boole-1854",
+    "yearStart": 1854,
+    "era": "early-modern",
+    "region": "Cork, Ireland",
+    "figure": "George Boole",
+    "initials": "GB",
+    "lineages": [
+      "formal-logic",
+      "computation"
+    ],
+    "coords": [
+      51.9,
+      -8.47
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/boole/",
+    "citation": "The Mathematical Analysis of Logic (1847); Laws of Thought (1854)",
+    "formula": "x^2 = x, \\quad A \\land B = A \\cdot B",
+    "secondaryLinks": [
+      {
+        "label": "Digitized Editions (Internet Archive)",
+        "url": "https://archive.org/search?query=title:%22The+Mathematical+Analysis+of+Logic%22+AND+creator:Boole"
+      }
+    ],
+    "lifespan": "1815–1864"
+  },
+  {
+    "id": "frege-1879",
+    "yearStart": 1879,
+    "era": "early-modern",
+    "region": "Jena, Germany",
+    "figure": "Gottlob Frege",
+    "initials": "GF",
+    "lineages": [
+      "formal-logic",
+      "linguistics"
+    ],
+    "coords": [
+      50.93,
+      11.59
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/frege/",
+    "citation": "Begriffsschrift (1879)",
+    "formula": "\\forall x\\,(Human(x) \\rightarrow Mortal(x))",
+    "lifespan": "1848–1925"
+  },
+  {
+    "id": "godel-1931",
+    "yearStart": 1931,
+    "era": "foundations",
+    "region": "Vienna, Austria",
+    "figure": "Kurt Gödel",
+    "initials": "KG",
+    "lineages": [
+      "formal-logic"
+    ],
+    "coords": [
+      48.21,
+      16.37
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/goedel-incompleteness/",
+    "citation": "Monatshefte für Mathematik und Physik (1931)",
+    "lifespan": "1906–1978"
+  },
+  {
+    "id": "church-1936",
+    "yearStart": 1936,
+    "era": "foundations",
+    "region": "Princeton, NJ, USA",
+    "figure": "Alonzo Church",
+    "initials": "AC",
+    "lineages": [
+      "formal-logic",
+      "computation"
+    ],
+    "coords": [
+      40.35,
+      -74.66
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/lambda-calculus/",
+    "citation": "American Journal of Mathematics (1936)",
+    "formula": "(\\lambda x.\\, M)\\, N \\;\\rightarrow_\\beta\\; M[x := N]",
+    "lifespan": "1903–1995"
+  },
+  {
+    "id": "turing-1936",
+    "yearStart": 1936,
+    "era": "foundations",
+    "region": "Cambridge, UK",
+    "figure": "Alan M. Turing",
+    "initials": "AT",
+    "lineages": [
+      "computation",
+      "formal-logic"
+    ],
+    "coords": [
+      52.21,
+      0.12
+    ],
+    "primarySourceUrl": "https://doi.org/10.1112/plms/s2-42.1.230",
+    "citation": "Proc. LMS, s2-42(1), pp. 230–265 (recd. May 28, 1936; pub. Jan 1, 1937)",
+    "secondaryLinks": [
+      {
+        "label": "Original 1936 PDF (Stanford)",
+        "url": "https://cs.stanford.edu/people/trevisan/cs172-07/turing36.pdf"
+      },
+      {
+        "label": "Original 1936 PDF (UVA)",
+        "url": "https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf"
+      }
+    ],
+    "lifespan": "1912–1954"
+  },
+  {
+    "id": "shannon-1937",
+    "yearStart": 1937,
+    "era": "foundations",
+    "region": "MIT, Cambridge, MA",
+    "figure": "Claude Shannon",
+    "initials": "CS",
+    "lineages": [
+      "computation",
+      "info-theory"
+    ],
+    "coords": [
+      42.36,
+      -71.09
+    ],
+    "primarySourceUrl": "https://dspace.mit.edu/handle/1721.1/11173",
+    "citation": "MIT Thesis (1937); Trans. AIEE 57, pp. 713–723 (1938)",
+    "lifespan": "1916–2001"
+  },
+  {
+    "id": "mcculloch-pitts-1943",
+    "yearStart": 1943,
+    "era": "foundations",
+    "region": "Chicago, IL, USA",
+    "figure": "McCulloch & Pitts",
+    "initials": "MP",
+    "lineages": [
+      "neural",
+      "formal-logic"
+    ],
+    "coords": [
+      41.79,
+      -87.6
+    ],
+    "primarySourceUrl": "https://www.cs.cmu.edu/~cdm/resources/McCullochPitts1943.pdf",
+    "citation": "Bull. Math. Biophysics 5, pp. 115–133 (1943)",
+    "formula": "y = \\mathbf{1}\\!\\left[\\left(\\sum x_i^{\\text{exc}} \\ge \\theta\\right) \\land \\left(\\sum x_j^{\\text{inh}} = 0\\right)\\right]",
+    "secondaryLinks": [
+      {
+        "label": "Piccinini (2004) Synthese 141(2), pp. 175–215 (DOI)",
+        "url": "https://doi.org/10.1023/B:SYNT.0000043018.52445.3e"
+      },
+      {
+        "label": "SEP: Connectionism",
+        "url": "https://plato.stanford.edu/entries/connectionism/"
+      }
+    ]
+  },
+  {
+    "id": "wiener-1948",
+    "yearStart": 1948,
+    "era": "foundations",
+    "region": "MIT, Cambridge, MA",
+    "figure": "Norbert Wiener",
+    "initials": "NW",
+    "lineages": [
+      "control",
+      "automata"
+    ],
+    "coords": [
+      42.36,
+      -71.09
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/artificial-intelligence/",
+    "citation": "Cybernetics (MIT Press / Hermann, 1948)",
+    "secondaryLinks": [
+      {
+        "label": "Digitized Editions (Internet Archive)",
+        "url": "https://archive.org/search?query=title:Cybernetics+AND+creator:Norbert+Wiener"
+      }
+    ],
+    "lifespan": "1894–1964"
+  },
+  {
+    "id": "shannon-1948",
+    "yearStart": 1948,
+    "era": "foundations",
+    "region": "Bell Labs, NJ, USA",
+    "figure": "Claude Shannon",
+    "initials": "CS",
+    "lineages": [
+      "info-theory"
+    ],
+    "coords": [
+      40.68,
+      -74.4
+    ],
+    "primarySourceUrl": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+    "citation": "Bell System Tech. J. 27, pp. 379–423 & 623–656 (1948)",
+    "formula": "H(X) = -\\sum_{x} p(x)\\log_2 p(x)",
+    "lifespan": "1916–2001"
+  },
+  {
+    "id": "hebb-1949",
+    "yearStart": 1949,
+    "era": "foundations",
+    "region": "Montreal, Canada",
+    "figure": "Donald Hebb",
+    "initials": "DH",
+    "lineages": [
+      "neural"
+    ],
+    "coords": [
+      45.5,
+      -73.57
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/connectionism/",
+    "citation": "The Organization of Behavior (Wiley, 1949)",
+    "formula": "\\Delta w_{ij} = \\eta\\, x_i\\, y_j",
+    "lifespan": "1904–1985"
+  },
+  {
+    "id": "turing-1950",
+    "yearStart": 1950,
+    "era": "foundations",
+    "region": "Manchester, UK",
+    "figure": "Alan M. Turing",
+    "initials": "AT",
+    "lineages": [
+      "computation",
+      "linguistics",
+      "neural"
+    ],
+    "coords": [
+      53.48,
+      -2.24
+    ],
+    "primarySourceUrl": "https://doi.org/10.1093/mind/LIX.236.433",
+    "citation": "Mind, LIX(236), pp. 433–460 (Oct 1950)",
+    "secondaryLinks": [
+      {
+        "label": "Turing Digital Archive (King's College Cambridge)",
+        "url": "https://turingarchive.kings.cam.ac.uk/computing-machinery-and-intelligence"
+      },
+      {
+        "label": "Original 1950 PDF (Toronto)",
+        "url": "https://www.cs.toronto.edu/~frank/csc2501/Readings/R1_Turing/Turing-1950.pdf"
+      }
+    ],
+    "lifespan": "1912–1954"
+  },
+  {
+    "id": "snarc-1951",
+    "yearStart": 1951,
+    "era": "classical",
+    "region": "Princeton, NJ, USA",
+    "figure": "Marvin Minsky & Dean Edmonds",
+    "initials": "ME",
+    "lineages": [
+      "neural",
+      "automata"
+    ],
+    "coords": [
+      40.35,
+      -74.66
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/computing-history/",
+    "citation": "SNARC stochastic neural calculator (1951)"
+  },
+  {
+    "id": "dartmouth-1955",
+    "yearStart": 1955,
+    "era": "classical",
+    "region": "Hanover, NH, USA",
+    "figure": "McCarthy, Minsky, Rochester & Shannon",
+    "initials": "DM",
+    "lineages": [
+      "formal-logic",
+      "computation",
+      "linguistics",
+      "neural"
+    ],
+    "coords": [
+      43.7,
+      -72.29
+    ],
+    "primarySourceUrl": "https://www-formal.stanford.edu/jmc/history/dartmouth.pdf",
+    "citation": "Dartmouth Proposal (Aug 31, 1955); AI Magazine 27(4), Winter 2006",
+    "secondaryLinks": [
+      {
+        "label": "AI Magazine 27(4) Reprint Reference",
+        "url": "https://plato.stanford.edu/entries/artificial-intelligence/"
+      }
+    ]
+  },
+  {
+    "id": "logic-theorist-1956",
+    "yearStart": 1956,
+    "era": "classical",
+    "region": "Pittsburgh / Santa Monica",
+    "figure": "Allen Newell, Herbert A. Simon & J. Cliff Shaw",
+    "initials": "LT",
+    "lineages": [
+      "formal-logic",
+      "computation"
+    ],
+    "coords": [
+      40.44,
+      -79.94
+    ],
+    "primarySourceUrl": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai",
+    "citation": "RAND Corporation Paper P-868 (revised July 12, 1956)"
+  },
+  {
+    "id": "lisp-1958",
+    "yearStart": 1958,
+    "era": "classical",
+    "region": "MIT, Cambridge, MA",
+    "figure": "John McCarthy",
+    "initials": "JM",
+    "lineages": [
+      "formal-logic",
+      "linguistics",
+      "computation"
+    ],
+    "coords": [
+      42.36,
+      -71.09
+    ],
+    "primarySourceUrl": "https://doi.org/10.1145/367177.367199",
+    "citation": "Comm. ACM 3(4), pp. 184–195 (1960)",
+    "lifespan": "1927–2011"
+  },
+  {
+    "id": "rosenblatt-1958",
+    "yearStart": 1958,
+    "era": "classical",
+    "region": "Ithaca / Buffalo, NY",
+    "figure": "Frank Rosenblatt",
+    "initials": "FR",
+    "lineages": [
+      "neural"
+    ],
+    "coords": [
+      42.89,
+      -78.88
+    ],
+    "primarySourceUrl": "https://doi.org/10.1037/h0042519",
+    "citation": "Psychological Review 65(6), pp. 386–408 (Nov 1958)",
+    "formula": "y = f\\!\\left(\\sum_{i=1}^{n} w_i x_i + b\\right)",
+    "secondaryLinks": [
+      {
+        "label": "Original 1958 PDF (Stanford)",
+        "url": "https://web.stanford.edu/class/psych209a/ReadingsByDate/01_30/Rosenblatt58Perceptron.pdf"
+      }
+    ],
+    "lifespan": "1928–1971"
+  },
+  {
+    "id": "samuel-1959",
+    "yearStart": 1959,
+    "era": "classical",
+    "region": "Poughkeepsie, NY (IBM)",
+    "figure": "Arthur L. Samuel",
+    "initials": "AS",
+    "lineages": [
+      "control",
+      "computation"
+    ],
+    "coords": [
+      41.7,
+      -73.92
+    ],
+    "primarySourceUrl": "https://doi.org/10.1147/rd.33.0210",
+    "citation": "IBM J. Res. & Dev. 3(3), pp. 210–229 (1959)",
+    "secondaryLinks": [
+      {
+        "label": "Original 1959 PDF (UVA)",
+        "url": "https://www.cs.virginia.edu/~evans/greatworks/samuel1959.pdf"
+      }
+    ],
+    "lifespan": "1901–1990"
+  },
+  {
+    "id": "dendral-1965",
+    "yearStart": 1965,
+    "era": "classical",
+    "region": "Stanford, CA, USA",
+    "figure": "Feigenbaum, Buchanan & Lederberg",
+    "initials": "DD",
+    "lineages": [
+      "formal-logic"
+    ],
+    "coords": [
+      37.43,
+      -122.17
+    ],
+    "primarySourceUrl": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai",
+    "citation": "Stanford DENDRAL Project (1965–1970s)"
+  },
+  {
+    "id": "eliza-1966",
+    "yearStart": 1966,
+    "era": "classical",
+    "region": "MIT, Cambridge, MA",
+    "figure": "Joseph Weizenbaum",
+    "initials": "JW",
+    "lineages": [
+      "linguistics"
+    ],
+    "coords": [
+      42.36,
+      -71.09
+    ],
+    "primarySourceUrl": "https://doi.org/10.1145/365153.365168",
+    "citation": "Comm. ACM 9(1), pp. 36–45 (1966)",
+    "lifespan": "1923–2008"
+  },
+  {
+    "id": "shakey-1966",
+    "yearStart": 1966,
+    "era": "classical",
+    "region": "Menlo Park, CA (SRI)",
+    "figure": "SRI International",
+    "initials": "SK",
+    "lineages": [
+      "automata",
+      "control",
+      "formal-logic"
+    ],
+    "coords": [
+      37.45,
+      -122.18
+    ],
+    "primarySourceUrl": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai",
+    "citation": "SRI Shakey the Robot / STRIPS & A* (1966–1972)"
+  },
+  {
+    "id": "minsky-papert-1969",
+    "yearStart": 1969,
+    "era": "classical",
+    "region": "MIT, Cambridge, MA",
+    "figure": "Minsky & Papert",
+    "initials": "MP",
+    "lineages": [
+      "neural",
+      "formal-logic"
+    ],
+    "coords": [
+      42.36,
+      -71.09
+    ],
+    "primarySourceUrl": "https://mitpress.mit.edu/9780262631112/perceptrons/",
+    "citation": "Perceptrons (MIT Press, 1969)"
+  },
+  {
+    "id": "lighthill-1973",
+    "yearStart": 1973,
+    "era": "classical",
+    "region": "London, UK",
+    "figure": "Sir James Lighthill",
+    "initials": "JL",
+    "lineages": [
+      "formal-logic",
+      "control"
+    ],
+    "coords": [
+      51.5,
+      -0.12
+    ],
+    "primarySourceUrl": "https://plato.stanford.edu/entries/artificial-intelligence/",
+    "citation": "Artificial Intelligence: A Paper Symposium (SRC, 1973)"
+  },
+  {
+    "id": "searle-chinese-room-1980",
+    "yearStart": 1980,
+    "era": "classical",
+    "region": "Berkeley, CA, USA",
+    "figure": "John R. Searle",
+    "initials": "JS",
+    "lineages": [
+      "formal-logic",
+      "linguistics"
+    ],
+    "coords": [
+      37.87,
+      -122.26
+    ],
+    "primarySourceUrl": "https://doi.org/10.1017/S0140525X00005756",
+    "citation": "Behavioral and Brain Sciences 3(3), pp. 417–457 (1980)"
+  },
+  {
+    "id": "xcon-1980",
+    "yearStart": 1980,
+    "era": "classical",
+    "region": "Maynard, MA (DEC)",
+    "figure": "John McDermott / DEC",
+    "initials": "XC",
+    "lineages": [
+      "formal-logic"
+    ],
+    "coords": [
+      42.43,
+      -71.45
+    ],
+    "primarySourceUrl": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai",
+    "citation": "DEC XCON / R1 expert system (1980–1987)"
+  },
+  {
+    "id": "hopfield-1982",
+    "yearStart": 1982,
+    "era": "classical",
+    "region": "Pasadena, CA (Caltech)",
+    "figure": "John J. Hopfield",
+    "initials": "JH",
+    "lineages": [
+      "neural",
+      "info-theory"
+    ],
+    "coords": [
+      34.14,
+      -118.13
+    ],
+    "primarySourceUrl": "https://doi.org/10.1073/pnas.79.8.2554",
+    "citation": "PNAS 79(8), pp. 2554–2558 (1982)",
+    "formula": "E = -\\frac{1}{2} \\sum_{i,j} w_{ij} s_i s_j"
+  },
+  {
+    "id": "backprop-1986",
+    "yearStart": 1986,
+    "era": "classical",
+    "region": "San Diego / Toronto",
+    "figure": "Rumelhart, Hinton & Williams",
+    "initials": "RH",
+    "lineages": [
+      "neural",
+      "info-theory"
+    ],
+    "coords": [
+      32.88,
+      -117.23
+    ],
+    "primarySourceUrl": "https://doi.org/10.1038/323533a0",
+    "citation": "Nature 323, pp. 533–536 (Oct 9, 1986)",
+    "formula": "\\theta_{t+1} = \\theta_t - \\eta\\, \\nabla_\\theta L(\\theta_t)"
+  },
+  {
+    "id": "lecun-cnn-1989",
+    "yearStart": 1989,
+    "era": "classical",
+    "region": "Bell Labs, Holmdel, NJ",
+    "figure": "Yann LeCun et al.",
+    "initials": "YL",
+    "lineages": [
+      "neural"
+    ],
+    "coords": [
+      40.37,
+      -74.17
+    ],
+    "primarySourceUrl": "https://doi.org/10.1162/neco.1989.1.4.541",
+    "citation": "Neural Computation 1(4), pp. 541–551 (1989)"
+  },
+  {
+    "id": "deep-blue-1997",
+    "yearStart": 1997,
+    "era": "statistical",
+    "region": "New York, NY (IBM)",
+    "figure": "Campbell, Hoane & Hsu",
+    "initials": "DB",
+    "lineages": [
+      "computation",
+      "formal-logic"
+    ],
+    "coords": [
+      40.76,
+      -73.98
+    ],
+    "primarySourceUrl": "https://doi.org/10.1016/S0004-3702(01)00129-1",
+    "citation": "Artificial Intelligence 134(1–2), pp. 57–83 (2002)"
+  },
+  {
+    "id": "lstm-1997",
+    "yearStart": 1997,
+    "era": "statistical",
+    "region": "Munich, Germany",
+    "figure": "Hochreiter & Schmidhuber",
+    "initials": "HS",
+    "lineages": [
+      "neural",
+      "linguistics"
+    ],
+    "coords": [
+      48.14,
+      11.58
+    ],
+    "primarySourceUrl": "https://doi.org/10.1162/neco.1997.9.8.1735",
+    "citation": "Neural Computation 9(8), pp. 1735–1780 (1997)"
+  },
+  {
+    "id": "imagenet-2009",
+    "yearStart": 2009,
+    "era": "statistical",
+    "region": "Princeton / Stanford",
+    "figure": "Deng, Fei-Fei Li et al.",
+    "initials": "IN",
+    "lineages": [
+      "info-theory",
+      "neural"
+    ],
+    "coords": [
+      40.35,
+      -74.66
+    ],
+    "primarySourceUrl": "https://doi.org/10.1109/CVPR.2009.5206848",
+    "citation": "IEEE CVPR 2009"
+  },
+  {
+    "id": "alexnet-2012",
+    "yearStart": 2012,
+    "era": "modern",
+    "region": "Toronto, Canada",
+    "figure": "Krizhevsky, Sutskever & Hinton",
+    "initials": "AX",
+    "lineages": [
+      "neural",
+      "computation"
+    ],
+    "coords": [
+      43.66,
+      -79.4
+    ],
+    "primarySourceUrl": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a845b-Paper.pdf",
+    "citation": "NeurIPS 25 (2012), 15.3% vs 26.2% top-5 error",
+    "secondaryLinks": [
+      {
+        "label": "Original 2012 PDF (CMU)",
+        "url": "https://www.cs.cmu.edu/~jeanoh/16-785/papers/krizhevsky-nips2012-alexnet.pdf"
+      }
+    ]
+  },
+  {
+    "id": "word2vec-2013",
+    "yearStart": 2013,
+    "era": "modern",
+    "region": "Mountain View, CA",
+    "figure": "Mikolov et al.",
+    "initials": "WV",
+    "lineages": [
+      "linguistics",
+      "neural"
+    ],
+    "coords": [
+      37.42,
+      -122.08
+    ],
+    "primarySourceUrl": "https://arxiv.org/abs/1301.3781",
+    "citation": "arXiv:1301.3781 (2013)",
+    "formula": "\\vec{v}_{\\text{king}} - \\vec{v}_{\\text{man}} + \\vec{v}_{\\text{woman}} \\approx \\vec{v}_{\\text{queen}}"
+  },
+  {
+    "id": "alphago-2016",
+    "yearStart": 2016,
+    "era": "modern",
+    "region": "London, UK (DeepMind)",
+    "figure": "Silver et al. (DeepMind)",
+    "initials": "AG",
+    "lineages": [
+      "neural",
+      "control"
+    ],
+    "coords": [
+      51.53,
+      -0.12
+    ],
+    "primarySourceUrl": "https://doi.org/10.1038/nature16961",
+    "citation": "Nature 529 (Jan 2016)"
+  },
+  {
+    "id": "transformer-2017",
+    "yearStart": 2017,
+    "era": "modern",
+    "region": "Mountain View, CA",
+    "figure": "Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser & Polosukhin",
+    "initials": "TF",
+    "lineages": [
+      "neural",
+      "linguistics",
+      "info-theory"
+    ],
+    "coords": [
+      37.42,
+      -122.08
+    ],
+    "primarySourceUrl": "https://doi.org/10.48550/arXiv.1706.03762",
+    "citation": "NeurIPS 30, pp. 5998–6008 (2017); doi:10.48550/arXiv.1706.03762",
+    "formula": "\\mathrm{Attention}(Q,K,V) = \\mathrm{softmax}\\!\\left(\\frac{QK^T}{\\sqrt{d_k}}\\right)V",
+    "secondaryLinks": [
+      {
+        "label": "NeurIPS 2017 Official PDF",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf"
+      },
+      {
+        "label": "DataCite DOI (10.48550/arXiv.1706.03762)",
+        "url": "https://doi.org/10.48550/arXiv.1706.03762"
+      },
+      {
+        "label": "arXiv:1706.03762 Abstract",
+        "url": "https://arxiv.org/abs/1706.03762"
+      }
+    ]
+  },
+  {
+    "id": "gpt1-bert-2018",
+    "yearStart": 2018,
+    "era": "modern",
+    "region": "San Francisco / Mountain View",
+    "figure": "Radford et al. (OpenAI) & Devlin et al. (Google)",
+    "initials": "GB",
+    "lineages": [
+      "neural",
+      "linguistics"
+    ],
+    "coords": [
+      37.76,
+      -122.42
+    ],
+    "primarySourceUrl": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf",
+    "citation": "Radford et al. (GPT-1, 2018); Devlin et al., arXiv:1810.04805 (BERT)",
+    "secondaryLinks": [
+      {
+        "label": "GPT-1 Original PDF (OpenAI)",
+        "url": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf"
+      },
+      {
+        "label": "BERT Paper (arXiv:1810.04805)",
+        "url": "https://arxiv.org/abs/1810.04805"
+      }
+    ]
+  },
+  {
+    "id": "gpt3-2020",
+    "yearStart": 2020,
+    "era": "modern",
+    "region": "San Francisco, CA",
+    "figure": "Brown et al. (OpenAI)",
+    "initials": "G3",
+    "lineages": [
+      "neural",
+      "linguistics",
+      "info-theory"
+    ],
+    "coords": [
+      37.76,
+      -122.42
+    ],
+    "primarySourceUrl": "https://arxiv.org/abs/2005.14165",
+    "citation": "arXiv:2005.14165 (May 2020), 175B params"
+  },
+  {
+    "id": "alphafold-2021",
+    "yearStart": 2021,
+    "era": "modern",
+    "region": "London, UK",
+    "figure": "Jumper, Hassabis et al.",
+    "initials": "AF",
+    "lineages": [
+      "neural",
+      "info-theory"
+    ],
+    "coords": [
+      51.53,
+      -0.12
+    ],
+    "primarySourceUrl": "https://doi.org/10.1038/s41586-021-03819-2",
+    "citation": "Nature 596, pp. 583–589 (July 2021)"
+  },
+  {
+    "id": "instructgpt-2022",
+    "yearStart": 2022,
+    "era": "modern",
+    "region": "San Francisco, CA",
+    "figure": "Ouyang et al. (OpenAI)",
+    "initials": "RL",
+    "lineages": [
+      "neural",
+      "linguistics",
+      "control"
+    ],
+    "coords": [
+      37.76,
+      -122.42
+    ],
+    "primarySourceUrl": "https://openai.com/index/chatgpt/",
+    "citation": "Ouyang et al., arXiv:2203.02155 (Mar 2022); ChatGPT (Nov 30, 2022)",
+    "secondaryLinks": [
+      {
+        "label": "Introducing ChatGPT (Nov 30, 2022)",
+        "url": "https://openai.com/index/chatgpt/"
+      },
+      {
+        "label": "InstructGPT / RLHF Paper (arXiv:2203.02155)",
+        "url": "https://arxiv.org/abs/2203.02155"
+      }
+    ]
+  },
+  {
+    "id": "nobels-2024",
+    "yearStart": 2024,
+    "era": "modern",
+    "region": "Stockholm, Sweden",
+    "figure": "Hopfield, Hinton, Hassabis, Jumper & Baker",
+    "initials": "NP",
+    "lineages": [
+      "neural",
+      "info-theory"
+    ],
+    "coords": [
+      59.33,
+      18.07
+    ],
+    "primarySourceUrl": "https://www.nobelprize.org/prizes/physics/2024/summary/",
+    "citation": "Nobel Prizes in Physics & Chemistry (Oct 2024)",
+    "secondaryLinks": [
+      {
+        "label": "2024 Nobel Prize in Chemistry (Hassabis, Jumper & Baker)",
+        "url": "https://www.nobelprize.org/prizes/chemistry/2024/summary/"
+      }
+    ]
+  },
+  {
+    "id": "openai-o1-2024",
+    "yearStart": 2024,
+    "era": "modern",
+    "region": "San Francisco, CA",
+    "figure": "OpenAI",
+    "initials": "O1",
+    "lineages": [
+      "neural",
+      "formal-logic",
+      "control"
+    ],
+    "coords": [
+      37.76,
+      -122.42
+    ],
+    "primarySourceUrl": "https://openai.com/index/learning-to-reason-with-llms/",
+    "citation": "OpenAI o1 test-time reasoning (Sept 2024)",
+    "secondaryLinks": [
+      {
+        "label": "Introducing OpenAI o1-preview (Sept 12, 2024)",
+        "url": "https://openai.com/index/introducing-openai-o1-preview/"
+      }
+    ]
+  },
+  {
+    "id": "deepseek-r1-2025",
+    "yearStart": 2025,
+    "era": "modern",
+    "region": "Hangzhou, China",
+    "figure": "DeepSeek-AI (corr. Wenfeng Liang)",
+    "initials": "R1",
+    "lineages": [
+      "neural",
+      "formal-logic",
+      "control"
+    ],
+    "coords": [
+      30.27,
+      120.15
+    ],
+    "primarySourceUrl": "https://doi.org/10.1038/s41586-025-09422-z",
+    "citation": "arXiv:2501.12948; Nature 645(8081), pp. 633–638 (Sept 18, 2025)",
+    "secondaryLinks": [
+      {
+        "label": "arXiv:2501.12948 Preprint",
+        "url": "https://arxiv.org/abs/2501.12948"
+      }
+    ]
+  },
+  {
+    "id": "un-ai-panel-2026",
+    "yearStart": 2026,
+    "era": "modern",
+    "region": "New York, NY (UN)",
+    "figure": "UN General Assembly",
+    "initials": "UN",
+    "lineages": [
+      "control",
+      "formal-logic"
+    ],
+    "coords": [
+      40.75,
+      -73.97
+    ],
+    "primarySourceUrl": "https://www.un.org/en/",
+    "citation": "UN Resolution A/RES/79/325 (adopted Aug 26, 2025); 40 members appointed Feb 12, 2026"
+  },
+  {
+    "id": "frontier-2026",
+    "yearStart": 2026,
+    "era": "modern",
+    "region": "Stanford, CA (Global)",
+    "figure": "Stanford HAI",
+    "initials": "AI",
+    "lineages": [
+      "formal-logic",
+      "linguistics",
+      "neural",
+      "control",
+      "computation",
+      "info-theory"
+    ],
+    "coords": [
+      37.43,
+      -122.17
+    ],
+    "primarySourceUrl": "https://hai.stanford.edu/ai-index",
+    "citation": "Stanford HAI 2026 AI Index Report (April 2026)",
+    "secondaryLinks": [
+      {
+        "label": "OECD: AI in Society (2019 PDF)",
+        "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/06/artificial-intelligence-in-society_c0054fa1/eedfee77-en.pdf"
+      },
+      {
+        "label": "Tsinghua AI General Education Redbook",
+        "url": "https://aige.cs.tsinghua.edu.cn/redbook/en/index.html"
+      },
+      {
+        "label": "2026 AI Index Report (arXiv:2606.15708)",
+        "url": "https://arxiv.org/abs/2606.15708"
+      }
+    ]
+  }
 ]

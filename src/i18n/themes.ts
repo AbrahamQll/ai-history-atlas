@@ -10,18 +10,18 @@ export interface ThemeMeta {
 
 export const THEMES: ThemeMeta[] = [
   {
-    id: 'parchment',
-    name: 'Archival Folio',
-    tagline: 'Warm cotton rag paper, vermilion rubric & Prussian blue',
-    swatches: ['#f6f1e7', '#9a2a2a', '#1b4965'],
-    colorScheme: 'light',
-  },
-  {
     id: 'obsidian',
     name: 'Observatory',
     tagline: 'Deep graphite night, burnished brass & celadon teal',
     swatches: ['#0d1117', '#d4a259', '#58b3a6'],
     colorScheme: 'dark',
+  },
+  {
+    id: 'parchment',
+    name: 'Archival Folio',
+    tagline: 'Warm cotton rag paper, vermilion rubric & Prussian blue',
+    swatches: ['#f6f1e7', '#9a2a2a', '#1b4965'],
+    colorScheme: 'light',
   },
   {
     id: 'swiss',
@@ -46,4 +46,4 @@ export const THEMES: ThemeMeta[] = [
   },
 ];
 
-export const DEFAULT_THEME: ThemeId = 'parchment';
+export const DEFAULT_THEME: ThemeId = 'obsidian';

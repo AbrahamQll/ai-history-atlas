@@ -6,41 +6,8 @@
    ========================================================================== */
 
 :root,
-[data-theme="parchment"] {
-  --bg: #f6f1e7;
-  --surface: #fffdf8;
-  --surface-alt: #ede5d5;
-  --surface-elevated: #fffef9;
-  --ink: #1c1917;
-  --ink-secondary: #3a342e;
-  --ink-muted: #665e53;
-  --border: #d5cbb8;
-  --border-strong: #1c1917;
-  --accent: #9a2a2a;
-  --accent-ink: #ffffff;
-  --accent-soft: rgba(154, 42, 42, 0.1);
-  --accent-2: #1b4965;
-  --accent-2-soft: rgba(27, 73, 101, 0.11);
-  --accent-3: #4a5d23;
-  --accent-3-soft: rgba(74, 93, 35, 0.12);
-  --warn-bg: #f9efe1;
-  --warn-border: #c58f3f;
-  --warn-ink: #6e4512;
-  --radius: 2px;
-  --radius-sm: 2px;
-  --shadow-card: 0 1px 0 rgba(28, 25, 23, 0.06);
-  --shadow-drawer: -12px 0 40px rgba(28, 25, 23, 0.22);
-  --map-ocean: #ebe3d2;
-  --map-land: #fbf8f1;
-  --map-stroke: #b5a891;
-  --font-display: "Newsreader", "Amiri", "Noto Serif SC", "Noto Serif JP", "Noto Serif KR", Georgia, serif;
-  --font-sans: "IBM Plex Sans", "Vazirmatn", "IBM Plex Sans Arabic", system-ui, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
-  --bg-pattern: radial-gradient(rgba(28, 25, 23, 0.032) 1px, transparent 0);
-  --bg-pattern-size: 26px 26px;
-}
-
 [data-theme="obsidian"] {
+  color-scheme: dark;
   --bg: #0d1117;
   --surface: #151b23;
   --surface-alt: #1b232e;
@@ -74,7 +41,43 @@
   --bg-pattern-size: 32px 32px;
 }
 
+[data-theme="parchment"] {
+  color-scheme: light;
+  --bg: #f6f1e7;
+  --surface: #fffdf8;
+  --surface-alt: #ede5d5;
+  --surface-elevated: #fffef9;
+  --ink: #1c1917;
+  --ink-secondary: #3a342e;
+  --ink-muted: #665e53;
+  --border: #d5cbb8;
+  --border-strong: #1c1917;
+  --accent: #9a2a2a;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(154, 42, 42, 0.1);
+  --accent-2: #1b4965;
+  --accent-2-soft: rgba(27, 73, 101, 0.11);
+  --accent-3: #4a5d23;
+  --accent-3-soft: rgba(74, 93, 35, 0.12);
+  --warn-bg: #f9efe1;
+  --warn-border: #c58f3f;
+  --warn-ink: #6e4512;
+  --radius: 2px;
+  --radius-sm: 2px;
+  --shadow-card: 0 1px 0 rgba(28, 25, 23, 0.06);
+  --shadow-drawer: -12px 0 40px rgba(28, 25, 23, 0.22);
+  --map-ocean: #ebe3d2;
+  --map-land: #fbf8f1;
+  --map-stroke: #b5a891;
+  --font-display: "Newsreader", "Amiri", "Noto Serif SC", "Noto Serif JP", "Noto Serif KR", Georgia, serif;
+  --font-sans: "IBM Plex Sans", "Vazirmatn", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --bg-pattern: radial-gradient(rgba(28, 25, 23, 0.032) 1px, transparent 0);
+  --bg-pattern-size: 26px 26px;
+}
+
 [data-theme="swiss"] {
+  color-scheme: light;
   --bg: #fafafa;
   --surface: #ffffff;
   --surface-alt: #f0f0f0;
@@ -110,6 +113,7 @@
 }
 
 [data-theme="botanical"] {
+  color-scheme: light;
   --bg: #edf1eb;
   --surface: #f9fbf7;
   --surface-alt: #e0e7dc;
@@ -144,6 +148,7 @@
 }
 
 [data-theme="porcelain"] {
+  color-scheme: light;
   --bg: #f2f5f9;
   --surface: #ffffff;
   --surface-alt: #e4eaf3;

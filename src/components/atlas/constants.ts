@@ -4,10 +4,12 @@ export interface AtlasEvent {
   era: string;
   region: string;
   figure?: string;
+  lifespan?: string;
   initials?: string;
   lineages: string[];
   coords: [number, number];
   primarySourceUrl: string;
+  secondaryLinks?: Array<{ label: string; url: string }>;
   citation?: string;
   formula?: string;
   imageUrl?: string;

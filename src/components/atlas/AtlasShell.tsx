@@ -16,6 +16,30 @@ import {
 
 const WorldMap = lazy(() => import('./WorldMap'));
 const InteractiveLabs = lazy(() => import('./InteractiveLabs'));
+type LabId = import('./InteractiveLabs').LabId;
+
+const EVENT_TO_LAB: Record<string, { lab: LabId; label: string }> = {
+  'ramon-llull-1308': { lab: 'llull', label: 'Spin Llull Volvelle (Plate I)' },
+  'aristotle-prior-analytics': { lab: 'logic', label: 'Try Syllogism Checker (Plate III)' },
+  'boole-1854': { lab: 'logic', label: 'Try Boolean Relay Gates (Plate III)' },
+  'shannon-1937': { lab: 'logic', label: 'Try Switching Circuit Lab (Plate III)' },
+  'turing-1936': { lab: 'turing', label: 'Run Turing Machine Simulator (Plate IV)' },
+  'church-1936': { lab: 'turing', label: 'Explore Computability in Turing Lab (Plate IV)' },
+  'mcculloch-pitts-1943': { lab: 'neuron', label: 'Compare 1943 vs. 1958 Neuron (Plate II)' },
+  'rosenblatt-1958': { lab: 'neuron', label: 'Train 1958 Perceptron (Plate II)' },
+  'minsky-papert-1969': { lab: 'backprop', label: 'Solve XOR with 2-Layer Backprop (Plate VI)' },
+  'backprop-1986': { lab: 'backprop', label: 'Train Live Backprop MLP (Plate VI)' },
+  'lecun-cnn-1989': { lab: 'cnn', label: 'Explore 2D Convolution Lab (Plate VII)' },
+  'alexnet-2012': { lab: 'cnn', label: 'Explore CNN Feature Maps (Plate VII)' },
+  'shannon-1948': { lab: 'entropy', label: 'Measure Shannon Entropy (Plate VIII)' },
+  'bayes-1763': { lab: 'bayes', label: 'Run Bayes Belief Updater (Plate IX)' },
+  'gpt3-2020': { lab: 'bayes', label: 'Try Softmax Temperature Sampler (Plate IX)' },
+  'transformer-2017': { lab: 'attention', label: 'Inspect Self-Attention Weights (Plate X)' },
+};
+
+const VALID_LABS: LabId[] = [
+  'llull', 'neuron', 'logic', 'turing', 'gradient', 'backprop', 'cnn', 'entropy', 'bayes', 'attention',
+];
 
 type TabId = 'overview' | 'essay' | 'atlas' | 'catalogue' | 'labs' | 'sources';
 
@@ -107,10 +131,39 @@ export default function AtlasShell({
   const [query, setQuery] = useState('');
   const [onlyQuotes, setOnlyQuotes] = useState(false);
   const [onlyFormulas, setOnlyFormulas] = useState(false);
+  const [readFilter, setReadFilter] = useState<'all' | 'unread' | 'read'>('all');
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
   const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [activeLab, setActiveLab] = useState<LabId>('turing');
+  const [explored, setExplored] = useState<string[]>([]);
+  const [copiedKind, setCopiedKind] = useState<'plain' | 'bibtex' | 'link' | null>(null);
   const [cmdOpen, setCmdOpen] = useState(false);
   const [cmdQuery, setCmdQuery] = useState('');
+
+  // Load persisted reading progress
+  useEffect(() => {
+    try {
+      const raw = localStorage.getItem('ai-atlas-explored');
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)) setExplored(parsed);
+      }
+    } catch {}
+  }, []);
+
+  // Mark event as explored whenever opened
+  useEffect(() => {
+    if (!selectedId) return;
+    setCopiedKind(null);
+    setExplored((prev) => {
+      if (prev.includes(selectedId)) return prev;
+      const next = [...prev, selectedId];
+      try {
+        localStorage.setItem('ai-atlas-explored', JSON.stringify(next));
+      } catch {}
+      return next;
+    });
+  }, [selectedId]);
 
   const sortedEvents = useMemo(
     () => [...events].sort((a, b) => a.yearStart - b.yearStart),
@@ -130,18 +183,23 @@ export default function AtlasShell({
     if (ev && events.some((e) => e.id === ev)) {
       setSelectedId(ev);
     }
+    const lab = params.get('lab') as LabId | null;
+    if (lab && VALID_LABS.includes(lab)) {
+      setActiveLab(lab);
+    }
   }, [events]);
 
-  // Write hash when tab or selected event changes
+  // Write hash when tab, lab, or selected event changes
   useEffect(() => {
     const params = new URLSearchParams();
     params.set('tab', tab);
+    if (tab === 'labs') params.set('lab', activeLab);
     if (selectedId) params.set('event', selectedId);
     const nextHash = `#${params.toString()}`;
     if (window.location.hash !== nextHash) {
       history.replaceState(null, '', nextHash);
     }
-  }, [tab, selectedId]);
+  }, [tab, activeLab, selectedId]);
 
   // Keyboard shortcuts: Ctrl/Cmd+K, Escape, Arrow keys inside drawer
   useEffect(() => {
@@ -160,11 +218,16 @@ export default function AtlasShell({
       } else if (e.key === 'Escape') {
         if (cmdOpen) setCmdOpen(false);
         else if (selectedId) setSelectedId(null);
-      } else if (selectedId && !cmdOpen && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) {
+      } else if (selectedId && !cmdOpen && (e.key === 'ArrowRight' || e.key === 'ArrowLeft' || e.key.toLowerCase() === 'j' || e.key.toLowerCase() === 'k')) {
         const idx = sortedEvents.findIndex((x) => x.id === selectedId);
         if (idx === -1) return;
-        if (e.key === 'ArrowRight' && idx < sortedEvents.length - 1) setSelectedId(sortedEvents[idx + 1].id);
-        if (e.key === 'ArrowLeft' && idx > 0) setSelectedId(sortedEvents[idx - 1].id);
+        const goNext = e.key === 'ArrowRight' || e.key.toLowerCase() === 'j';
+        const goPrev = e.key === 'ArrowLeft' || e.key.toLowerCase() === 'k';
+        if (goNext && idx < sortedEvents.length - 1) setSelectedId(sortedEvents[idx + 1].id);
+        if (goPrev && idx > 0) setSelectedId(sortedEvents[idx - 1].id);
+      } else if (!cmdOpen && e.key.toLowerCase() === 'r' && !['INPUT', 'TEXTAREA', 'SELECT'].includes((e.target as HTMLElement)?.tagName || '')) {
+        const pick = sortedEvents[Math.floor(Math.random() * sortedEvents.length)];
+        if (pick) setSelectedId(pick.id);
       }
     };
     window.addEventListener('keydown', onKey);
@@ -192,6 +255,13 @@ export default function AtlasShell({
       .filter((e) => (lineage === 'all' ? true : e.lineages.includes(lineage)))
       .filter((e) => (onlyQuotes ? Boolean(eventsText[e.id]?.quote) : true))
       .filter((e) => (onlyFormulas ? Boolean(e.formula) : true))
+      .filter((e) =>
+        readFilter === 'all'
+          ? true
+          : readFilter === 'read'
+          ? explored.includes(e.id)
+          : !explored.includes(e.id)
+      )
       .filter((e) => {
         if (!q) return true;
         const t = eventsText[e.id];
@@ -204,7 +274,7 @@ export default function AtlasShell({
           (t?.displayDate || '').toLowerCase().includes(q)
         );
       });
-  }, [sortedEvents, eventsText, era, lineage, onlyQuotes, onlyFormulas, query]);
+  }, [sortedEvents, eventsText, era, lineage, onlyQuotes, onlyFormulas, readFilter, explored, query]);
 
   const cmdMatches = useMemo(() => {
     const q = cmdQuery.trim().toLowerCase();
@@ -232,7 +302,7 @@ export default function AtlasShell({
     { id: 'essay', label: ui.tabEssay },
     { id: 'atlas', label: ui.tabAtlas },
     { id: 'catalogue', label: ui.tabCatalogue, badge: String(events.length) },
-    { id: 'labs', label: ui.tabLabs, badge: '6' },
+    { id: 'labs', label: ui.tabLabs, badge: '10' },
     { id: 'sources', label: ui.tabSources },
   ];
 
@@ -243,6 +313,39 @@ export default function AtlasShell({
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const openRandom = () => {
+    const unread = sortedEvents.filter((e) => !explored.includes(e.id));
+    const pool = unread.length > 0 ? unread : sortedEvents;
+    const pick = pool[Math.floor(Math.random() * pool.length)];
+    if (pick) setSelectedId(pick.id);
+  };
+
+  const openLab = (lab: LabId) => {
+    setSelectedId(null);
+    setActiveLab(lab);
+    setTab('labs');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const copyText = (kind: 'plain' | 'bibtex' | 'link', text: string) => {
+    navigator.clipboard?.writeText(text).then(() => {
+      setCopiedKind(kind);
+      setTimeout(() => setCopiedKind((k) => (k === kind ? null : k)), 1800);
+    }).catch(() => {});
+  };
+
+  const hasActiveFilter = era !== 'all' || lineage !== 'all' || onlyQuotes || onlyFormulas || readFilter !== 'all' || query.trim() !== '';
+
+  const resetFilters = () => {
+    setEra('all');
+    setLineage('all');
+    setOnlyQuotes(false);
+    setOnlyFormulas(false);
+    setReadFilter('all');
+    setQuery('');
+  };
+
+  const exploredPct = Math.round((explored.length / Math.max(1, events.length)) * 100);
   const activeBirth = FOUR_BIRTHDATES[birthIdx];
 
   return (
@@ -264,7 +367,7 @@ export default function AtlasShell({
           <span><strong style={{ color: 'var(--ink)' }}>{events.length}</strong> Milestones</span>
           <span><strong style={{ color: 'var(--ink)' }}>{totalImages}</strong> Archival Images</span>
           <span><strong style={{ color: 'var(--ink)' }}>{LINEAGES.length}</strong> Lineages</span>
-          <span><strong style={{ color: 'var(--ink)' }}>6</strong> Interactive Labs</span>
+          <span><strong style={{ color: 'var(--ink)' }}>10</strong> Interactive Labs</span>
           <span><strong style={{ color: 'var(--ink)' }}>5</strong> Themes</span>
           <span>
             <strong style={{ color: isTranslated ? 'var(--accent-3)' : 'var(--accent)' }}>
@@ -272,6 +375,28 @@ export default function AtlasShell({
             </strong>{' '}
             {translatedCount}/{totalCount} {ui.localizedSuffix}
           </span>
+        </div>
+
+        {/* Reading Progress & Surprise Discovery Bar */}
+        <div className="mx-auto mt-5 flex max-w-xl flex-wrap items-center justify-center gap-3">
+          <div className="flex min-w-[200px] flex-1 items-center gap-2.5 text-start">
+            <span className="font-mono-archival shrink-0 text-[10px] uppercase tracking-[0.12em]" style={{ color: 'var(--ink-muted)' }}>
+              Explored {explored.length}/{events.length}
+            </span>
+            <div className="h-1.5 flex-1 overflow-hidden rounded-full" style={{ backgroundColor: 'var(--border)' }}>
+              <div className="h-full transition-all" style={{ width: `${exploredPct}%`, backgroundColor: 'var(--accent-3)' }} />
+            </div>
+            <span className="font-mono-archival text-[10px]" style={{ color: 'var(--accent-3)' }}>{exploredPct}%</span>
+          </div>
+          <button
+            type="button"
+            onClick={openRandom}
+            className="atlas-btn px-3 py-1 font-mono-archival text-[10px] font-semibold uppercase tracking-[0.12em]"
+            style={{ borderColor: 'var(--accent)', color: 'var(--accent)' }}
+            title="Shortcut: press R"
+          >
+            Surprise Me (R)
+          </button>
         </div>
       </header>
 
@@ -484,11 +609,11 @@ export default function AtlasShell({
                     Hands-On Studio
                   </span>
                   <div className="font-editorial mt-1 text-lg font-semibold" style={{ color: 'var(--ink)' }}>
-                    Open 6 Interactive Labs
+                    Open 10 Interactive Labs
                   </div>
                 </div>
                 <span className="text-xs font-medium" style={{ color: 'var(--accent)' }}>
-                  Volvelle, Neurons, Entropy, Gradient, Attention &rarr;
+                  Turing Machine, Backprop XOR, CNN, Bayes, Attention &rarr;
                 </span>
               </button>
             </div>
@@ -628,6 +753,24 @@ export default function AtlasShell({
               >
                 Equations
               </button>
+              <button
+                type="button"
+                onClick={() => setReadFilter((v) => (v === 'all' ? 'unread' : v === 'unread' ? 'read' : 'all'))}
+                className="atlas-btn px-3 py-2 text-xs font-medium"
+                style={readFilter !== 'all' ? { borderColor: 'var(--accent-3)', backgroundColor: 'var(--accent-3-soft)', color: 'var(--accent-3)' } : undefined}
+              >
+                {readFilter === 'all' ? 'Read: All' : readFilter === 'unread' ? 'Unread Only' : 'Explored Only'}
+              </button>
+              {hasActiveFilter && (
+                <button
+                  type="button"
+                  onClick={resetFilters}
+                  className="atlas-btn px-3 py-2 text-xs font-medium"
+                  style={{ color: 'var(--accent)' }}
+                >
+                  Reset
+                </button>
+              )}
               <div className="flex">
                 <button
                   type="button"
@@ -839,11 +982,11 @@ export default function AtlasShell({
       )}
 
       {/* ================================================================
-          VIEW 5: 6 INTERACTIVE LABS
+          VIEW 5: 10 INTERACTIVE LABS
          ================================================================ */}
       {tab === 'labs' && (
         <Suspense fallback={<LoadingPlate label="Loading Interactive Labs..." />}>
-          <InteractiveLabs />
+          <InteractiveLabs initialLab={activeLab} onLabChange={setActiveLab} />
         </Suspense>
       )}
 
@@ -956,6 +1099,11 @@ export default function AtlasShell({
                   {selEv.figure && (
                     <div className="mt-1 text-xs font-medium" style={{ color: 'var(--ink-muted)' }}>
                       {selEv.figure}
+                      {selEv.lifespan && (
+                        <span className="citation-ltr ms-1.5 font-mono-archival text-[11px] opacity-80">
+                          ({selEv.lifespan})
+                        </span>
+                      )}
                     </div>
                   )}
                 </div>
@@ -1037,6 +1185,71 @@ export default function AtlasShell({
                   Citation: {selEv.citation}
                 </div>
               )}
+
+              {/* Companion Interactive Lab CTA */}
+              {EVENT_TO_LAB[selEv.id] && (
+                <button
+                  type="button"
+                  onClick={() => openLab(EVENT_TO_LAB[selEv.id].lab)}
+                  className="atlas-btn flex w-full items-center justify-between px-4 py-2.5 text-xs font-semibold"
+                  style={{ borderColor: 'var(--accent-2)', backgroundColor: 'var(--accent-2-soft)', color: 'var(--accent-2)' }}
+                >
+                  <span>Hands-On Companion Lab: {EVENT_TO_LAB[selEv.id].label}</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </button>
+              )}
+
+              {/* Secondary Primary-Source PDFs & Archives (previously unrendered!) */}
+              {selEv.secondaryLinks && selEv.secondaryLinks.length > 0 && (
+                <div className="atlas-card space-y-2 p-4" style={{ backgroundColor: 'var(--surface-alt)' }}>
+                  <div className="font-mono-archival text-[10px] uppercase tracking-[0.16em]" style={{ color: 'var(--ink-muted)' }}>
+                    Additional Primary &amp; Archival Links
+                  </div>
+                  <div className="flex flex-col gap-1.5">
+                    {selEv.secondaryLinks.map((lnk) => (
+                      <a
+                        key={lnk.url}
+                        href={lnk.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="citation-ltr inline-flex items-center gap-1.5 text-xs font-medium underline"
+                        style={{ color: 'var(--accent-2)' }}
+                      >
+                        {lnk.label} <span aria-hidden="true">&nearr;</span>
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* Copy Citation / BibTeX / Share Link Utilities */}
+              <div className="flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  onClick={() => copyText('plain', `${selEv.figure || selText.title} (${selText.displayDate}). ${selEv.citation || selText.title}. ${selEv.primarySourceUrl}`)}
+                  className="atlas-btn px-2.5 py-1 font-mono-archival text-[10px]"
+                >
+                  {copiedKind === 'plain' ? '✓ Citation Copied' : 'Copy Citation'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const key = selEv.id.replace(/[^a-z0-9]/gi, '_');
+                    const bib = `@misc{${key},\n  author = {${selEv.figure || 'Unknown'}},\n  title = {${selText.title}},\n  year = {${Math.abs(selEv.yearStart)}},\n  note = {${selEv.citation || selText.displayDate}},\n  url = {${selEv.primarySourceUrl}}\n}`;
+                    copyText('bibtex', bib);
+                  }}
+                  className="atlas-btn px-2.5 py-1 font-mono-archival text-[10px]"
+                >
+                  {copiedKind === 'bibtex' ? '✓ BibTeX Copied' : 'Copy BibTeX'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => copyText('link', `${window.location.origin}${window.location.pathname}#tab=${tab}&event=${selEv.id}`)}
+                  className="atlas-btn px-2.5 py-1 font-mono-archival text-[10px]"
+                >
+                  {copiedKind === 'link' ? '✓ Link Copied' : 'Copy Share Link'}
+                </button>
+              </div>
             </div>
 
             {/* Footer Actions & Prev/Next */}

@@ -1,15 +1,33 @@
 import { useEffect, useState } from 'react';
 import MathFormula from './MathFormula';
+import TuringMachineLab from '../labs/TuringMachineLab';
+import XorBackpropLab from '../labs/XorBackpropLab';
+import ConvolutionLab from '../labs/ConvolutionLab';
+import BayesSoftmaxLab from '../labs/BayesSoftmaxLab';
 
-type LabId = 'llull' | 'neuron' | 'logic' | 'gradient' | 'entropy' | 'attention';
+export type LabId =
+  | 'llull'
+  | 'neuron'
+  | 'logic'
+  | 'gradient'
+  | 'entropy'
+  | 'attention'
+  | 'turing'
+  | 'backprop'
+  | 'cnn'
+  | 'bayes';
 
 const LAB_META: Array<{ id: LabId; plate: string; title: string; year: string }> = [
   { id: 'llull', plate: 'Plate I', title: 'Llull Volvelle', year: '1308' },
   { id: 'neuron', plate: 'Plate II', title: '1943 vs. 1958 Neuron', year: '1943 / 1958' },
   { id: 'logic', plate: 'Plate III', title: 'Syllogism & Relay Gates', year: '350 BCE / 1937' },
-  { id: 'gradient', plate: 'Plate IV', title: 'Gradient Descent', year: '1986' },
-  { id: 'entropy', plate: 'Plate V', title: 'Shannon Entropy', year: '1948' },
-  { id: 'attention', plate: 'Plate VI', title: 'Self-Attention', year: '2017' },
+  { id: 'turing', plate: 'Plate IV', title: 'Turing Machine', year: '1936' },
+  { id: 'gradient', plate: 'Plate V', title: 'Gradient Descent', year: '1986' },
+  { id: 'backprop', plate: 'Plate VI', title: 'XOR Backprop MLP', year: '1986' },
+  { id: 'cnn', plate: 'Plate VII', title: '2D Convolution CNN', year: '1989 / 2012' },
+  { id: 'entropy', plate: 'Plate VIII', title: 'Shannon Entropy', year: '1948' },
+  { id: 'bayes', plate: 'Plate IX', title: 'Bayes & Softmax', year: '1763 / 2020s' },
+  { id: 'attention', plate: 'Plate X', title: 'Self-Attention', year: '2017' },
 ];
 
 // Plate I — Llull
@@ -63,7 +81,7 @@ const ATT_SAMPLES = {
     defaultFocus: 6,
   },
   fa: {
-    label: 'فارسی',
+    label: 'فارسی (۱)',
     dir: 'rtl' as const,
     tokens: ['برنامه‌نویس', 'برنامه', 'را', 'منتشر', 'کرد', 'چون', 'آماده', 'بود'],
     weights: {
@@ -72,6 +90,17 @@ const ATT_SAMPLES = {
       1: [0.22, 0.08, 0.08, 0.30, 0.08, 0.04, 0.15, 0.05],
     } as Record<number, number[]>,
     defaultFocus: 6,
+  },
+  fa2: {
+    label: 'فارسی (علی/رضا)',
+    dir: 'rtl' as const,
+    tokens: ['علی', 'کتاب', 'را', 'به', 'رضا', 'داد،', 'چون', 'او', 'به', 'آن', 'نیاز', 'داشت.'],
+    weights: {
+      7: [0.18, 0.05, 0.02, 0.03, 0.48, 0.06, 0.04, 0.05, 0.02, 0.03, 0.02, 0.02],
+      9: [0.04, 0.56, 0.03, 0.02, 0.06, 0.05, 0.03, 0.06, 0.02, 0.04, 0.06, 0.03],
+      5: [0.30, 0.28, 0.04, 0.05, 0.22, 0.03, 0.01, 0.02, 0.01, 0.02, 0.01, 0.01],
+    } as Record<number, number[]>,
+    defaultFocus: 9,
   },
   ar: {
     label: 'العربية',
@@ -104,8 +133,23 @@ const XOR_DATA = [
   { x1: 1, x2: 1, t: 0 },
 ];
 
-export default function InteractiveLabs({ initialLab = 'llull' }: { initialLab?: LabId }) {
+export default function InteractiveLabs({
+  initialLab = 'turing',
+  onLabChange,
+}: {
+  initialLab?: LabId;
+  onLabChange?: (lab: LabId) => void;
+}) {
   const [plate, setPlate] = useState<LabId>(initialLab);
+
+  useEffect(() => {
+    setPlate(initialLab);
+  }, [initialLab]);
+
+  const selectPlate = (id: LabId) => {
+    setPlate(id);
+    onLabChange?.(id);
+  };
 
   // Plate I state
   const [r1, setR1] = useState(0);
@@ -212,14 +256,14 @@ export default function InteractiveLabs({ initialLab = 'llull' }: { initialLab?:
   return (
     <div className="space-y-6">
       {/* Lab Picker Strip */}
-      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
+      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
         {LAB_META.map((p) => {
           const active = plate === p.id;
           return (
             <button
               key={p.id}
               type="button"
-              onClick={() => setPlate(p.id)}
+              onClick={() => selectPlate(p.id)}
               className="atlas-btn flex flex-col items-start px-3 py-2.5 text-start"
               style={
                 active
@@ -553,6 +597,18 @@ export default function InteractiveLabs({ initialLab = 'llull' }: { initialLab?:
           </div>
         </figure>
       )}
+
+      {/* PLATE IV: Interactive Turing Machine (1936) */}
+      {plate === 'turing' && <TuringMachineLab />}
+
+      {/* PLATE VI: Live XOR Backpropagation MLP (1986) */}
+      {plate === 'backprop' && <XorBackpropLab />}
+
+      {/* PLATE VII: 2D Convolution & Max-Pooling Lab (1989 / 2012) */}
+      {plate === 'cnn' && <ConvolutionLab />}
+
+      {/* PLATE IX: Bayes' Theorem & Softmax Temperature Sampler */}
+      {plate === 'bayes' && <BayesSoftmaxLab />}
 
       {/* PLATE IV: Gradient Descent */}
       {plate === 'gradient' && (

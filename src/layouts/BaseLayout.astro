@@ -119,6 +119,17 @@ const extraSerif =
             </kbd>
           </button>
 
+          <!-- Quick Dark/Light Toggle -->
+          <button
+            id="theme-quick-toggle"
+            type="button"
+            class="atlas-btn flex items-center justify-center px-2 py-1.5 text-xs"
+            aria-label="Toggle dark or light theme"
+            title="Toggle Observatory (dark) / Archival Folio (light)"
+          >
+            <span id="theme-quick-icon" aria-hidden="true">☀</span>
+          </button>
+
           <!-- 5-Theme Switcher Popover -->
           <div class="relative">
             <button
@@ -229,8 +240,26 @@ const extraSerif =
         });
       };
 
-      const current = document.documentElement.getAttribute('data-theme') || 'parchment';
+      const current = document.documentElement.getAttribute('data-theme') || 'obsidian';
+      const quickToggle = document.getElementById('theme-quick-toggle');
+      const quickIcon = document.getElementById('theme-quick-icon');
+      const syncQuickIcon = (theme: string) => {
+        if (quickIcon) quickIcon.textContent = theme === 'obsidian' ? '☀' : '☾';
+      };
       syncThemeUI(current);
+      syncQuickIcon(current);
+
+      quickToggle?.addEventListener('click', () => {
+        const active = document.documentElement.getAttribute('data-theme') || 'obsidian';
+        const next = active === 'obsidian' ? 'parchment' : 'obsidian';
+        document.documentElement.setAttribute('data-theme', next);
+        try {
+          localStorage.setItem('ai-atlas-theme', next);
+        } catch {}
+        syncThemeUI(next);
+        syncQuickIcon(next);
+        window.dispatchEvent(new CustomEvent('atlas:theme-change', { detail: next }));
+      });
 
       menuBtn?.addEventListener('click', (e) => {
         e.stopPropagation();
@@ -248,6 +277,7 @@ const extraSerif =
             localStorage.setItem('ai-atlas-theme', theme);
           } catch {}
           syncThemeUI(theme);
+          syncQuickIcon(theme);
           menu?.classList.add('hidden');
           menuBtn?.setAttribute('aria-expanded', 'false');
           window.dispatchEvent(new CustomEvent('atlas:theme-change', { detail: theme }));
