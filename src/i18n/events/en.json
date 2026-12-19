@@ -1,0 +1,474 @@
+{
+  "homer-iliad": {
+    "title": "Homer's Iliad, Book 18 (Golden Handmaidens & Talos)",
+    "displayDate": "c. 8th c. BCE",
+    "summary": "In Hephaestus's forge, Homer describes self-moving tripods and golden attendants endowed with noos (mind/understanding), voice, strength, and learned skill—alongside later Greek tales of the bronze guardian Talos (Argonautica 4.1638-1688).",
+    "quote": "Golden handmaidens... in whom there is mind (noos) in their hearts, and voice and strength.",
+    "whyItMatters": "Establishes that humanity imagined manufactured beings possessing cognition—not merely puppets—nearly three millennia before electronic computers.",
+    "misconceptionCheck": "Strictly mythological imagination, not historical engineering evidence."
+  },
+  "panini-ashtadhyayi": {
+    "title": "Pāṇini's Aṣṭādhyāyī (Formal Generative Grammar)",
+    "displayDate": "c. 6th–4th c. BCE",
+    "summary": "Composed in ancient Gandhāra, this Sanskrit grammar encodes ~3,959–3,996 aphoristic sūtras with auxiliary phoneme classes (Śiva Sūtras), silent metadata markers (anubandhas), recursion, rule-scope inheritance (anuvṛtti), and conflict-resolution metarules capable of generating valid utterances algorithmically.",
+    "quote": "In 1967, P. Z. Ingerman formally proposed renaming Backus-Naur Form 'Panini-Backus Form' (Comm. ACM 10(3), p. 137).",
+    "whyItMatters": "Anticipated formal language theory, compiler grammars, and rule-based symbolic generation by over two thousand years.",
+    "misconceptionCheck": "A generative linguistic system rather than a machine—yet closer to modern computer science syntax than most Western timelines acknowledge."
+  },
+  "mohism-logic": {
+    "title": "Mohism & Later Mohist Canons (Chinese Logic)",
+    "displayDate": "c. 5th–3rd c. BCE",
+    "summary": "Founded by Mozi, the Mohist school developed an independent East Asian tradition of formal argumentation, semantic disputation, analogical reasoning, and epistemological tests for distinguishing valid from invalid propositions.",
+    "whyItMatters": "Demonstrates that systematic analysis of inference and language arose independently in China, parallel to Aristotle in Greece and grammarians/logicians in India.",
+    "misconceptionCheck": "Focuses on debate, semantics, and practical classification rather than axiomatic symbolic calculus."
+  },
+  "aristotle-politics": {
+    "title": "Aristotle's Politics I.4 (Automation Thought Experiment)",
+    "displayDate": "c. 350 BCE",
+    "summary": "Poses history's earliest economic thought experiment on autonomous labor: if shuttles wove and quills played harps on command, master-craftsmen would need no assistants and masters no slaves.",
+    "quote": "If every tool could perform its own work when ordered, or by seeing what to do in advance...",
+    "whyItMatters": "Connects autonomous machinery directly to labor replacement and social organization—the exact economic question dominating AI policy in 2026.",
+    "misconceptionCheck": "Philosophical speculation rather than mechanical design (1253b-1254a)."
+  },
+  "aristotle-prior-analytics": {
+    "title": "Aristotle's Prior Analytics (Syllogistic Logic)",
+    "displayDate": "c. 350 BCE",
+    "summary": "By substituting abstract letters (A, B, C) for concrete nouns, Aristotle proved that logical validity depends strictly on structural form rather than subject matter.",
+    "whyItMatters": "Decoupling form from meaning made it conceivable for a mindless mechanism to derive valid conclusions—the intellectual ancestor of Symbolic AI.",
+    "misconceptionCheck": "Aristotle did not invent computation; modern analogies comparing premises/rules/conclusion to input/compute/output are conceptual, not literal."
+  },
+  "liezi-yan-shi": {
+    "title": "Liezi, Ch. 5: Yan Shi's Modular Automaton",
+    "displayDate": "Trad. 5th–4th c. BCE; text c. 4th c. CE",
+    "summary": "The artificer Yan Shi presents King Mu of Zhou with a singing, dancing humanoid built from leather, wood, glue, and lacquer. Removing internal organs selectively disables speech, sight, or walking.",
+    "whyItMatters": "One of the earliest articulations of functionalism: complex behavior emerging from interconnected modular physical components.",
+    "misconceptionCheck": "Source-critical note: while attributed to Warring States master Lie Yukou, modern philologists (incl. A. C. Graham) date the received recension edited by Zhang Zhan to ~4th c. CE."
+  },
+  "antikythera-mechanism": {
+    "title": "The Antikythera Mechanism (Analog Astronomical Computer)",
+    "displayDate": "c. 2nd c. BCE",
+    "summary": "Recovered from a Roman-era shipwreck off Greece and decoded via 3D X-ray tomography (Nature, Nov 2006), this bronze geared device tracked planetary/lunar positions, astronomical cycles, and eclipses using intricate epicyclic gear trains.",
+    "whyItMatters": "Proves antiquity actually engineered sophisticated mathematical analog computing hardware, not merely mythological automata.",
+    "misconceptionCheck": "A dedicated astronomical calculator, not a general-purpose programmable computer or thinking machine."
+  },
+  "hero-alexandria": {
+    "title": "Hero of Alexandria (Pneumatica & Automata)",
+    "displayDate": "c. 1st c. CE (fl. 62 CE)",
+    "summary": "Documented Hellenistic theatrical automata powered by falling weights, knotted ropes, steam, and water siphons—moving doors, singing birds, and miniature multi-scene plays.",
+    "whyItMatters": "Established rigorous physical mechanical engineering precedents transmitted through Byzantium into the Islamic Golden Age.",
+    "misconceptionCheck": "Older sources date Hero to the 3rd–2nd c. BCE, but modern consensus places him in the 1st c. CE (anchored by his mention of a 62 CE lunar eclipse). Open-loop sequences only."
+  },
+  "nyaya-sutras": {
+    "title": "Nyāya Sūtras (Indian Five-Step Inference)",
+    "displayDate": "c. 2nd c. CE",
+    "summary": "Attributed to Akṣapāda Gautama, the Nyāya Sūtras codified classical Indian epistemology (pramāṇa) and a rigorous five-step syllogism (proposition, reason, universal example, application, conclusion) for structured debate and inference.",
+    "whyItMatters": "Provided one of the ancient world's most explicit frameworks combining deductive structure with empirical concomitance.",
+    "misconceptionCheck": "Built for rigorous human epistemology and debate, distinct from modern symbolic logic machines."
+  },
+  "talmud-sanhedrin": {
+    "title": "Babylonian Talmud: Sanhedrin 65b (The Silent Man)",
+    "displayDate": "Compiled c. 5th-6th c. CE",
+    "summary": "Records that Rava created a man (gavra) and sent him to Rabbi Zeira. When Rabbi Zeira spoke to him, he gave no reply—and was returned to dust.",
+    "quote": "Rabbi Zeira spoke to him, but he did not answer.",
+    "whyItMatters": "Long before the Turing Test, ancient thinkers used conversational language as the diagnostic line dividing an animated artifact from true intelligence.",
+    "misconceptionCheck": "Predates the famous medieval Prague Golem legends by roughly a millennium."
+  },
+  "al-khwarizmi": {
+    "title": "Al-Khwarizmi & The Birth of 'Algorithm'",
+    "displayDate": "c. 820 CE",
+    "summary": "Persian mathematician working at Baghdad's House of Wisdom. His systematic arithmetic and algebraic treatises Latinized his name to Algoritmi—literally giving computing the word 'algorithm'.",
+    "whyItMatters": "Formalized finite, unambiguous, repeatable step-by-step procedures—the conceptual unit of all software and AI.",
+    "misconceptionCheck": "Often completely omitted in AI histories even when asked in Persian—a vivid example of English-web retrieval bias."
+  },
+  "banu-musa": {
+    "title": "Banu Musa Brothers: Book of Ingenious Devices",
+    "displayDate": "c. 850 CE",
+    "summary": "Three brothers in Baghdad documented ~100 pneumatic, hydraulic, and self-regulating mechanical devices, including a hydro-powered automatic flute player controlled by interchangeable pegs on a rotating cylinder.",
+    "whyItMatters": "Introduced early programmable sequencing and automatic two-position feedback valves.",
+    "misconceptionCheck": "The famous '~100 devices' count belongs to the Banu Musa brothers (Kitab al-Hiyal)—frequently misattributed to al-Jazari."
+  },
+  "al-jazari-1206": {
+    "title": "Al-Jazari: Book of Knowledge of Ingenious Mechanical Devices",
+    "displayDate": "1206 CE",
+    "summary": "Court engineer in Artuqid Diyarbakir who documented ~50 mechanical devices across six categories (trans. Donald R. Hill, 1974), including camshafts, precision flow regulators, the Elephant Clock (Met Museum folio 57.51.23), and a musical boat automaton.",
+    "whyItMatters": "Demonstrated continuous closed-loop fluid feedback and physically encoded behavioral sequences.",
+    "misconceptionCheck": "Historians do NOT know al-Jazari's exact birth year (commonly misstated as '1136'), and his surviving treatise covers ~50 devices rather than '100+'."
+  },
+  "ramon-llull-1308": {
+    "title": "Ramon Llull: Ars generalis ultima & Ars brevis",
+    "displayDate": "1305-1308 CE",
+    "summary": "Catalan philosopher (pronounced roughly 'Yoo-ee' / /lul/) who constructed concentric rotating paper disks inscribed with primitive conceptual symbols to mechanically generate propositions and proofs.",
+    "whyItMatters": "History's first mechanical combinatorial logic device—directly studied and cited by Leibniz over three centuries later.",
+    "misconceptionCheck": "Completed 1305-1308 (Ars brevis 1308; earlier Ars ~1274), not simply '1300' as often rounded."
+  },
+  "descartes-1637": {
+    "title": "Rene Descartes: Discourse on the Method (Part V)",
+    "displayDate": "1637 CE",
+    "summary": "Described animal bodies as purely mechanical automata while asserting that flexible human language and general-purpose reason could never be reproduced by fixed organs alone.",
+    "whyItMatters": "Set the exact philosophical hurdle—open-ended language & generality—that Alan Turing addressed three centuries later.",
+    "misconceptionCheck": "Mind-body dualism framed machines as reflex responders lacking general understanding."
+  },
+  "pascaline-1642": {
+    "title": "Blaise Pascal's Pascaline",
+    "displayDate": "1642 CE",
+    "summary": "Mechanical gear-driven adding machine incorporating an automatic carry mechanism to perform reliable addition and subtraction.",
+    "whyItMatters": "Proved physically that a mental cognitive task (arithmetic) could be offloaded to inert metal gears.",
+    "misconceptionCheck": "A dedicated calculator, not programmable or general-purpose."
+  },
+  "hobbes-1651": {
+    "title": "Thomas Hobbes: Leviathan (Ch. 5, Reason as Reckoning)",
+    "displayDate": "1651 CE",
+    "summary": "Rejected immaterial dualism for thought itself, explicitly defining human reason as symbolic arithmetic over agreed-upon names.",
+    "quote": "For Reason, in this sense, is nothing but Reckoning (that is, Adding and Substracting) of the Consequences of generall names agreed upon...",
+    "whyItMatters": "The clearest 17th-century manifesto of computationalism—the core assumption behind modern cognitive science and AI.",
+    "misconceptionCheck": "A bold philosophical thesis without formal calculus or machinery."
+  },
+  "leibniz-1666": {
+    "title": "Leibniz: De Arte Combinatoria & Calculus Ratiocinator",
+    "displayDate": "1666 CE",
+    "summary": "Inspired by Llull, proposed a universal formal language (characteristica universalis) and a mechanical reasoning calculus so human disputes could be solved by calculation, alongside advancing binary arithmetic.",
+    "quote": "Calculemus! (Let us calculate!)",
+    "whyItMatters": "Anticipated formal knowledge representation, automated theorem proving, and Symbolic AI.",
+    "misconceptionCheck": "Remained an unfinished research program rather than a completed working machine."
+  },
+  "leibniz-mill-1714": {
+    "title": "Leibniz's Monadology Section 17 ('The Mill Argument')",
+    "displayDate": "1714 CE",
+    "summary": "Asked readers to imagine enlarging a thinking machine to the size of a windmill and walking inside: you would observe only gears pushing gears—never a perception or conscious experience.",
+    "quote": "We should only find on visiting it, pieces which push one against another, but never anything by which to explain a perception.",
+    "whyItMatters": "Authored the first enduring philosophical critique of machine consciousness—directly echoing modern Chinese Room and hard-problem debates.",
+    "misconceptionCheck": "Shows Leibniz championed mechanical reasoning while remaining skeptical that mechanism alone yields qualia."
+  },
+  "bayes-1763": {
+    "title": "Thomas Bayes: Inverse Probability (Bayes' Theorem)",
+    "displayDate": "1763 CE",
+    "summary": "Communicated posthumously to the Royal Society by Richard Price in Philosophical Transactions, Bayes's essay formulated updating belief in a hypothesis from observed evidence.",
+    "whyItMatters": "Established the mathematical core of Bayesian networks, statistical inference, uncertainty modeling, and modern probabilistic machine learning.",
+    "misconceptionCheck": "Posthumously published and substantially generalized later by Pierre-Simon Laplace."
+  },
+  "jacquard-loom-1804": {
+    "title": "Joseph Marie Jacquard: Punched-Card Loom",
+    "displayDate": "1804 CE",
+    "summary": "Controlled complex woven silk patterns automatically via interchangeable chains of perforated cards—separating physical machinery from external, swappable symbolic instructions.",
+    "whyItMatters": "Directly inspired Babbage's Operation Cards, Lovelace's loom metaphor, and a century of punched-card data processing.",
+    "misconceptionCheck": "Executes stored fixed patterns without branching or computation of arbitrary state."
+  },
+  "babbage-analytical": {
+    "title": "Charles Babbage: The Analytical Engine",
+    "displayDate": "1830s (c. 1837)",
+    "summary": "Designed a steam-powered general-purpose programmable computer with a Store (memory), Mill (CPU/ALU), Operation Cards (instructions), Variable Cards (data), conditional branching, and loops.",
+    "whyItMatters": "Shifted engineering from single-purpose calculators (Difference Engine) to universal instruction-driven architecture.",
+    "misconceptionCheck": "Never fully constructed during Babbage's lifetime due to precision-machining and funding limits."
+  },
+  "lovelace-1843": {
+    "title": "Ada Lovelace: Notes A–G on the Analytical Engine",
+    "displayDate": "1843 CE",
+    "summary": "Published in Taylor's Scientific Memoirs (Vol. 3, pp. 666–731) alongside her translation of Menabrea's memoir. Note G presents a looped Bernoulli-number algorithm, and Note A leaps from arithmetic to general symbol manipulation (including music).",
+    "quote": "We may say most aptly, that the Analytical Engine weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves.",
+    "whyItMatters": "Both envisioned universal symbolic AI AND articulated 'Lady Lovelace's Objection': the machine has 'no pretensions whatever to originate anything.'",
+    "misconceptionCheck": "Turing spent a dedicated section of his 1950 paper refuting Lovelace's objection using learning machines."
+  },
+  "boole-1854": {
+    "title": "George Boole: The Laws of Thought",
+    "displayDate": "1847 / 1854 CE",
+    "summary": "Building on The Mathematical Analysis of Logic (1847), transformed Aristotelian logic into binary algebra (AND, OR, NOT) obeying exact algebraic equations.",
+    "whyItMatters": "Laid the mathematical language implemented inside every digital processor, memory cell, and logic gate.",
+    "misconceptionCheck": "Boole worked purely mathematically; electrical implementation waited 83 years for Shannon's 1937 thesis."
+  },
+  "frege-1879": {
+    "title": "Gottlob Frege: Begriffsschrift",
+    "displayDate": "1879 CE",
+    "summary": "Created modern first-order predicate logic with quantifiers (for all x, there exists x) and rigorous relational syntax.",
+    "whyItMatters": "Made mathematical proofs, formal semantics, automated theorem proving, and modern knowledge graphs expressible.",
+    "misconceptionCheck": "Far more expressive than Aristotle's class-based syllogisms."
+  },
+  "godel-1931": {
+    "title": "Kurt Godel: Incompleteness Theorems",
+    "displayDate": "1931 CE",
+    "summary": "Proved any consistent formal axiomatic system rich enough for basic arithmetic contains true statements unprovable within that system.",
+    "whyItMatters": "Shattered Hilbert's dream of completely mechanizing all mathematical truth and forced the formal definition of computability.",
+    "misconceptionCheck": "Frequently misused to argue AI is 'impossible'—a fallacy Turing already addressed in 1950."
+  },
+  "church-1936": {
+    "title": "Alonzo Church: Lambda Calculus & Undecidability",
+    "displayDate": "1936 CE",
+    "summary": "Independently formalized effective computation via pure anonymous functions (lambda calculus), proving Hilbert's Entscheidungsproblem has no general solution.",
+    "whyItMatters": "Directly inspired functional programming languages including John McCarthy's Lisp (1958).",
+    "misconceptionCheck": "Equivalent in computational power to Turing machines (the Church-Turing thesis)."
+  },
+  "turing-1936": {
+    "title": "Alan Turing: On Computable Numbers",
+    "displayDate": "1936-1937 CE",
+    "summary": "Defined an abstract tape-based computing machine and proved a single Universal Turing Machine can simulate any other computable procedure by reading its description as data (Proc. LMS s2-42, pp. 230-265).",
+    "whyItMatters": "Provided the theoretical foundation of stored-program computers and software-based AI.",
+    "misconceptionCheck": "Turing did not build electronic AI in 1936—he established the mathematical limits and universality of computation."
+  },
+  "shannon-1937": {
+    "title": "Claude Shannon's MIT Master's Thesis",
+    "displayDate": "1937 CE",
+    "summary": "'A Symbolic Analysis of Relay and Switching Circuits' proved Boolean algebra maps directly onto physical electrical relay switches (published in AIEE Transactions, 1938).",
+    "whyItMatters": "The literal engineering bridge converting 19th-century symbolic logic into digital computer hardware.",
+    "misconceptionCheck": "Widely called the most consequential master's thesis of the 20th century, yet often omitted from AI histories."
+  },
+  "mcculloch-pitts-1943": {
+    "title": "McCulloch & Pitts: Logical Calculus of Nervous Activity",
+    "displayDate": "1943 CE",
+    "summary": "Modeled idealized binary neurons with unweighted excitatory inputs (+1) and absolute inhibitory vetoes in discrete time steps (Bull. Math. Biophysics 5, pp. 115-133), proving networks implement propositional logic.",
+    "whyItMatters": "Fused neuroscience and mathematical logic—birth of the artificial neural network concept.",
+    "misconceptionCheck": "CRITICAL CORRECTION: Many modern AI summaries anachronistically display Rosenblatt's 1958 weighted-sum formula here. The 1943 model had NO learnable real-valued weights and NO training algorithm."
+  },
+  "wiener-1948": {
+    "title": "Norbert Wiener: Cybernetics",
+    "displayDate": "1948 CE",
+    "summary": "Unified feedback loops, control theory, and communication across living organisms and engineered machines.",
+    "whyItMatters": "Directly shaped robotics, adaptive control, autonomous navigation, and closed-loop reinforcement learning.",
+    "misconceptionCheck": "Cybernetics and AI diverged into separate academic camps in the 1950s—McCarthy coined 'AI' partly to break away from Wiener's term."
+  },
+  "shannon-1948": {
+    "title": "Claude Shannon: Mathematical Theory of Communication",
+    "displayDate": "July & Oct 1948",
+    "summary": "Defined information quantitatively in bits and introduced Shannon entropy H(X) = -sum p(x) log2 p(x) (Bell System Technical Journal 27, pp. 379-423, 623-656).",
+    "whyItMatters": "Cross-entropy is the exact mathematical loss function used to train modern large language models.",
+    "misconceptionCheck": "Measures statistical uncertainty, not semantic meaning."
+  },
+  "hebb-1949": {
+    "title": "Donald Hebb: The Organization of Behavior",
+    "displayDate": "1949 CE",
+    "summary": "Proposed Hebbian synaptic plasticity: repeated co-activation of connected neurons strengthens their synaptic connection.",
+    "whyItMatters": "Supplied the biological learning principle missing from McCulloch & Pitts (1943)—inspiring neural learning rules and Hopfield networks.",
+    "misconceptionCheck": "A biological postulate rather than a full gradient-based algorithm."
+  },
+  "turing-1950": {
+    "title": "Alan Turing: Computing Machinery and Intelligence",
+    "displayDate": "October 1950",
+    "summary": "Published in Mind (Vol. 59, No. 236, pp. 433-460). Replaced 'Can machines think?' with the Imitation Game, rebutted nine objections (incl. Lovelace, Godel, consciousness), and proposed educating a child-like learning machine.",
+    "quote": "I propose to consider the question, 'Can machines think?'",
+    "whyItMatters": "Shifted AI from metaphysics to empirical behavioral testing and anticipated machine learning from experience.",
+    "misconceptionCheck": "Turing treated the Imitation Game as a pragmatic benchmark, not a complete definition of consciousness."
+  },
+  "snarc-1951": {
+    "title": "Minsky & Edmonds: SNARC",
+    "displayDate": "1951 CE",
+    "summary": "Built at Princeton from 40 vacuum tubes and clutches to simulate a stochastic analog reinforcement-learning neural maze solver (a 'virtual rat').",
+    "whyItMatters": "Widely regarded as the first built hardware neural-network learning machine.",
+    "misconceptionCheck": "Hardwired analog machine—long before general-purpose digital GPU training."
+  },
+  "dartmouth-1955": {
+    "title": "Dartmouth Proposal (Formal Naming of AI)",
+    "displayDate": "Aug 31, 1955 / Summer 1956",
+    "summary": "John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon drafted the proposal coining 'artificial intelligence' for the summer 1956 workshop at Dartmouth College.",
+    "quote": "Every aspect of learning or any other feature of intelligence can in principle be so precisely described that a machine can be made to simulate it.",
+    "whyItMatters": "Formally established AI as an independent scientific research discipline with language, abstraction, problem solving, and self-improvement on its agenda.",
+    "misconceptionCheck": "The proposal and name date to August 31, 1955; the workshop itself occurred in Summer 1956."
+  },
+  "logic-theorist-1956": {
+    "title": "Newell, Simon & Shaw: The Logic Theorist",
+    "displayDate": "1955–1956 CE",
+    "summary": "Symbolic heuristic-search program (RAND Corporation Paper P-868, July 1956) that proved 38 of the first 52 theorems from Chapter 2 of Russell & Whitehead's Principia Mathematica.",
+    "whyItMatters": "Widely celebrated as the first working AI program, launching Symbolic AI ('GOFAI') alongside the 1959 General Problem Solver.",
+    "misconceptionCheck": "Development started in late 1955; showcased at the 1956 Dartmouth workshop."
+  },
+  "lisp-1958": {
+    "title": "John McCarthy: Lisp Programming Language",
+    "displayDate": "1958 CE",
+    "summary": "Created at MIT drawing directly on Church's lambda calculus, introducing recursive list processing, symbolic expressions, and garbage collection.",
+    "whyItMatters": "Became the lingua franca of AI laboratories for over three decades.",
+    "misconceptionCheck": "Still influences modern functional programming and code-as-data metaprogramming."
+  },
+  "rosenblatt-1958": {
+    "title": "Frank Rosenblatt: The Perceptron",
+    "displayDate": "November 1958",
+    "summary": "Introduced learnable real-valued weights, a bias term, and an error-driven update rule (Psychological Review 65(6), pp. 386-408) so machines could learn linear classifiers from labeled examples.",
+    "whyItMatters": "First practical algorithmic bridge from McCulloch-Pitts logic to trainable statistical neural networks.",
+    "misconceptionCheck": "Sensationalized newspaper coverage promised 'conscious' machines—provoking the harsh 1969 theoretical backlash."
+  },
+  "samuel-1959": {
+    "title": "Arthur Samuel: Checkers & 'Machine Learning'",
+    "displayDate": "1959 CE",
+    "summary": "IBM researcher whose checkers program improved steadily by playing against itself and evaluating board positions—popularizing the term 'machine learning'.",
+    "whyItMatters": "Demonstrated empirically that programs could learn to outperform their own programmers.",
+    "misconceptionCheck": "Early tabular/heuristic weight learning rather than deep neural networks."
+  },
+  "dendral-1965": {
+    "title": "DENDRAL (First Major Expert System)",
+    "displayDate": "1965-1970s",
+    "summary": "Developed at Stanford by Feigenbaum, Buchanan, and Lederberg to infer molecular structures from mass spectrometry data using explicit domain-expert rules.",
+    "whyItMatters": "Proved narrow domain knowledge + symbolic inference could outperform unaided novices on real scientific tasks.",
+    "misconceptionCheck": "Continued expanding well into the 1970s—not strictly finished in 1970."
+  },
+  "eliza-1966": {
+    "title": "Joseph Weizenbaum: ELIZA",
+    "displayDate": "1966 CE",
+    "summary": "Pattern-matching script engine at MIT (famously running the 'DOCTOR' Rogerian therapist persona) that generated surprisingly convincing conversational replies.",
+    "whyItMatters": "Created the first famous chatbot—and exposed the 'ELIZA effect': humans effortlessly projecting empathy and mind onto shallow text templates.",
+    "misconceptionCheck": "Had zero semantic understanding; Weizenbaum himself became an outspoken critic of anthropomorphic AI claims."
+  },
+  "shakey-1966": {
+    "title": "SRI International: Shakey the Robot",
+    "displayDate": "1966-1972 CE",
+    "summary": "First mobile robot integrating perception, symbolic world modeling, logical planning (STRIPS), and physical navigation—also driving development of the A* search algorithm.",
+    "whyItMatters": "Directly birthed autonomous robotics and classical planning pipelines still used in pathfinding today.",
+    "misconceptionCheck": "Extremely slow in real time, pausing minutes between actions to compute plans over room-sized mainframes."
+  },
+  "minsky-papert-1969": {
+    "title": "Minsky & Papert: Perceptrons",
+    "displayDate": "1969 CE",
+    "summary": "Mathematically proved that single-layer perceptrons cannot solve non-linearly separable functions such as XOR (exclusive OR).",
+    "whyItMatters": "Chilled neural-network research funding for over a decade, giving Symbolic AI institutional dominance throughout the 1970s.",
+    "misconceptionCheck": "The proof only limited single-layer perceptrons—multi-layer networks overcome XOR, once backpropagation arrived."
+  },
+  "lighthill-1973": {
+    "title": "Sir James Lighthill Report & First AI Winter",
+    "displayDate": "July 1972 / 1973 CE",
+    "summary": "Commissioned by the UK Science Research Council, Lighthill diagnosed 'combinatorial explosion'—toy-world algorithms collapsing when scaled to real-world complexity—triggering UK/US funding cuts (c. 1973–1980).",
+    "whyItMatters": "AI's first systemic reckoning between inflated promises and mathematical/hardware reality.",
+    "misconceptionCheck": "Drafted July 1972, formally published in Artificial Intelligence: A Paper Symposium (1973)."
+  },
+  "searle-chinese-room-1980": {
+    "title": "John Searle: The Chinese Room Argument",
+    "displayDate": "1980 CE",
+    "summary": "Published in Behavioral and Brain Sciences (3(3), pp. 417–457), Searle imagined an English speaker inside a room manipulating Chinese symbols strictly via an English rulebook—producing fluent answers with zero comprehension.",
+    "whyItMatters": "Sharpened the distinction between 'weak AI' (useful simulation) and 'strong AI' (genuine semantic understanding and consciousness), echoing Leibniz's 1714 Mill.",
+    "misconceptionCheck": "Remains intensely debated; critics argue the entire room-plus-rules system, not the clerk alone, understands."
+  },
+  "xcon-1980": {
+    "title": "XCON (R1) & The Expert Systems Boom",
+    "displayDate": "1980-1987 CE",
+    "summary": "Commercial rule-based system at DEC configuring VAX computers alongside Japan's Fifth Generation Project (1982) and MYCIN—until brittle maintenance costs and Lisp-machine collapse triggered the Second AI Winter (c. 1987-1993).",
+    "whyItMatters": "Showed commercial AI value in narrow domains while proving hand-coded IF-THEN rules hit an unsustainable maintenance wall.",
+    "misconceptionCheck": "Both winters stemmed from mismatch between economic expectations and available compute/data/algorithms."
+  },
+  "hopfield-1982": {
+    "title": "John Hopfield: Associative Memory Networks",
+    "displayDate": "1982 CE",
+    "summary": "Mapped recurrent neural networks onto statistical-physics spin-glass energy landscapes, showing networks store and reconstruct patterns as energy minima.",
+    "whyItMatters": "Re-energized neural computation via physics—earning a share of the 2024 Nobel Prize in Physics.",
+    "misconceptionCheck": "Connected physics directly to machine learning alongside Hinton's Boltzmann machines."
+  },
+  "backprop-1986": {
+    "title": "Backpropagation Revival (Nature 323)",
+    "displayDate": "October 9, 1986",
+    "summary": "Rumelhart, Hinton, and Williams showed multi-layer neural networks learn internal feature representations automatically by propagating error gradients backward (Nature 323, pp. 533-536).",
+    "whyItMatters": "Unblocked deep neural network training—remaining the core optimization algorithm of modern AI.",
+    "misconceptionCheck": "Popularized—not first invented—in 1986; built on reverse-mode automatic differentiation by Linnainmaa (1970) and Werbos (1974)."
+  },
+  "lecun-cnn-1989": {
+    "title": "Yann LeCun: Backprop CNNs for ZIP Codes",
+    "displayDate": "1989 CE",
+    "summary": "Applied backpropagation to Convolutional Neural Networks (CNNs) at Bell Labs to recognize handwritten postal digits—later culminating in LeNet-5.",
+    "whyItMatters": "Demonstrated practical real-world visual pattern recognition without hand-engineered edge detectors.",
+    "misconceptionCheck": "Precursor to GPU-scaled AlexNet (2012)."
+  },
+  "deep-blue-1997": {
+    "title": "IBM Deep Blue Defeats Garry Kasparov",
+    "displayDate": "May 1997",
+    "summary": "Won a six-game match (3.5-2.5) against the reigning world chess champion using specialized chess ASICs evaluating ~200 million positions per second.",
+    "whyItMatters": "Symbolic/search-based milestone proving machines could surpass elite human strategic play in a complete-information domain.",
+    "misconceptionCheck": "Relied on engineered heuristic search and custom hardware—not general learning or neural intuition."
+  },
+  "lstm-1997": {
+    "title": "Hochreiter & Schmidhuber: LSTM Networks",
+    "displayDate": "1997 CE",
+    "summary": "Introduced gated memory cells solving the vanishing-gradient problem for long sequential data (Neural Computation 9(8), pp. 1735-1780).",
+    "whyItMatters": "Powered speech recognition, machine translation, and smartphones worldwide for two decades prior to Transformers.",
+    "misconceptionCheck": "Remained sequential step-by-step computation, limiting massive parallel training."
+  },
+  "imagenet-2009": {
+    "title": "ImageNet (Fei-Fei Li et al.)",
+    "displayDate": "2009 CE",
+    "summary": "Assembled millions of human-labeled web images spanning thousands of object categories as a public vision benchmark.",
+    "whyItMatters": "Provided the missing data pillar alongside algorithms (1986) and GPU hardware—catalyzing the deep learning revolution.",
+    "misconceptionCheck": "Shifted AI culture toward large standardized datasets and open benchmarking."
+  },
+  "alexnet-2012": {
+    "title": "AlexNet & The Deep Learning Era (NeurIPS 25)",
+    "displayDate": "2012 CE",
+    "summary": "Krizhevsky, Sutskever, and Hinton trained a ~60M-parameter GPU-accelerated deep CNN (5 conv + 3 FC layers) on ImageNet, achieving a 15.3% top-5 test error—crushing the runner-up's 26.2%.",
+    "whyItMatters": "Proved old backpropagation math + massive data + parallel GPU compute produces sudden qualitative breakthroughs.",
+    "misconceptionCheck": "Ignited today's AI wave not via a wholly new algorithm, but via hardware-data-algorithm convergence."
+  },
+  "word2vec-2013": {
+    "title": "Word2Vec & Dense Vector Embeddings",
+    "displayDate": "2013 CE",
+    "summary": "Mikolov et al. showed words can be embedded in continuous vector spaces where semantic analogies behave like linear arithmetic (king - man + woman ~ queen).",
+    "whyItMatters": "Replaced brittle discrete word IDs with geometric meaning representations essential to modern LLMs.",
+    "misconceptionCheck": "Static embeddings assigned one vector per word; Transformers (2017) added context-dependent meaning."
+  },
+  "alphago-2016": {
+    "title": "AlphaGo Masters Go (Nature 529)",
+    "displayDate": "January 28, 2016",
+    "summary": "DeepMind combined policy/value deep neural networks with Monte Carlo tree search and self-play reinforcement learning to defeat 18-time world champion Lee Sedol.",
+    "whyItMatters": "Conquered a game whose search space overwhelms brute-force approaches like Deep Blue.",
+    "misconceptionCheck": "Learned strategic intuition via self-play rather than hand-crafted chess rules."
+  },
+  "transformer-2017": {
+    "title": "Attention Is All You Need (Transformer)",
+    "displayDate": "June 2017",
+    "summary": "Vaswani et al. (NeurIPS 30, pp. 5998-6008; arXiv:1706.03762) replaced recurrence with parallelizable multi-head self-attention: Attention(Q,K,V) = softmax(QK^T / sqrt(d_k)) V.",
+    "whyItMatters": "Single unifying architecture powering modern LLMs, multimodal systems, coding agents, and AlphaFold 2.",
+    "misconceptionCheck": "Built on earlier attention mechanisms (Bahdanau 2014); the leap was discarding recurrence completely for scale."
+  },
+  "gpt1-bert-2018": {
+    "title": "GPT-1 & BERT (Pretraining Paradigm)",
+    "displayDate": "2018 CE",
+    "summary": "OpenAI's GPT-1 used autoregressive unidirectional pretraining; Google's BERT introduced bidirectional masked language modeling—both fine-tuned for downstream tasks.",
+    "whyItMatters": "Established the 'pretrain once on web-scale text, adapt everywhere' foundation-model paradigm.",
+    "misconceptionCheck": "BERT initially dominated benchmarks before massive autoregressive scaling shifted momentum toward decoder-only models."
+  },
+  "gpt3-2020": {
+    "title": "GPT-3: Few-Shot Scaling (175B Parameters)",
+    "displayDate": "May 2020",
+    "summary": "Brown et al. (arXiv:2005.14165) revealed that scaling Transformer language models enables in-context learning—solving new tasks purely from a few prompt examples without updating weights.",
+    "whyItMatters": "Revealed emergent generality from scale alone, reshaping AI economics and research priorities.",
+    "misconceptionCheck": "Raw next-token predictors still resisted following instructions reliably until RLHF arrived."
+  },
+  "alphafold-2021": {
+    "title": "AlphaFold 2 Solves Protein Folding (Nature 596)",
+    "displayDate": "July 2021",
+    "summary": "Jumper, Hassabis et al. (pp. 583-589) achieved near-experimental accuracy predicting 3D protein structures from amino-acid sequences using geometric attention.",
+    "whyItMatters": "Cracked a 50-year grand challenge in molecular biology and transformed global biomedical research.",
+    "misconceptionCheck": "Shows modern AI extends far beyond chatbots into fundamental scientific discovery."
+  },
+  "instructgpt-2022": {
+    "title": "InstructGPT, RLHF & ChatGPT Launch",
+    "displayDate": "Mar / Nov 30, 2022",
+    "summary": "Ouyang et al. (arXiv:2203.02155) aligned LLMs via Reinforcement Learning from Human Feedback (RLHF). On Nov. 30, 2022, OpenAI launched ChatGPT publicly.",
+    "whyItMatters": "Turned pretrained sequence predictors into reliable conversational assistants achieving historic global adoption.",
+    "misconceptionCheck": "LLMs do not retrieve pre-written answers from a database; they sample token distributions through learned weights."
+  },
+  "nobels-2024": {
+    "title": "2024 Nobel Prizes in Physics & Chemistry",
+    "displayDate": "October 2024",
+    "summary": "John Hopfield & Geoffrey Hinton won Physics for foundational neural-network discoveries; Demis Hassabis & John Jumper shared half of Chemistry for AlphaFold (with David Baker).",
+    "whyItMatters": "Crowned decades of cross-disciplinary neural computation with science's highest institutional honor.",
+    "misconceptionCheck": "Recognized statistical physics, deep learning, and structural biology—not commercial hype cycles."
+  },
+  "openai-o1-2024": {
+    "title": "OpenAI o1 & Test-Time Reasoning Scaling",
+    "displayDate": "September 2024",
+    "summary": "OpenAI introduced the o1 reasoning model series, trained with reinforcement learning to perform extended chain-of-thought deliberation before producing final answers on math, science, and coding tasks.",
+    "whyItMatters": "Shifted the frontier scaling axis from pretraining size alone to adaptive inference-time compute.",
+    "misconceptionCheck": "Chain-of-thought reasoning reduces certain logic errors without eliminating hallucinations or ensuring formal soundness."
+  },
+  "deepseek-r1-2025": {
+    "title": "RLVR & Test-Time Reasoning (DeepSeek-R1)",
+    "displayDate": "Jan / Sept 18, 2025",
+    "summary": "Reinforcement Learning with Verifiable Rewards (arXiv:2501.12948; Nature Vol. 645, Issue 8081, pp. 633–638) demonstrated emergent self-reflection, verification, and dynamic strategy adaptation in open-weight models.",
+    "whyItMatters": "Shifted open science and frontier scaling toward pure RL reasoning over verifiable math, code, and STEM outcomes.",
+    "misconceptionCheck": "Conceptually reunites the two oldest streams of AI: formal verifiable correctness (Aristotle) + learned neural weights (Hebb/Hinton)."
+  },
+  "un-ai-panel-2026": {
+    "title": "UN Independent International Scientific Panel on AI",
+    "displayDate": "February 12, 2026",
+    "summary": "Under UN General Assembly Resolution A/RES/79/325, the General Assembly appointed 40 independent global members from academia, industry, civil society, and government to deliver evidence-based assessments of AI capabilities, risks, and societal impacts.",
+    "whyItMatters": "Marks the birth of an IPCC-style international scientific assessment body dedicated specifically to AI.",
+    "misconceptionCheck": "An advisory scientific body rather than an enforceable global regulatory authority."
+  },
+  "frontier-2026": {
+    "title": "Stanford HAI 2026 AI Index & Global Convergence",
+    "displayDate": "April 2026",
+    "summary": "Per the 9th edition 2026 AI Index Report: organizational AI adoption hits 88%, GenAI reaches ~53% population adoption, U.S.–China benchmark gap narrows to 2.7% (vs. $285.9B U.S. vs. $12.4B China private investment), China holds 69.7% of AI patent grants, and industry builds >90% of notable frontier models.",
+    "whyItMatters": "Documents AI's global institutionalization alongside a 'jagged frontier'—expert-level PhD science/coding scores coexisting with simple contextual errors.",
+    "misconceptionCheck": "High benchmark saturation does not equal uniform human-like common sense, robustness, or resolved alignment."
+  }
+}

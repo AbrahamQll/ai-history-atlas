@@ -1,0 +1,1387 @@
+{
+  "homer-iliad": [
+    {
+      "src": "/images/homer-iliad/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Homer (Hellenistic bust)",
+      "credit": "Photograph by Mike Peel ( www.mikepeel.net ).",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Homer_At_the_British_Museum_2024_(3x4_cropped).jpg",
+      "commonsTitle": "File:Homer_At_the_British_Museum_2024_(3x4_cropped).jpg",
+      "width": 900,
+      "height": 1201
+    },
+    {
+      "src": "/images/homer-iliad/02_artifact.jpg",
+      "kind": "artifact",
+      "caption": "Death of Talos (Red-figure vase)",
+      "credit": "ArchaiOptix",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Comparable_to_the_Group_of_Polygnotos_ARV_extra_-_death_of_Talos_-_draped_youths_02.jpg",
+      "commonsTitle": "File:Comparable_to_the_Group_of_Polygnotos_ARV_extra_-_death_of_Talos_-_draped_youths_02.jpg",
+      "width": 900,
+      "height": 1149
+    },
+    {
+      "src": "/images/homer-iliad/03_manuscript.png",
+      "kind": "manuscript",
+      "caption": "Iliad manuscript page",
+      "credit": "Homer",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illiad_fragmented_papyrus.png",
+      "commonsTitle": "File:Illiad_fragmented_papyrus.png",
+      "width": 900,
+      "height": 704
+    }
+  ],
+  "panini-ashtadhyayi": [
+    {
+      "src": "/images/panini-ashtadhyayi/02_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Panini commemorative depiction",
+      "credit": "Jameela P.",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panini_1.jpg",
+      "commonsTitle": "File:Panini_1.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ],
+  "mohism-logic": [
+    {
+      "src": "/images/mohism-logic/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Mozi (founder of Mohism)",
+      "credit": "Vjacheslav Rublevskiy",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84_%D0%9C%D0%BE-%D0%A6%D0%B7%D1%8B.jpg",
+      "commonsTitle": "File:Философ_Мо-Цзы.jpg",
+      "width": 900,
+      "height": 900
+    }
+  ],
+  "aristotle-politics": [
+    {
+      "src": "/images/aristotle-politics/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Aristotle (marble bust after Lysippos)",
+      "credit": "After Lysippos",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+      "commonsTitle": "File:Aristotle_Altemps_Inv8575.jpg",
+      "width": 900,
+      "height": 1204
+    }
+  ],
+  "aristotle-prior-analytics": [
+    {
+      "src": "/images/aristotle-prior-analytics/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Aristotle (Palazzo Altemps bust)",
+      "credit": "After Lysippos",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+      "commonsTitle": "File:Aristotle_Altemps_Inv8575.jpg",
+      "width": 900,
+      "height": 1204
+    },
+    {
+      "src": "/images/aristotle-prior-analytics/02_manuscript.jpg",
+      "kind": "manuscript",
+      "caption": "Organon / Prior Analytics manuscript",
+      "credit": "Sailko",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Firenze,_porfirio,_isagoge,_e_miscellanea_di_aristotele,_1290_ca._01,_pluteo_11_sin_1._f._138r.jpg",
+      "commonsTitle": "File:Firenze,_porfirio,_isagoge,_e_miscellanea_di_aristotele,_1290_ca._01,_pluteo_11_sin_1._f._138r.jpg",
+      "width": 900,
+      "height": 595
+    }
+  ],
+  "liezi-yan-shi": [
+    {
+      "src": "/images/liezi-yan-shi/01_manuscript.jpg",
+      "kind": "manuscript",
+      "caption": "Classical Liezi edition",
+      "credit": "Kojima Soshin; Ogata Soken, Japanese",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Calligraphy_Lieh_Tzu_Yang-chu_Chapter_-_Kojima_Soshin.jpg",
+      "commonsTitle": "File:Brooklyn_Museum_-_Calligraphy_Lieh_Tzu_Yang-chu_Chapter_-_Kojima_Soshin.jpg",
+      "width": 900,
+      "height": 371
+    },
+    {
+      "src": "/images/liezi-yan-shi/02_artifact.png",
+      "kind": "artifact",
+      "caption": "Ancient Chinese automaton / puppetry tradition",
+      "credit": "张居正",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%B8%9D%E9%89%B4%E5%9B%BE%E8%AF%B4%E5%BD%A9%E7%BB%98%E5%86%8C%E9%A1%B5%E5%91%A8%E7%A9%86%E7%8E%8B.png",
+      "commonsTitle": "File:帝鉴图说彩绘册页周穆王.png",
+      "width": 900,
+      "height": 1351
+    }
+  ],
+  "antikythera-mechanism": [
+    {
+      "src": "/images/antikythera-mechanism/01_machine.webp",
+      "kind": "machine",
+      "caption": "Antikythera Mechanism fragment A",
+      "credit": "Logg Tandy",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_(Front).webp",
+      "commonsTitle": "File:Antikythera_Fragment_A_(Front).webp",
+      "width": 900,
+      "height": 900
+    }
+  ],
+  "hero-alexandria": [
+    {
+      "src": "/images/hero-alexandria/01_diagram.png",
+      "kind": "diagram",
+      "caption": "Hero's aeolipile (steam device)",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeolipile_illustration_alternate_scan.png",
+      "commonsTitle": "File:Aeolipile_illustration_alternate_scan.png",
+      "width": 900,
+      "height": 1336
+    },
+    {
+      "src": "/images/hero-alexandria/02_book.jpg",
+      "kind": "book",
+      "caption": "Hero's Pneumatica manuscript illustration",
+      "credit": "Unknown author Unknown author",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heron_Alexandrie.jpg",
+      "commonsTitle": "File:Heron_Alexandrie.jpg",
+      "width": 900,
+      "height": 640
+    }
+  ],
+  "nyaya-sutras": [
+    {
+      "src": "/images/nyaya-sutras/01_manuscript.jpg",
+      "kind": "manuscript",
+      "caption": "Sanskrit Nyāya Sūtra manuscript",
+      "credit": "Ms Sarah Welch",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Nyayasutras_first_ten_sutras_in_Sanskrit.jpg",
+      "commonsTitle": "File:Ancient Nyayasutras first ten sutras in Sanskrit.jpg",
+      "width": 900,
+      "height": 672
+    }
+  ],
+  "talmud-sanhedrin": [
+    {
+      "src": "/images/talmud-sanhedrin/01_manuscript.jpg",
+      "kind": "manuscript",
+      "caption": "Babylonian Talmud (Bomberg edition)",
+      "credit": "LGLou",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Talmud-Druck_von_Daniel_Bomberg_und_Ambrosius_Froben.jpg",
+      "commonsTitle": "File:Talmud-Druck_von_Daniel_Bomberg_und_Ambrosius_Froben.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ],
+  "al-khwarizmi": [
+    {
+      "src": "/images/al-khwarizmi/01_manuscript.jpg",
+      "kind": "manuscript",
+      "caption": "Kitāb al-Jabr Arabic manuscript folio",
+      "credit": "Muḥammad ibn Musa al-Khwarizmi",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Image-Al-Kit%C4%81b_al-mu%E1%B8%ABta%E1%B9%A3ar_f%C4%AB_%E1%B8%A5is%C4%81b_al-%C4%9Fabr_wa-l-muq%C4%81bala.jpg",
+      "commonsTitle": "File:Image-Al-Kitāb_al-muḫtaṣar_fī_ḥisāb_al-ğabr_wa-l-muqābala.jpg",
+      "width": 900,
+      "height": 1425
+    }
+  ],
+  "banu-musa": [
+    {
+      "src": "/images/banu-musa/01_manuscript.jpg",
+      "kind": "manuscript",
+      "caption": "Kitāb al-Ḥiyal hydraulic diagram",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banu_musa_mechanical.jpg",
+      "commonsTitle": "File:Banu_musa_mechanical.jpg",
+      "width": 456,
+      "height": 548
+    },
+    {
+      "src": "/images/banu-musa/02_artifact.jpg",
+      "kind": "artifact",
+      "caption": "Book of Ingenious Devices drawing",
+      "credit": "Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banu_musa_mechanical.jpg",
+      "commonsTitle": "File:Banu musa mechanical.jpg",
+      "width": 800,
+      "height": 961
+    }
+  ],
+  "al-jazari-1206": [
+    {
+      "src": "/images/al-jazari-1206/01_artifact.png",
+      "kind": "artifact",
+      "caption": "The Elephant Clock (Met Museum folio)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al-jazari_elephant_clock.png",
+      "commonsTitle": "File:Al-jazari_elephant_clock.png",
+      "width": 800,
+      "height": 1253
+    },
+    {
+      "src": "/images/al-jazari-1206/02_manuscript.jpg",
+      "kind": "manuscript",
+      "caption": "al-Jazarī musical boat automaton",
+      "credit": "Farruq ibn Abd al-Latif (calligrapher), 13th-14th century",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al-Jazar%C4%AB_(d._1206),_The_Musical_Boat._Mamluk_period,_1315.jpg",
+      "commonsTitle": "File:Al-Jazarī (d. 1206), The Musical Boat. Mamluk period, 1315.jpg",
+      "width": 800,
+      "height": 572
+    }
+  ],
+  "ramon-llull-1308": [
+    {
+      "src": "/images/ramon-llull-1308/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Ramon Llull historical portrait",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Francisco_Ribalta_-_Ramon_Llull_-_Google_Art_Project.jpg",
+      "commonsTitle": "File:Francisco_Ribalta_-_Ramon_Llull_-_Google_Art_Project.jpg",
+      "width": 800,
+      "height": 981
+    },
+    {
+      "src": "/images/ramon-llull-1308/02_diagram.jpg",
+      "kind": "diagram",
+      "caption": "Ramon Llull, Ars magna generalis et ultima",
+      "credit": "Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illuminati_sacre_pagine_p.fessoris_amplissimi_magistri_Raymundi_Lull._Ars_magna,_generalis_et_vltima_-_quarucunq3_artium_(et)_scientiarum_ipsius_Lull._assecutrix_et_clauigera_-_(et)_ad_eas_aditum_(14591005828).jpg",
+      "commonsTitle": "Ars magna generalis et ultima"
+    }
+  ],
+  "descartes-1637": [
+    {
+      "src": "/images/descartes-1637/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "René Descartes (after Frans Hals)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg",
+      "commonsTitle": "File:Frans_Hals_-_Portret_van_René_Descartes.jpg",
+      "width": 817,
+      "height": 1000
+    },
+    {
+      "src": "/images/descartes-1637/02_book.jpg",
+      "kind": "book",
+      "caption": "Discours de la méthode (1637)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Descartes_Discours_de_la_Methode.jpg",
+      "commonsTitle": "File:Descartes_Discours_de_la_Methode.jpg",
+      "width": 429,
+      "height": 584
+    }
+  ],
+  "pascaline-1642": [
+    {
+      "src": "/images/pascaline-1642/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Blaise Pascal",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles%2C_circa_1690.JPG",
+      "commonsTitle": "File:Blaise_Pascal_Versailles,_circa_1690.JPG",
+      "width": 800,
+      "height": 954
+    },
+    {
+      "src": "/images/pascaline-1642/02_machine.jpg",
+      "kind": "machine",
+      "caption": "The Pascaline mechanical calculator",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pascaline-CnAM_823-1-IMG_1506-black.jpg",
+      "commonsTitle": "File:Pascaline-CnAM_823-1-IMG_1506-black.jpg",
+      "width": 800,
+      "height": 533
+    }
+  ],
+  "hobbes-1651": [
+    {
+      "src": "/images/hobbes-1651/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Thomas Hobbes",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Hobbes_by_John_Michael_Wright_%28colour%29_%283x4_cropped%29.jpg",
+      "commonsTitle": "File:Thomas_Hobbes_by_John_Michael_Wright_(colour)_(3x4_cropped).jpg",
+      "width": 800,
+      "height": 1060
+    },
+    {
+      "src": "/images/hobbes-1651/02_book.jpg",
+      "kind": "book",
+      "caption": "Leviathan (1651 frontispiece)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Museum.jpg",
+      "commonsTitle": "File:Leviathan_frontispiece_cropped_British_Museum.jpg",
+      "width": 800,
+      "height": 1235
+    }
+  ],
+  "leibniz-1666": [
+    {
+      "src": "/images/leibniz-1666/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Gottfried Wilhelm Leibniz",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_%28ca._1695%29.jpg",
+      "commonsTitle": "File:Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_(ca._1695).jpg",
+      "width": 800,
+      "height": 988
+    },
+    {
+      "src": "/images/leibniz-1666/02_machine.jpg",
+      "kind": "machine",
+      "caption": "Leibniz Stepped Reckoner",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leibniz_Calculator.jpg",
+      "commonsTitle": "File:Leibniz_Calculator.jpg",
+      "width": 800,
+      "height": 531
+    }
+  ],
+  "leibniz-mill-1714": [
+    {
+      "src": "/images/leibniz-mill-1714/02_book.jpg",
+      "kind": "book",
+      "caption": "Monadology (1714 edition)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leibniz_Monadology_1.jpg",
+      "commonsTitle": "File:Leibniz_Monadology_1.jpg",
+      "width": 347,
+      "height": 552
+    }
+  ],
+  "bayes-1763": [
+    {
+      "src": "/images/bayes-1763/01_portrait.png",
+      "kind": "portrait",
+      "caption": "Thomas Bayes (attributed portrait)",
+      "credit": "Mark Riehl",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ThomasBayes.png",
+      "commonsTitle": "File:ThomasBayes.png",
+      "width": 800,
+      "height": 966
+    }
+  ],
+  "jacquard-loom-1804": [
+    {
+      "src": "/images/jacquard-loom-1804/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Joseph Marie Jacquard",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LW_SCMU_1921_1078-001.jpg",
+      "commonsTitle": "File:LW_SCMU_1921_1078-001.jpg",
+      "width": 791,
+      "height": 1055
+    },
+    {
+      "src": "/images/jacquard-loom-1804/02_machine.jpg",
+      "kind": "machine",
+      "caption": "Jacquard loom with punched cards",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_la_m%C3%A9moire_de_J.M._Jacquard.jpg",
+      "commonsTitle": "File:A_la_mémoire_de_J.M._Jacquard.jpg",
+      "width": 800,
+      "height": 1207
+    }
+  ],
+  "babbage-analytical": [
+    {
+      "src": "/images/babbage-analytical/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Charles Babbage (1860)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charles_Babbage_-_1860.jpg",
+      "commonsTitle": "File:Charles_Babbage_-_1860.jpg",
+      "width": 800,
+      "height": 1252
+    },
+    {
+      "src": "/images/babbage-analytical/02_machine.jpg",
+      "kind": "machine",
+      "caption": "Analytical Engine trial piece",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Babbages_Analytical_Engine%2C_1834-1871._%289660574685%29.jpg",
+      "commonsTitle": "File:Babbages_Analytical_Engine,_1834-1871._(9660574685).jpg",
+      "width": 800,
+      "height": 626
+    },
+    {
+      "src": "/images/babbage-analytical/03_machine.jpg",
+      "kind": "machine",
+      "caption": "Difference Engine No. 2",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Babbage_Difference_Engine.jpg",
+      "commonsTitle": "File:Babbage_Difference_Engine.jpg",
+      "width": 800,
+      "height": 579
+    }
+  ],
+  "lovelace-1843": [
+    {
+      "src": "/images/lovelace-1843/01_portrait.png",
+      "kind": "portrait",
+      "caption": "Ada Lovelace (1836 portrait)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+      "commonsTitle": "File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+      "width": 957,
+      "height": 1239
+    },
+    {
+      "src": "/images/lovelace-1843/02_diagram.jpg",
+      "kind": "diagram",
+      "caption": "Note G Bernoulli algorithm table (1843)",
+      "credit": "Ada Lovelace",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_for_the_computation_of_Bernoulli_numbers.jpg",
+      "commonsTitle": "File:Diagram for the computation of Bernoulli numbers.jpg",
+      "width": 800,
+      "height": 560
+    }
+  ],
+  "boole-1854": [
+    {
+      "src": "/images/boole-1854/01_portrait.png",
+      "kind": "portrait",
+      "caption": "George Boole",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_George_Boole.png",
+      "commonsTitle": "File:Portrait_of_George_Boole.png",
+      "width": 800,
+      "height": 1073
+    }
+  ],
+  "frege-1879": [
+    {
+      "src": "/images/frege-1879/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Gottlob Frege",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_frege.jpg",
+      "commonsTitle": "File:Young_frege.jpg",
+      "width": 458,
+      "height": 619
+    },
+    {
+      "src": "/images/frege-1879/02_book.png",
+      "kind": "book",
+      "caption": "Begriffsschrift (1879)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Begriffsschrift_Titel.png",
+      "commonsTitle": "File:Begriffsschrift_Titel.png",
+      "width": 361,
+      "height": 566
+    }
+  ],
+  "godel-1931": [
+    {
+      "src": "/images/godel-1931/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Kurt Gödel",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kurt_g%C3%B6del.jpg",
+      "commonsTitle": "File:Kurt_gödel.jpg",
+      "width": 212,
+      "height": 270
+    },
+    {
+      "src": "/images/godel-1931/02_event.jpg",
+      "kind": "event",
+      "caption": "Institute for Advanced Study, Princeton",
+      "credit": "Eecc",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IAS_Princeton.jpg",
+      "commonsTitle": "File:IAS Princeton.jpg",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "church-1936": [
+    {
+      "src": "/images/church-1936/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Alonzo Church",
+      "credit": "Charles Morton Strahan, author. New England Magazine Corporation, publisher.",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alonzo_Church_(University_of_Georgia_President).jpg",
+      "commonsTitle": "File:Alonzo Church (University of Georgia President).jpg",
+      "width": 800,
+      "height": 1197
+    },
+    {
+      "src": "/images/church-1936/02_event.png",
+      "kind": "event",
+      "caption": "Princeton University mathematics hall",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Princeton_seal.svg",
+      "commonsTitle": "File:Princeton_seal.svg",
+      "width": 800,
+      "height": 1019
+    }
+  ],
+  "turing-1936": [
+    {
+      "src": "/images/turing-1936/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Alan Turing",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alan_turing_header.jpg",
+      "commonsTitle": "File:Alan_turing_header.jpg",
+      "width": 752,
+      "height": 1002
+    },
+    {
+      "src": "/images/turing-1936/02_event.jpg",
+      "kind": "event",
+      "caption": "King's College, Cambridge",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rear_of_the_King%27s_College_and_the_Gibbs%27_Building.jpg",
+      "commonsTitle": "File:Rear_of_the_King's_College_and_the_Gibbs'_Building.jpg",
+      "width": 800,
+      "height": 533
+    },
+    {
+      "src": "/images/turing-1936/03_diagram.jpg",
+      "kind": "diagram",
+      "caption": "Turing machine physical model",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turing_Machine_Model_Davey_2012.jpg",
+      "commonsTitle": "File:Turing_Machine_Model_Davey_2012.jpg",
+      "width": 800,
+      "height": 533
+    }
+  ],
+  "shannon-1937": [
+    {
+      "src": "/images/shannon-1937/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Claude Shannon",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C.E._Shannon._Tekniska_museet_43069_%282x3_crop%29.jpg",
+      "commonsTitle": "File:C.E._Shannon._Tekniska_museet_43069_(2x3_crop).jpg",
+      "width": 800,
+      "height": 1199
+    }
+  ],
+  "mcculloch-pitts-1943": [
+    {
+      "src": "/images/mcculloch-pitts-1943/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Warren McCulloch",
+      "credit": "Stephen McCulloch",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warren_Moor_-_geograph.org.uk_-_513439.jpg",
+      "commonsTitle": "File:Warren Moor - geograph.org.uk - 513439.jpg",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "wiener-1948": [
+    {
+      "src": "/images/wiener-1948/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Norbert Wiener (founder of Cybernetics)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norbert_wiener.jpg",
+      "commonsTitle": "File:Norbert wiener.jpg"
+    },
+    {
+      "src": "/images/wiener-1948/02_event.jpg",
+      "kind": "event",
+      "caption": "MIT Great Dome (Cambridge, MA)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / CC (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_dome_of_MIT,_Feb_2021.jpg",
+      "commonsTitle": "File:Great dome of MIT, Feb 2021.jpg"
+    }
+  ],
+  "shannon-1948": [
+    {
+      "src": "/images/shannon-1948/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Claude Shannon (Bell Labs)",
+      "credit": "Jacobs, Konrad",
+      "license": "CC BY-SA 2.0 de",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ClaudeShannon_MFO3807.jpg",
+      "commonsTitle": "File:ClaudeShannon MFO3807.jpg",
+      "width": 800,
+      "height": 1127
+    },
+    {
+      "src": "/images/shannon-1948/02_event.png",
+      "kind": "event",
+      "caption": "Bell Labs Murray Hill",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nokia_Bell_Labs_2023.svg",
+      "commonsTitle": "File:Nokia_Bell_Labs_2023.svg",
+      "width": 800,
+      "height": 381
+    }
+  ],
+  "hebb-1949": [
+    {
+      "src": "/images/hebb-1949/02_event.jpg",
+      "kind": "event",
+      "caption": "McGill University (Montreal)",
+      "credit": "DXR",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arts_Building,_McGill_University,_Montr%C3%A9al,_Southeast_view_20170410_1.jpg",
+      "commonsTitle": "File:Arts Building, McGill University, Montréal, Southeast view 20170410 1.jpg",
+      "width": 800,
+      "height": 667
+    }
+  ],
+  "turing-1950": [
+    {
+      "src": "/images/turing-1950/02_machine.webp",
+      "kind": "machine",
+      "caption": "Manchester Baby replica",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manchester_Baby_Replica.webp",
+      "commonsTitle": "File:Manchester_Baby_Replica.webp",
+      "width": 800,
+      "height": 455
+    }
+  ],
+  "snarc-1951": [
+    {
+      "src": "/images/snarc-1951/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Marvin Minsky",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marvin_Minsky_at_OLPCb_%283x4_cropped%29.jpg",
+      "commonsTitle": "File:Marvin_Minsky_at_OLPCb_(3x4_cropped).jpg",
+      "width": 770,
+      "height": 1025
+    },
+    {
+      "src": "/images/snarc-1951/02_event.jpg",
+      "kind": "event",
+      "caption": "Nassau Hall, Princeton",
+      "credit": "Smallbones",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nassau_Hall_Princeton.JPG",
+      "commonsTitle": "File:Nassau Hall Princeton.JPG",
+      "width": 800,
+      "height": 533
+    }
+  ],
+  "dartmouth-1955": [
+    {
+      "src": "/images/dartmouth-1955/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "John McCarthy",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_McCarthy_Stanford.jpg",
+      "commonsTitle": "File:John_McCarthy_Stanford.jpg",
+      "width": 800,
+      "height": 927
+    },
+    {
+      "src": "/images/dartmouth-1955/02_event.jpg",
+      "kind": "event",
+      "caption": "Dartmouth College (Hanover, NH)",
+      "credit": "Kenneth C. Zirkel",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wentworth_Hall,_Dartmouth_Hall,_Thornton_Hall_at_Dartmouth_College.jpg",
+      "commonsTitle": "File:Wentworth Hall, Dartmouth Hall, Thornton Hall at Dartmouth College.jpg",
+      "width": 800,
+      "height": 246
+    }
+  ],
+  "logic-theorist-1956": [
+    {
+      "src": "/images/logic-theorist-1956/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Herbert A. Simon",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herbert_Simon%2C_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg",
+      "commonsTitle": "File:Herbert_Simon,_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg",
+      "width": 800,
+      "height": 1171
+    },
+    {
+      "src": "/images/logic-theorist-1956/02_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Allen Newell",
+      "credit": "Paolo Massa",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herbert_A._Simon_and_Allen_Newell_Chess_Match.jpg",
+      "commonsTitle": "File:Herbert A. Simon and Allen Newell Chess Match.jpg",
+      "width": 800,
+      "height": 607
+    }
+  ],
+  "lisp-1958": [
+    {
+      "src": "/images/lisp-1958/02_machine.jpg",
+      "kind": "machine",
+      "caption": "IBM 704 mainframe computer",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IBM_Electronic_Data_Processing_Machine_-_GPN-2000-001881.jpg",
+      "commonsTitle": "File:IBM_Electronic_Data_Processing_Machine_-_GPN-2000-001881.jpg",
+      "width": 800,
+      "height": 634
+    }
+  ],
+  "rosenblatt-1958": [
+    {
+      "src": "/images/rosenblatt-1958/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Frank Rosenblatt",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frank_Rosenblatt.jpg",
+      "commonsTitle": "File:Frank_Rosenblatt.jpg",
+      "width": 350,
+      "height": 455
+    },
+    {
+      "src": "/images/rosenblatt-1958/02_machine.png",
+      "kind": "machine",
+      "caption": "Mark I Perceptron hardware (1960)",
+      "credit": "John C. Hay, Albert E. Murray",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mark_I_Perceptron,_Figure_2_of_operator%27s_manual.png",
+      "commonsTitle": "File:Mark I Perceptron, Figure 2 of operator's manual.png",
+      "width": 800,
+      "height": 648
+    }
+  ],
+  "samuel-1959": [
+    {
+      "src": "/images/samuel-1959/02_machine.jpg",
+      "kind": "machine",
+      "caption": "IBM 701 mainframe",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IBM_701console.jpg",
+      "commonsTitle": "File:IBM_701console.jpg",
+      "width": 800,
+      "height": 1067
+    }
+  ],
+  "dendral-1965": [
+    {
+      "src": "/images/dendral-1965/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Edward Feigenbaum",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:27._Dr._Edward_A._Feigenbaum_1994-1997.jpg",
+      "commonsTitle": "File:27._Dr._Edward_A._Feigenbaum_1994-1997.jpg",
+      "width": 800,
+      "height": 987
+    },
+    {
+      "src": "/images/dendral-1965/02_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Joshua Lederberg",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_Lederberg_crop.jpg",
+      "commonsTitle": "File:Joshua_Lederberg_crop.jpg",
+      "width": 800,
+      "height": 968
+    }
+  ],
+  "eliza-1966": [
+    {
+      "src": "/images/eliza-1966/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Joseph Weizenbaum",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weizenbaum_1982.jpg",
+      "commonsTitle": "File:Weizenbaum_1982.jpg",
+      "width": 692,
+      "height": 1017
+    },
+    {
+      "src": "/images/eliza-1966/02_software.png",
+      "kind": "software",
+      "caption": "ELIZA conversation session",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ELIZA_conversation.png",
+      "commonsTitle": "File:ELIZA_conversation.png",
+      "width": 751,
+      "height": 487
+    }
+  ],
+  "shakey-1966": [
+    {
+      "src": "/images/shakey-1966/01_machine.jpg",
+      "kind": "machine",
+      "caption": "Shakey the Robot (Computer History Museum)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SRI_Shakey_robot%2C_1969%2C_Computer_History_Museum.jpg",
+      "commonsTitle": "File:SRI_Shakey_robot,_1969,_Computer_History_Museum.jpg",
+      "width": 800,
+      "height": 1200
+    },
+    {
+      "src": "/images/shakey-1966/02_event.jpg",
+      "kind": "event",
+      "caption": "SRI International (Menlo Park)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SRI_International_HQ.jpg",
+      "commonsTitle": "File:SRI_International_HQ.jpg",
+      "width": 800,
+      "height": 460
+    }
+  ],
+  "minsky-papert-1969": [
+    {
+      "src": "/images/minsky-papert-1969/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Marvin Minsky",
+      "credit": "The original uploader was Sethwoodworth at English Wikipedia .",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marvin_Minsky_at_OLPCb.jpg",
+      "commonsTitle": "File:Marvin Minsky at OLPCb.jpg",
+      "width": 800,
+      "height": 801
+    },
+    {
+      "src": "/images/minsky-papert-1969/02_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Seymour Papert",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seymour_Papert.jpg",
+      "commonsTitle": "File:Seymour_Papert.jpg",
+      "width": 800,
+      "height": 1104
+    }
+  ],
+  "lighthill-1973": [
+    {
+      "src": "/images/lighthill-1973/02_event.jpg",
+      "kind": "event",
+      "caption": "University of Edinburgh (Old College)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Temple_of_Fame%2C_McEwan_Hall%2C_Edinburgh%2C_4.jpg",
+      "commonsTitle": "File:The_Temple_of_Fame,_McEwan_Hall,_Edinburgh,_4.jpg",
+      "width": 800,
+      "height": 1067
+    }
+  ],
+  "searle-chinese-room-1980": [
+    {
+      "src": "/images/searle-chinese-room-1980/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "John R. Searle",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Searle_speaking_at_Google_4_%28cropped%29.jpg",
+      "commonsTitle": "File:John_Searle_speaking_at_Google_4_(cropped).jpg",
+      "width": 800,
+      "height": 1200
+    },
+    {
+      "src": "/images/searle-chinese-room-1980/02_event.png",
+      "kind": "event",
+      "caption": "UC Berkeley Sather Tower",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seal_of_University_of_California%2C_Berkeley.svg",
+      "commonsTitle": "File:Seal_of_University_of_California,_Berkeley.svg",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "xcon-1980": [
+    {
+      "src": "/images/xcon-1980/01_machine.jpg",
+      "kind": "machine",
+      "caption": "DEC VAX-11/780 computer",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VAX_11-780_intero.jpg",
+      "commonsTitle": "File:VAX_11-780_intero.jpg",
+      "width": 800,
+      "height": 1077
+    },
+    {
+      "src": "/images/xcon-1980/02_event.jpg",
+      "kind": "event",
+      "caption": "DEC Maynard Mill",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assabet_Woolen_Mill_-_Maynard%2C_Massachusetts_-_DSC04913.jpg",
+      "commonsTitle": "File:Assabet_Woolen_Mill_-_Maynard,_Massachusetts_-_DSC04913.jpg",
+      "width": 800,
+      "height": 533
+    }
+  ],
+  "hopfield-1982": [
+    {
+      "src": "/images/hopfield-1982/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "John J. Hopfield",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_J._Hopfield_delivering_his_lecture_at_the_2024_Nobel_Prize_Lectures_in_Stockholm.jpg",
+      "commonsTitle": "File:John_J._Hopfield_delivering_his_lecture_at_the_2024_Nobel_Prize_Lectures_in_Stockholm.jpg",
+      "width": 800,
+      "height": 1000
+    }
+  ],
+  "backprop-1986": [
+    {
+      "src": "/images/backprop-1986/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Geoffrey Hinton",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geoffrey_Hinton_in_2026.jpg",
+      "commonsTitle": "File:Geoffrey_Hinton_in_2026.jpg",
+      "width": 800,
+      "height": 1120
+    }
+  ],
+  "lecun-cnn-1989": [
+    {
+      "src": "/images/lecun-cnn-1989/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Yann LeCun",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laura_Chaubard_%26_Yann_Le_Cun_-_2024_%2853814052697%29_%28cropped%29.jpg",
+      "commonsTitle": "File:Laura_Chaubard_&_Yann_Le_Cun_-_2024_(53814052697)_(cropped).jpg",
+      "width": 800,
+      "height": 1012
+    },
+    {
+      "src": "/images/lecun-cnn-1989/02_artifact.png",
+      "kind": "artifact",
+      "caption": "MNIST handwritten digits sample",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MNIST_dataset_example.png",
+      "commonsTitle": "File:MNIST_dataset_example.png",
+      "width": 655,
+      "height": 325
+    }
+  ],
+  "deep-blue-1997": [
+    {
+      "src": "/images/deep-blue-1997/01_machine.jpg",
+      "kind": "machine",
+      "caption": "IBM Deep Blue (Computer History Museum)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deep_Blue.jpg",
+      "commonsTitle": "File:Deep_Blue.jpg",
+      "width": 400,
+      "height": 601
+    },
+    {
+      "src": "/images/deep-blue-1997/02_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Garry Kasparov",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garri_Kasparow_%2818776605665%29_%28cropped%29_2.jpg",
+      "commonsTitle": "File:Garri_Kasparow_(18776605665)_(cropped)_2.jpg",
+      "width": 800,
+      "height": 1083
+    }
+  ],
+  "lstm-1997": [
+    {
+      "src": "/images/lstm-1997/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Jürgen Schmidhuber",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Schmidhuber%2C_2017_%28cropped%29.jpg",
+      "commonsTitle": "File:Jürgen_Schmidhuber,_2017_(cropped).jpg",
+      "width": 800,
+      "height": 1132
+    },
+    {
+      "src": "/images/lstm-1997/02_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Sepp Hochreiter",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sepp_Hochreiter_-_Buch_Wien_2025.JPG",
+      "commonsTitle": "File:Sepp_Hochreiter_-_Buch_Wien_2025.JPG",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "imagenet-2009": [
+    {
+      "src": "/images/imagenet-2009/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Fei-Fei Li",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fei-Fei_Li_at_AI_for_Good_2017.jpg",
+      "commonsTitle": "File:Fei-Fei_Li_at_AI_for_Good_2017.jpg",
+      "width": 909,
+      "height": 1350
+    },
+    {
+      "src": "/images/imagenet-2009/02_event.png",
+      "kind": "event",
+      "caption": "Stanford University Main Quad",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seal_of_Leland_Stanford_Junior_University.svg",
+      "commonsTitle": "File:Seal_of_Leland_Stanford_Junior_University.svg",
+      "width": 800,
+      "height": 800
+    }
+  ],
+  "alexnet-2012": [
+    {
+      "src": "/images/alexnet-2012/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Ilya Sutskever",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilya_Sutskever_and_Sam_Altman_in_TAU_%28cropped%29.jpg",
+      "commonsTitle": "File:Ilya_Sutskever_and_Sam_Altman_in_TAU_(cropped).jpg",
+      "width": 192,
+      "height": 287
+    },
+    {
+      "src": "/images/alexnet-2012/02_diagram.png",
+      "kind": "diagram",
+      "caption": "Convolutional Neural Network (CNN) architecture diagram",
+      "credit": "Wikimedia Commons",
+      "license": "CC BY-SA (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Typical_cnn_uk.png",
+      "commonsTitle": "File:Typical cnn uk.png"
+    }
+  ],
+  "word2vec-2013": [
+    {
+      "src": "/images/word2vec-2013/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Tomáš Mikolov",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tom%C3%A1%C5%A1_Mikolov_%282020%29.jpg",
+      "commonsTitle": "File:Tomáš_Mikolov_(2020).jpg",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "src": "/images/word2vec-2013/02_event.jpg",
+      "kind": "event",
+      "caption": "Googleplex, Mountain View",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google_Campus%2C_Mountain_View%2C_CA.jpg",
+      "commonsTitle": "File:Google_Campus,_Mountain_View,_CA.jpg",
+      "width": 800,
+      "height": 450
+    }
+  ],
+  "alphago-2016": [
+    {
+      "src": "/images/alphago-2016/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Demis Hassabis",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Demis_Hassabis%2C_2024_Nobel_Prize_Laureate_in_Chemistry_7_%28cropped%29.jpg",
+      "commonsTitle": "File:Demis_Hassabis,_2024_Nobel_Prize_Laureate_in_Chemistry_7_(cropped).jpg",
+      "width": 800,
+      "height": 1066
+    },
+    {
+      "src": "/images/alphago-2016/02_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Lee Sedol",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lee_Se-Dol_-_2016_%28cropped%29.jpg",
+      "commonsTitle": "File:Lee_Se-Dol_-_2016_(cropped).jpg",
+      "width": 367,
+      "height": 550
+    },
+    {
+      "src": "/images/alphago-2016/03_artifact.jpg",
+      "kind": "artifact",
+      "caption": "Game of Go board (19x19)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FloorGoban.JPG",
+      "commonsTitle": "File:FloorGoban.JPG",
+      "width": 800,
+      "height": 775
+    }
+  ],
+  "transformer-2017": [
+    {
+      "src": "/images/transformer-2017/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Aidan Gomez",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aidan_Gomez_at_%22ALL_IN%22_2025_06.jpg",
+      "commonsTitle": "File:Aidan_Gomez_at_\"ALL_IN\"_2025_06.jpg",
+      "width": 800,
+      "height": 1120
+    },
+    {
+      "src": "/images/transformer-2017/02_portrait.png",
+      "kind": "portrait",
+      "caption": "Noam Shazeer",
+      "credit": "Google",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Attention_Is_All_You_Need_-_Full_attentions_for_head_5.png",
+      "commonsTitle": "File:Attention Is All You Need - Full attentions for head 5.png",
+      "width": 800,
+      "height": 431
+    },
+    {
+      "src": "/images/transformer-2017/03_portrait.png",
+      "kind": "portrait",
+      "caption": "Ashish Vaswani",
+      "credit": "Google",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Attention_Is_All_You_Need_-_Encoder-decoder_Architecture.png",
+      "commonsTitle": "File:Attention Is All You Need - Encoder-decoder Architecture.png",
+      "width": 800,
+      "height": 1178
+    }
+  ],
+  "gpt1-bert-2018": [
+    {
+      "src": "/images/gpt1-bert-2018/01_event.jpg",
+      "kind": "event",
+      "caption": "OpenAI headquarters, San Francisco",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+      "commonsTitle": "File:1515_Third_Street.jpg",
+      "width": 800,
+      "height": 533
+    }
+  ],
+  "gpt3-2020": [
+    {
+      "src": "/images/gpt3-2020/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Sam Altman",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_%28February_3%2C_2025%29_%283x4_cropped_on_Altman%29.jpg",
+      "commonsTitle": "File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg",
+      "width": 390,
+      "height": 520
+    },
+    {
+      "src": "/images/gpt3-2020/02_machine.jpg",
+      "kind": "machine",
+      "caption": "GPU supercomputer cluster",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IBM_Blue_Gene_P_supercomputer.jpg",
+      "commonsTitle": "File:IBM_Blue_Gene_P_supercomputer.jpg",
+      "width": 800,
+      "height": 530
+    }
+  ],
+  "alphafold-2021": [
+    {
+      "src": "/images/alphafold-2021/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "John Jumper (AlphaFold, 2024 Nobel Laureate)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / CC (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Jumper,_2024_Nobel_Prize_Laureate_in_Chemistry.jpg",
+      "commonsTitle": "File:John Jumper, 2024 Nobel Prize Laureate in Chemistry.jpg"
+    },
+    {
+      "src": "/images/alphafold-2021/02_diagram.png",
+      "kind": "diagram",
+      "caption": "AlphaFold predicted 3D protein structure",
+      "credit": "Wikimedia Commons",
+      "license": "Open / CC (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C17orf58_protein_(UPF0450)_structure_with_AlphaFold.png",
+      "commonsTitle": "File:C17orf58 protein (UPF0450) structure with AlphaFold.png"
+    }
+  ],
+  "instructgpt-2022": [
+    {
+      "src": "/images/instructgpt-2022/01_event.jpg",
+      "kind": "event",
+      "caption": "OpenAI headquarters, San Francisco",
+      "credit": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Pioneer_Park,_Blick_auf_Fisherman%27s_Wharf_--_2022_--_3083.jpg",
+      "commonsTitle": "File:San Francisco (CA, USA), Pioneer Park, Blick auf Fisherman's Wharf -- 2022 -- 3083.jpg",
+      "width": 800,
+      "height": 533
+    }
+  ],
+  "nobels-2024": [
+    {
+      "src": "/images/nobels-2024/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Geoffrey Hinton (2024 Nobel Physics)",
+      "credit": "Arthur Petron",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geoffrey_E._Hinton,_2024_Nobel_Prize_Laureate_in_Physics_(cropped1).jpg",
+      "commonsTitle": "File:Geoffrey E. Hinton, 2024 Nobel Prize Laureate in Physics (cropped1).jpg",
+      "width": 800,
+      "height": 803
+    },
+    {
+      "src": "/images/nobels-2024/02_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Demis Hassabis (2024 Nobel Chemistry)",
+      "credit": "Jennifer 8. Lee",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Demis_Hassabis_at_2024_Nobel_Week_3.jpg",
+      "commonsTitle": "File:Demis Hassabis at 2024 Nobel Week 3.jpg",
+      "width": 800,
+      "height": 533
+    },
+    {
+      "src": "/images/nobels-2024/03_portrait.jpg",
+      "kind": "portrait",
+      "caption": "David Baker (2024 Nobel Chemistry)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_Baker_at_UW_in_2026_03.jpg",
+      "commonsTitle": "File:David_Baker_at_UW_in_2026_03.jpg",
+      "width": 800,
+      "height": 1199
+    }
+  ],
+  "openai-o1-2024": [
+    {
+      "src": "/images/openai-o1-2024/01_machine.jpg",
+      "kind": "machine",
+      "caption": "AI datacenter server racks",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Utah_Data_Center_Panorama_%28cropped%29.jpg",
+      "commonsTitle": "File:Utah_Data_Center_Panorama_(cropped).jpg",
+      "width": 800,
+      "height": 351
+    },
+    {
+      "src": "/images/openai-o1-2024/02_event.jpg",
+      "kind": "event",
+      "caption": "San Francisco tech district",
+      "credit": "Christopher Michel from San Francisco, USA",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_Day_2020_-_San_Francisco_Under_Quarantine_(49935629483).jpg",
+      "commonsTitle": "File:Memorial Day 2020 - San Francisco Under Quarantine (49935629483).jpg",
+      "width": 800,
+      "height": 533
+    }
+  ],
+  "deepseek-r1-2025": [
+    {
+      "src": "/images/deepseek-r1-2025/01_event.jpg",
+      "kind": "event",
+      "caption": "Hangzhou skyline (DeepSeek)",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E%E9%92%B1%E6%B1%9F%E6%96%B0%E5%9F%8E_4_%28cropped%29.jpg",
+      "commonsTitle": "File:杭州钱江新城_4_(cropped).jpg",
+      "width": 800,
+      "height": 392
+    }
+  ],
+  "un-ai-panel-2026": [
+    {
+      "src": "/images/un-ai-panel-2026/01_event.jpg",
+      "kind": "event",
+      "caption": "UN General Assembly Hall",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_in_2026.jpg",
+      "commonsTitle": "File:United_Nations_General_Assembly_in_2026.jpg",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "/images/un-ai-panel-2026/02_event.jpg",
+      "kind": "event",
+      "caption": "UN Headquarters, New York",
+      "credit": "Wikimedia Commons",
+      "license": "Open / PD (see source)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Midtown_Manhattan_Skyline_004_%28cropped%29.jpg",
+      "commonsTitle": "File:Midtown_Manhattan_Skyline_004_(cropped).jpg",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "frontier-2026": [
+    {
+      "src": "/images/frontier-2026/01_event.jpg",
+      "kind": "event",
+      "caption": "Stanford University (HAI)",
+      "credit": "King of Hearts",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stanford_Memorial_Church_October_2019_HDR.jpg",
+      "commonsTitle": "File:Stanford Memorial Church October 2019 HDR.jpg",
+      "width": 800,
+      "height": 533
+    }
+  ]
+}

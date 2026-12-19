@@ -1,0 +1,275 @@
+---
+import '../styles/global.css';
+import { LOCALES, type Locale } from '../i18n/config';
+import { THEMES, DEFAULT_THEME } from '../i18n/themes';
+import type { UIStrings } from '../i18n/loader';
+import events from '../data/events.json';
+
+interface Props {
+  locale: Locale;
+  title: string;
+  ui: UIStrings;
+}
+
+const { locale, title, ui } = Astro.props;
+const meta = LOCALES[locale];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const localeCodes = Object.keys(LOCALES) as Locale[];
+const serifQuery = 'Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400';
+const monoQuery = 'IBM+Plex+Mono:wght@400;500;600';
+const sansQuery = 'IBM+Plex+Sans:wght@400;500;600;700';
+const extraSerif =
+  locale === 'fa' || locale === 'ar'
+    ? '&family=Amiri:ital,wght@0,400;0,700;1,400'
+    : locale === 'zh'
+    ? '&family=Noto+Serif+SC:wght@400;600;700'
+    : locale === 'ja'
+    ? '&family=Noto+Serif+JP:wght@400;600;700'
+    : locale === 'ko'
+    ? '&family=Noto+Serif+KR:wght@400;600;700'
+    : '';
+---
+<!doctype html>
+<html lang={locale} dir={meta.dir} data-theme={DEFAULT_THEME}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={ui.heroSubtitle} />
+    <title>{title}</title>
+    <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
+    <link rel="icon" href={`${base}/favicon.ico`} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href={`https://fonts.googleapis.com/css2?family=${serifQuery}&family=${sansQuery}&family=${monoQuery}&family=${meta.googleFont}${extraSerif}&display=swap`}
+      rel="stylesheet"
+    />
+    {Astro.site && localeCodes.map((code) => (
+      <link
+        rel="alternate"
+        hreflang={code}
+        href={new URL(`${base}/${code}/`, Astro.site).toString()}
+      />
+    ))}
+    {Astro.site && (
+      <link rel="alternate" hreflang="x-default" href={new URL(`${base}/en/`, Astro.site).toString()} />
+    )}
+    <script is:inline>
+      try {
+        var saved = localStorage.getItem('ai-atlas-theme');
+        var allowed = ['parchment', 'obsidian', 'swiss', 'botanical', 'porcelain'];
+        if (saved && allowed.indexOf(saved) !== -1) {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body
+    class="min-h-screen antialiased"
+    style={`font-family:${meta.fontFamily}; line-height:${meta.lineHeight};`}
+  >
+    <header
+      class="sticky top-0 z-40 border-b backdrop-blur-md"
+      style="background-color: color-mix(in srgb, var(--bg) 90%, transparent); border-color: var(--border);"
+    >
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
+        <a
+          href={`${base}/${locale}/`}
+          class="group flex min-w-0 items-center gap-3 no-underline"
+          style="color: var(--ink);"
+        >
+          <span
+            class="flex h-8 w-8 shrink-0 items-center justify-center font-mono-archival text-[11px] font-semibold"
+            style="background-color: var(--accent); color: var(--accent-ink); border-radius: var(--radius-sm);"
+            aria-hidden="true"
+          >
+            AI
+          </span>
+          <span class="min-w-0">
+            <span
+              class="block truncate font-mono-archival text-[10px] uppercase tracking-[0.2em]"
+              style="color: var(--accent);"
+            >
+              {ui.brandEyebrow}
+            </span>
+            <span class="font-editorial block truncate text-base font-semibold leading-tight sm:text-lg">
+              {ui.brandTitle}
+            </span>
+          </span>
+        </a>
+
+        <div class="flex items-center gap-2 sm:gap-2.5">
+          <!-- Command Search trigger (handled by AtlasShell) -->
+          <button
+            id="atlas-cmd-trigger"
+            type="button"
+            class="atlas-btn hidden items-center gap-2 px-2.5 py-1.5 text-xs md:flex"
+            aria-label={ui.quickSearch}
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <span style="color: var(--ink-muted);">{ui.quickSearch}</span>
+            <kbd
+              class="font-mono-archival px-1.5 py-0.5 text-[10px]"
+              style="background-color: var(--surface-alt); border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--ink-muted);"
+            >
+              Ctrl K
+            </kbd>
+          </button>
+
+          <!-- 5-Theme Switcher Popover -->
+          <div class="relative">
+            <button
+              id="theme-menu-btn"
+              type="button"
+              class="atlas-btn flex items-center gap-2 px-2.5 py-1.5 text-xs font-medium"
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-controls="theme-menu"
+            >
+              <span class="flex items-center -space-x-1" id="theme-btn-swatches" aria-hidden="true">
+                <span class="h-3 w-3 rounded-full border" style="background-color: var(--bg); border-color: var(--border-strong);"></span>
+                <span class="h-3 w-3 rounded-full border" style="background-color: var(--accent); border-color: var(--surface);"></span>
+                <span class="h-3 w-3 rounded-full border" style="background-color: var(--accent-2); border-color: var(--surface);"></span>
+              </span>
+              <span class="hidden sm:inline">{ui.themeLabel}</span>
+            </button>
+
+            <div
+              id="theme-menu"
+              role="menu"
+              class="atlas-card absolute end-0 mt-2 hidden w-64 p-2 shadow-xl"
+              style="background-color: var(--surface-elevated); z-index: 60;"
+            >
+              <div
+                class="px-2 pb-1.5 pt-1 font-mono-archival text-[10px] uppercase tracking-[0.18em]"
+                style="color: var(--ink-muted); border-bottom: 1px solid var(--border);"
+              >
+                5 Editorial Themes
+              </div>
+              <div class="mt-1.5 space-y-1">
+                {THEMES.map((t) => (
+                  <button
+                    type="button"
+                    role="menuitemradio"
+                    data-set-theme={t.id}
+                    aria-checked="false"
+                    class="theme-option flex w-full cursor-pointer items-center gap-3 px-2.5 py-2 text-start text-xs transition"
+                    style="border-radius: var(--radius-sm); border: 1px solid transparent; color: var(--ink);"
+                  >
+                    <span class="flex shrink-0 items-center gap-0.5" aria-hidden="true">
+                      <span class="h-4 w-4 rounded-sm border" style={`background:${t.swatches[0]}; border-color: rgba(128,128,128,0.4);`}></span>
+                      <span class="h-4 w-2.5 rounded-sm" style={`background:${t.swatches[1]};`}></span>
+                      <span class="h-4 w-2.5 rounded-sm" style={`background:${t.swatches[2]};`}></span>
+                    </span>
+                    <span class="min-w-0 flex-1">
+                      <span class="block font-semibold">{t.name}</span>
+                      <span class="block truncate text-[10px]" style="color: var(--ink-muted);">{t.tagline}</span>
+                    </span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          <!-- 14-Language Switcher -->
+          <label class="flex items-center">
+            <span class="sr-only">{ui.languageLabel}</span>
+            <select
+              id="lang-switcher"
+              class="atlas-input cursor-pointer px-2 py-1.5 text-xs font-medium"
+            >
+              {localeCodes.map((code) => (
+                <option value={`${base}/${code}/`} selected={code === locale}>
+                  {LOCALES[code].name}
+                </option>
+              ))}
+            </select>
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10">
+      <slot />
+    </main>
+
+    <footer
+      class="mt-20 border-t-2"
+      style="border-color: var(--border-strong); background-color: var(--surface-alt);"
+    >
+      <div class="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-4 py-8 text-xs sm:flex-row sm:items-center sm:px-6">
+        <p class="font-editorial text-sm italic" style="color: var(--ink);">
+          {ui.footerLine}
+        </p>
+        <p class="font-mono-archival uppercase tracking-[0.12em]" style="color: var(--ink-muted);">
+          {events.length} {ui.footerStats}
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      const sel = document.getElementById('lang-switcher') as HTMLSelectElement | null;
+      sel?.addEventListener('change', () => {
+        if (sel.value) window.location.href = sel.value;
+      });
+
+      const menuBtn = document.getElementById('theme-menu-btn');
+      const menu = document.getElementById('theme-menu');
+      const options = document.querySelectorAll<HTMLButtonElement>('[data-set-theme]');
+
+      const syncThemeUI = (theme: string) => {
+        options.forEach((btn) => {
+          const active = btn.dataset.setTheme === theme;
+          btn.setAttribute('aria-checked', String(active));
+          btn.style.borderColor = active ? 'var(--accent)' : 'transparent';
+          btn.style.backgroundColor = active ? 'var(--accent-soft)' : 'transparent';
+        });
+      };
+
+      const current = document.documentElement.getAttribute('data-theme') || 'parchment';
+      syncThemeUI(current);
+
+      menuBtn?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = !menu?.classList.contains('hidden');
+        menu?.classList.toggle('hidden', isOpen);
+        menuBtn.setAttribute('aria-expanded', String(!isOpen));
+      });
+
+      options.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const theme = btn.dataset.setTheme;
+          if (!theme) return;
+          document.documentElement.setAttribute('data-theme', theme);
+          try {
+            localStorage.setItem('ai-atlas-theme', theme);
+          } catch {}
+          syncThemeUI(theme);
+          menu?.classList.add('hidden');
+          menuBtn?.setAttribute('aria-expanded', 'false');
+          window.dispatchEvent(new CustomEvent('atlas:theme-change', { detail: theme }));
+        });
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!menu?.classList.contains('hidden')) {
+          const target = e.target as Node;
+          if (!menu?.contains(target) && !menuBtn?.contains(target)) {
+            menu?.classList.add('hidden');
+            menuBtn?.setAttribute('aria-expanded', 'false');
+          }
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !menu?.classList.contains('hidden')) {
+          menu?.classList.add('hidden');
+          menuBtn?.setAttribute('aria-expanded', 'false');
+        }
+      });
+    </script>
+  </body>
+</html>
