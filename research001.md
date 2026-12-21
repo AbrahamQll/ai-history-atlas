@@ -1,3 +1,11 @@
+> **⚠️ SUPERSEDED ARCHIVAL DRAFT — DO NOT CITE AS CURRENT**
+>
+> This file is an **earlier English research draft** preserved strictly for archival transparency. It contains known factual errors and omissions—including an unverified birth year (`1136`) for al-Jazarī, conflating the Banū Mūsā `~100` device count with al-Jazarī's `50` devices, displaying Rosenblatt's weighted perceptron formula for McCulloch–Pitts (1943), temporary `images.openai.com` reference URLs, and missing non-Western intellectual traditions.
+>
+> For the current consolidated and corrected research document, see [`research000.md`](./research000.md) and the live site data under [`src/data/`](./src/data/) and [`src/i18n/events/`](./src/i18n/events/).
+
+---
+
 # **The historical origins of Artificial Intelligence: From ancient automata to modern intelligent machines**
 
 A historical, philosophical, mathematical and technological reconstruction

@@ -1,46 +1,79 @@
-# Astro Starter Kit: Basics
+# AI History Atlas
 
-```sh
-npm create astro@latest -- --template basics
-```
+An interactive, primary-source archival atlas tracing the global intellectual and technological prehistory and evolution of Artificial Intelligence from **c. 800 BCE to 2026 CE**.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Scope & Contents
 
-## 🚀 Project Structure
+- **76 historical milestones** (`src/data/events.json`, `src/i18n/events/en.json`) organized across **7 historical eras** and **7 converging intellectual lineages** (Formal Logic, Linguistics, Automata, Control / RL, Computation, Info & Probability, Neural Nets).
+- **130 locally hosted archival images** (`public/images/`, catalogued in `src/data/media.json`), each with Wikimedia Commons provenance, creator credit, license metadata, dimensions, and source URL.
+- **10 interactive laboratories** (`src/components/atlas/InteractiveLabs.tsx`, `src/components/labs/`):
+  1. Ramon Llull Volvelle (1308)
+  2. McCulloch–Pitts (1943) vs. Rosenblatt Perceptron (1958)
+  3. Syllogism & Relay Gates (350 BCE / 1937)
+  4. Turing Machine (1936)
+  5. Gradient Descent (1986)
+  6. XOR Backpropagation MLP (1986)
+  7. 2D Convolution CNN (1989 / 2012)
+  8. Shannon Entropy (1948)
+  9. Bayes & Softmax Temperature Sampler (1763 / 2020s)
+  10. Illustrative Self-Attention Weights (2017)
+- **5 editorial themes** (Parchment, Obsidian, Swiss, Botanical, Porcelain).
+- **14 locale routes** (including RTL layouts for Arabic, Persian, and Urdu).
 
-Inside of your Astro project, you'll see the following folders and files:
+## Translation Status
+
+The atlas supports 14 locale routes with automatic English fallback and explicit per-entry fallback badges:
+
+| Locale | Status |
+| :--- | :--- |
+| `en` (English) | Complete source edition (`76/76` entries + UI) |
+| `fa` (Persian / فارسی) | Complete (`76/76` entries + UI, RTL) |
+| `ar` (Arabic / العربية) | Complete (`76/76` entries + UI, RTL) |
+| `de` (German / Deutsch) | Complete (`76/76` entries + UI) |
+| `nl` (Dutch / Nederlands) | Complete (`76/76` entries + UI) |
+| `fi`, `fr`, `hi`, `ja`, `ko`, `ru`, `tr`, `ur`, `zh` | Route & typography scaffolding ready; currently falls back to EN source |
+
+## Research Methodology & Documents
+
+- **[`research000.md`](./research000.md)** — Consolidated, revised historical investigation and bibliography.
+- **[`research001.md`](./research001.md)** & **[`research002.md`](./research002.md)** — Earlier English and Persian drafts, **explicitly marked as superseded** and retained only for transparency.
+
+The atlas explicitly separates verified primary-source facts from modern retrospective analogies (e.g., Pāṇini's grammar vs. modern formal-language theory, Talmudic narrative vs. the Turing Test), distinguishes automation/mechanical regulation from adaptive intelligence, and corrects common historiographical errors (such as al-Jazarī's unverified birth year and device count, McCulloch–Pitts 1943 vs. Rosenblatt 1958 formulas, DeepSeek-R1-Zero vs. DeepSeek-R1 training pipelines, and UN Panel establishment vs. appointment dates).
+
+## Project Structure
 
 ```text
 /
 ├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+│   └── images/          # 130 locally stored archival images (Wikimedia Commons)
+├── src/
+│   ├── components/
+│   │   ├── atlas/       # AtlasShell, MonographEssay, ErrataSourcesView, WorldMap, etc.
+│   │   └── labs/        # Standalone interactive lab simulations
+│   ├── data/
+│   │   ├── events.json  # 76 milestone records, coordinates, citations & URLs
+│   │   └── media.json   # Provenance, credits, licenses & captions for all 130 images
+│   ├── i18n/            # Locale config, fallback loader, UI & event translations
+│   ├── layouts/         # Base Astro layouts (RTL/LTR, themes, fonts)
+│   ├── pages/           # Landing page + 14 locale routes
+│   └── styles/          # Global design tokens and theme styles
+├── research000.md       # Current consolidated research document
+├── research001.md       # Superseded earlier English draft
+└── research002.md       # Superseded earlier Persian draft
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+## Development
 
-## 🧞 Commands
+```sh
+npm install
+npm run dev        # Start local dev server (or `astro dev --background`)
+npm run build      # Build production static site to ./dist/
+npm run preview    # Preview the built site locally
+```
 
-All commands are run from the root of the project, from a terminal:
+## Deployment & License
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+Built with **Astro**, **React**, **TypeScript**, **Tailwind CSS**, **D3 / TopoJSON**, and **KaTeX**. Deployed via GitHub Actions (`.github/workflows/deploy.yml`).
 
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+- Code license: see [`LICENSE`](./LICENSE).
+- Archival images: individually licensed (Public Domain, CC0, CC BY-SA, etc.) as recorded per item in [`src/data/media.json`](./src/data/media.json).

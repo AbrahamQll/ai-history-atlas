@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { LOCALES, type Locale } from '../i18n/config';
+import { loadLocaleData } from '../i18n/loader';
 import { THEMES, DEFAULT_THEME } from '../i18n/themes';
 import events from '../data/events.json';
 import media from '../data/media.json';
@@ -31,7 +32,7 @@ const featured = FEATURED_IDS.map((id) => {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="An interactive, primary-source history of Artificial Intelligence from 800 BCE to 2026 CE across 14 languages, 66 milestones, 115 historical images, 10 hands-on labs, and 5 editorial themes." />
+    <meta name="description" content="An interactive, primary-source history of Artificial Intelligence from 800 BCE to 2026 CE across 14 languages, 76 milestones, 130 historical images, 10 hands-on labs, and 5 editorial themes." />
     <title>History of Artificial Intelligence — Interactive Archival Atlas</title>
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
     <link rel="icon" href={`${base}/favicon.ico`} />
@@ -112,7 +113,7 @@ const featured = FEATURED_IDS.map((id) => {
             >
               <span class="text-sm font-semibold">{LOCALES[code].name}</span>
               <span class="font-mono-archival mt-0.5 text-[10px] uppercase tracking-[0.14em]" style="color: var(--ink-muted);">
-                {code}{code === 'en' ? ' · 100%' : LOCALES[code].dir === 'rtl' ? ' · RTL' : ''}
+                {code}{loadLocaleData(code).isTranslated ? ' · 100%' : LOCALES[code].dir === 'rtl' ? ' · RTL' : ''}
               </span>
             </a>
           ))}

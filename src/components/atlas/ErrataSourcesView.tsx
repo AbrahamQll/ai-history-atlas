@@ -9,12 +9,12 @@ interface Props {
 
 const ATTRIBUTION_MATRIX = [
   { q: 'Earliest literary myth of intelligent artificial beings', fig: 'Homer (Iliad 18, c. 8th c. BCE)', id: 'homer-iliad' },
-  { q: 'Formal generative grammar, recursion & metarules', fig: 'Pāṇini (Aṣṭādhyāyī, c. 6th–4th c. BCE)', id: 'panini-ashtadhyayi' },
+  { q: 'Formal generative grammar, recursion & metarules (retrospective parallels)', fig: 'Pāṇini (Aṣṭādhyāyī, c. 6th–4th c. BCE)', id: 'panini-ashtadhyayi' },
   { q: 'Classical deductive syllogistic logic', fig: 'Aristotle (Prior Analytics, c. 350 BCE)', id: 'aristotle-prior-analytics' },
   { q: 'Non-Western formal logic & debate traditions', fig: 'Mohism (China) & Nyāya Sūtras (India)', id: 'nyaya-sutras' },
-  { q: 'Etymology & formalization of "algorithm"', fig: 'al-Khwārizmī (c. 820 CE)', id: 'al-khwarizmi' },
-  { q: 'Programmable hydraulic sequencing & feedback valves', fig: 'Banū Mūsā (c. 850) & al-Jazarī (1206)', id: 'al-jazari-1206' },
-  { q: 'Mechanical combinatorial logic wheel', fig: 'Ramon Llull (1305–1308)', id: 'ramon-llull-1308' },
+  { q: 'Etymology of "algorithm" (procedures are far older)', fig: 'al-Khwārizmī (c. 820 CE)', id: 'al-khwarizmi' },
+  { q: 'Programmable hydraulic sequencing & mechanical feedback valves', fig: 'Banū Mūsā (c. 850) & al-Jazarī (1206)', id: 'al-jazari-1206' },
+  { q: 'Combinatorial wheel scheme for theological disputation', fig: 'Ramon Llull (1305–1308)', id: 'ramon-llull-1308' },
   { q: 'Universal calculus & consciousness Mill critique', fig: 'G. W. Leibniz (1666 / 1714)', id: 'leibniz-mill-1714' },
   { q: 'Inverse probability (Bayesian inference)', fig: 'Thomas Bayes (1763) & Judea Pearl (Bayesian Nets)', id: 'bayes-1763' },
   { q: 'Programmable engine & symbolic insight', fig: 'Charles Babbage & Ada Lovelace (1830s / 1843)', id: 'lovelace-1843' },
@@ -27,7 +27,7 @@ const ATTRIBUTION_MATRIX = [
   { q: 'Trainable weights & "Machine Learning"', fig: 'Frank Rosenblatt (1958) & Arthur Samuel (1959)', id: 'rosenblatt-1958' },
   { q: 'Backpropagation, Boltzmann & deep learning revival', fig: 'Linnainmaa / Werbos; Rumelhart, Hinton, Sejnowski, LeCun & Yoshua Bengio', id: 'backprop-1986' },
   { q: 'Parallel self-attention architecture (all 8 co-authors)', fig: 'Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser & Polosukhin (2017)', id: 'transformer-2017' },
-  { q: 'Open-weight RLVR test-time reasoning', fig: 'DeepSeek-AI / corr. Wenfeng Liang (Jan / Sept 2025)', id: 'deepseek-r1-2025' },
+  { q: 'Open-weight RLVR reasoning (R1-Zero pure RL; R1 multi-stage)', fig: 'DeepSeek-AI / corr. Wenfeng Liang (Jan / Sept 2025)', id: 'deepseek-r1-2025' },
 ];
 
 const ERRATA = [

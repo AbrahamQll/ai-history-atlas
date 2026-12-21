@@ -1383,5 +1383,190 @@
       "width": 800,
       "height": 533
     }
+  ],
+  "alphaevolve-2025": [
+    {
+      "src": "/images/alphaevolve-2025/01_kissing_spheres.png",
+      "kind": "artifact",
+      "caption": "3D kissing-number sphere configuration (conceptual illustration)",
+      "credit": "The original uploader was Robertwb at English Wikipedia.",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKissing-3d.png",
+      "commonsTitle": "File:Kissing-3d.png",
+      "width": 900,
+      "height": 928
+    },
+    {
+      "src": "/images/alphaevolve-2025/02_sphere_packing.jpg",
+      "kind": "artifact",
+      "caption": "High-symmetry sphere packing visualization",
+      "credit": "Paul Bourke",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AApollonian_spheres.jpg",
+      "commonsTitle": "File:Apollonian spheres.jpg",
+      "width": 900,
+      "height": 900
+    }
+  ],
+  "imo-formal-math-2025": [
+    {
+      "src": "/images/imo-formal-math-2025/01_euclid_elements.jpg",
+      "kind": "portrait",
+      "caption": "Euclid of Alexandria (archival painting, symbolizing classical deductive proof)",
+      "credit": "Jusepe de Ribera (Spanish / Italian, 1591 - 1652) (1591 - 1652) – artist (Spanish / Italian) Details on Google Art Proje",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AItalian_-_Euclid_-_Google_Art_Project.jpg",
+      "commonsTitle": "File:Italian_-_Euclid_-_Google_Art_Project.jpg",
+      "width": 900,
+      "height": 1217
+    },
+    {
+      "src": "/images/imo-formal-math-2025/02_lean_proof.png",
+      "kind": "artifact",
+      "caption": "Lean 4 interactive theorem prover",
+      "credit": "Lean",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALean_logo2.svg",
+      "commonsTitle": "File:Lean_logo2.svg",
+      "width": 900,
+      "height": 432
+    }
+  ],
+  "alphagenome-2026": [
+    {
+      "src": "/images/alphagenome-2026/01_dna_helix.jpg",
+      "kind": "artifact",
+      "caption": "DNA double helix structure (NHGRI)",
+      "credit": "National Human Genome Research Institute",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADNA_Double_Helix_by_NHGRI.jpg",
+      "commonsTitle": "File:DNA Double Helix by NHGRI.jpg",
+      "width": 900,
+      "height": 677
+    }
+  ],
+  "un-global-dialogue-2026": [
+    {
+      "src": "/images/un-global-dialogue-2026/01_palais_nations.jpg",
+      "kind": "artifact",
+      "caption": "Palais des Nations, Geneva (United Nations Office at Geneva)",
+      "credit": "Credits to Mourad Ben Abdallah / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AUN_Building_A_Southern_Lawn.jpg",
+      "commonsTitle": "File:UN_Building_A_Southern_Lawn.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ],
+  "eu-ai-act-enforcement-2026": [
+    {
+      "src": "/images/eu-ai-act-enforcement-2026/01_berlaymont.jpg",
+      "kind": "artifact",
+      "caption": "Berlaymont building, European Commission headquarters, Brussels",
+      "credit": "EmDee",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABelgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
+      "commonsTitle": "File:Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
+      "width": 900,
+      "height": 503
+    }
+  ],
+  "navier-stokes-lean-2026": [
+    {
+      "src": "/images/navier-stokes-lean-2026/01_vortex_street.jpg",
+      "kind": "artifact",
+      "caption": "Von Kármán vortex street fluid dynamics (NASA satellite imagery)",
+      "credit": "Robert Cahalan, NASA/GSFC",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AVortex-street-1.jpg",
+      "commonsTitle": "File:Vortex-street-1.jpg",
+      "width": 900,
+      "height": 1615
+    }
+  ],
+  "riemann-hypothesis-2026": [
+    {
+      "src": "/images/riemann-hypothesis-2026/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Bernhard Riemann (1826–1866), archival portrait",
+      "credit": "Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGeorg_Friedrich_Bernhard_Riemann.jpeg",
+      "commonsTitle": "File:Georg Friedrich Bernhard Riemann.jpeg",
+      "width": 900,
+      "height": 983
+    },
+    {
+      "src": "/images/riemann-hypothesis-2026/02_zeta_plane.jpg",
+      "kind": "artifact",
+      "caption": "Riemann zeta function ζ(s) in the complex plane",
+      "credit": "Jan Homann",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AComplex_zeta.jpg",
+      "commonsTitle": "File:Complex zeta.jpg",
+      "width": 900,
+      "height": 899
+    }
+  ],
+  "bsd-elliptic-curves-2026": [
+    {
+      "src": "/images/bsd-elliptic-curves-2026/01_elliptic_addition.jpg",
+      "kind": "artifact",
+      "caption": "Elliptic curve group law (geometric chord-and-tangent addition)",
+      "credit": "יוסי א",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AECADD.jpg",
+      "commonsTitle": "File:ECADD.jpg",
+      "width": 900,
+      "height": 736
+    },
+    {
+      "src": "/images/bsd-elliptic-curves-2026/02_elliptic_finite_field.png",
+      "kind": "artifact",
+      "caption": "Elliptic curve y² = x³ − x over finite field ℤ/89ℤ",
+      "credit": "Technopop.tattoo",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AElliptic_curve_y%5E2%3Dx%5E3-x_on_finite_field_Z_89.PNG",
+      "commonsTitle": "File:Elliptic curve y^2=x^3-x on finite field Z 89.PNG",
+      "width": 900,
+      "height": 626
+    }
+  ],
+  "science-breakthrough-2026": [
+    {
+      "src": "/images/science-breakthrough-2026/01_portrait.jpg",
+      "kind": "portrait",
+      "caption": "Paul Erdős (1913–1996), Budapest, 1992",
+      "credit": "Kmhkmh",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AErdos_budapest_fall_1992.jpg",
+      "commonsTitle": "File:Erdos budapest fall 1992.jpg",
+      "width": 900,
+      "height": 2204
+    }
+  ],
+  "agentic-frontier-2026": [
+    {
+      "src": "/images/agentic-frontier-2026/01_ai_hardware.jpg",
+      "kind": "artifact",
+      "caption": "Modern GPU compute node (NVIDIA DGX / HGX B200)",
+      "credit": "Pokiiri",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANvidia_DGX-B200-HGX.jpg",
+      "commonsTitle": "File:Nvidia DGX-B200-HGX.jpg",
+      "width": 900,
+      "height": 913
+    },
+    {
+      "src": "/images/agentic-frontier-2026/02_compute_racks.jpg",
+      "kind": "artifact",
+      "caption": "Supercomputer racks (illustrative large-scale compute infrastructure)",
+      "credit": "Oleg Alexandrov",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APleiades_supercomputer_racks_2.jpg",
+      "commonsTitle": "File:Pleiades supercomputer racks 2.jpg",
+      "width": 900,
+      "height": 540
+    }
   ]
 }

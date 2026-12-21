@@ -2,7 +2,7 @@
 
 **A Primary-Source, Historiographical, Philosophical, Mathematical, and Technological Investigation**
 
-> **Core Thesis:** Artificial Intelligence (AI) has **no single inventor** and **no single birthday**. Dating AI solely to the summer of 1956 at Dartmouth College mistakes the *institutional naming of an academic discipline* for the origin of the idea, the mathematics, or the machinery. Depending on which foundational layer of intelligence you trace, AI has **four distinct birthdates**—spanning nearly three millennia of cross-cultural invention across Greece, India, China, Egypt, Mesopotamia, the Islamic Golden Age, Catalonia, early modern Europe, Britain, North America, and modern global research centers.
+> **Core Thesis:** Artificial Intelligence (AI) has **no single inventor** and **no single birthday**. Dating AI solely to the summer of 1956 at Dartmouth College mistakes the *institutional naming of an academic discipline* for the origin of the idea, the mathematics, or the machinery. Rather than a single origin, the intellectual and technological prehistory of AI comprises **four foundational historical layers**—spanning nearly three millennia of cross-cultural development across Greece, India, China, Egypt, Mesopotamia, the Islamic Golden Age, Catalonia, early modern Europe, Britain, North America, and modern global research centers.
 
 ---
 
@@ -50,23 +50,23 @@ Closely related in the Greek mythological corpus is **Talos**, the bronze giant 
 
 AI's deepest mathematical DNA originates not in mythology, but in **formalization**—and one of the earliest, most complete formal rule systems ever constructed belongs to the Sanskrit grammarian **Pāṇini** of ancient Gandhāra.
 
-In the ***Aṣṭādhyāyī*** ("Eight Chapters," subdivided into 32 *pādas*), Pāṇini encoded the generative grammar of Sanskrit in approximately **4,000 aphoristic *sūtras*** (exact authoritative recensions range from **3,959 to 3,996 rules**, depending on minor commentarial line-splitting variants). Remarkably, his grammar deploys concepts directly analogous to modern computer science and compiler theory:
+In the ***Aṣṭādhyāyī*** ("Eight Chapters," subdivided into 32 *pādas*), Pāṇini encoded the generative grammar of Sanskrit in approximately **4,000 aphoristic *sūtras*** (exact authoritative recensions range from **3,959 to 3,996 rules**, depending on minor commentarial line-splitting variants). From a modern retrospective perspective, scholars have noted striking **structural parallels** between Pāṇini's rules and concepts in formal-language theory (not historical lineage or direct equivalence to modern compilers):
 
 - **Auxiliary phoneme classes** (the *Śiva Sūtras* / *Akṣarasamāmnāya*) for compact set referencing.
-- **Silent metadata markers** (*anubandhas*) stripped out before final surface output.
+- **Auxiliary diacritic markers** (*anubandhas*) stripped out before final surface output.
 - **Contextual rule inheritance** (*anuvṛtti*) carried forward from preceding rules.
 - **Recursion** and **metarules** specifying conflict-resolution precedence when multiple rules fire simultaneously.
 
-The parallel to formal computer science syntax is not merely metaphorical. In **1967**, computer scientist **Peter Zilahy Ingerman** published a letter in *Communications of the ACM* (Vol. 10, Issue 3, p. 137; DOI: [`10.1145/363162.363165`](https://doi.org/10.1145/363162.363165)) formally proposing that **Backus-Naur Form (BNF)**—developed by John Backus and Peter Naur for ALGOL 60—be renamed **"Panini-Backus Form" (PBF)** to acknowledge Pāṇini's structural precedence in defining metalinguistic variables and generative alternations.
+This structural comparison is well attested in computer science literature. In **1967**, computer scientist **Peter Zilahy Ingerman** published a letter in *Communications of the ACM* (Vol. 10, Issue 3, p. 137; DOI: [`10.1145/363162.363165`](https://doi.org/10.1145/363162.363165)) proposing that **Backus-Naur Form (BNF)**—developed by John Backus and Peter Naur for ALGOL 60—be renamed **"Panini-Backus Form" (PBF)** to highlight Pāṇini's early precedent in defining metalinguistic variables and generative alternations.
 
-**Source-Critical Note:** Pāṇini built a *generative linguistic formalism*, not a physical machine—yet his system anticipates formal language theory, compiler grammars, and symbolic production systems by over two millennia.
+**Source-Critical Note:** Pāṇini built a *formal grammatical system for Sanskrit*, not a physical machine or compiler. Comparisons to formal-language theory and production systems are retrospective structural parallels rather than direct equivalence or causal ancestry.
 
 ### 2.3. Non-Western Logical Traditions: Mohism & the *Nyāya Sūtras*
 
 Formal reasoning did not emerge solely in Athens. Two independent traditions developed explicit canons of valid inference and epistemology:
 
 - **Mohism (China, c. 5th–3rd c. BCE):** Founded by **Mozi**, the Mohist school (especially the Later Mohist canons) analyzed rational disputation, semantic precision, analogical reasoning, and criteria for distinguishing true from false propositions.
-- **Indian *Nyāya Sūtras* (compiled c. 2nd c. CE, building on earlier debate traditions):** Attributed to **Akṣapāda Gautama**, this foundational treatise formalized epistemology (*pramāṇa*) and a rigorous **five-step deductive-inductive syllogism** (*pañcāvayava*) for public debate and valid inference (proposition, reason, example with universal concomitance, application, and conclusion).
+- **Indian *Nyāya Sūtras* (dating uncertain; commonly placed c. 2nd c. BCE–2nd c. CE, building on earlier debate traditions):** Attributed to **Akṣapāda Gautama**, this foundational treatise—whose composition spans multiple layers and remains debated by Indologists—formalized epistemology (*pramāṇa*) and a rigorous **five-step deductive-inductive syllogism** (*pañcāvayava*) for public debate and valid inference (proposition, reason, example with universal concomitance, application, and conclusion).
 
 ### 2.4. Aristotle: *Politics* I.4 & *Prior Analytics* (c. 350 BCE)
 
@@ -111,16 +111,16 @@ In **Tractate *Sanhedrin*, folio 65b** of the Babylonian Talmud (compiled c. 3rd
 
 > Rava created an artificial man (*gavra*, Aramaic: גברא) and sent him to Rabbi Zeira. Rabbi Zeira spoke to him, **but he did not answer**. Concluding he was an artificial product of mystical craft, Rabbi Zeira commanded him: *"Return to your dust."*
 
-Nearly 1,500 years before Alan Turing proposed the Imitation Game (1950), ancient thinkers treated **open-ended conversational language** as the diagnostic boundary separating an animated physical shell from true mind.
+In a modern retrospective reading, this narrative anticipates the intuition behind Alan Turing's Imitation Game (1950): **open-ended conversational speech** is treated as a diagnostic marker separating a mere animated artifact from a living, speaking mind. (Historically, however, the Talmudic passage addresses rabbinic ritual and mystical creation rather than engineering or formal testing.)
 
-### 3.2. Muḥammad ibn Mūsā al-Khwārizmī (c. 820 CE): The Birth of "Algorithm"
+### 3.2. Muḥammad ibn Mūsā al-Khwārizmī (c. 820 CE): The Etymology of "Algorithm"
 
-Working at the House of Wisdom in Abbasid Baghdad, the Persian mathematician **Muḥammad ibn Mūsā al-Khwārizmī** authored two epochal treatises around **820 CE**:
+Associated with the Abbasid scholarly circle in Baghdad often referred to as the House of Wisdom (*Bayt al-Ḥikma*, whose exact institutional character modern historians continue to debate), the Persian mathematician **Muḥammad ibn Mūsā al-Khwārizmī** authored two epochal treatises around **820 CE**:
 
 1. ***Kitāb al-mukhtaṣar fī ḥisāb al-jabr wa-l-muqābala*** (*The Compendious Book on Calculation by Completion and Balancing*) — giving mathematics the word **algebra** (*al-jabr*), translated into Latin in **Segovia c. 1145 CE** by **Robert of Chester** and again in Toledo by **Gerard of Cremona**.
 2. A foundational arithmetic treatise on the Hindu–Arabic decimal system, preserved via Latin translations beginning *Dixit Algorizmi* and commonly titled ***Algoritmi de numero Indorum***.
 
-The Latinization of his name (*Algoritmi*) directly yielded the modern word **algorithm**—formalizing finite, unambiguous, repeatable step-by-step calculation as the conceptual building block of all software and AI.
+The Latinization of his name (*Algoritmi*) directly yielded the modern word **algorithm**. **Source-Critical Note:** While al-Khwārizmī gave computing the *word* and massively diffused Hindu–Arabic positional arithmetic, systematic **algorithmic procedures** themselves are far older and cross-cultural—documented in Babylonian clay tablets, Egyptian computational methods, Greek mathematics (such as Euclid's algorithm), and Indian mathematical traditions long before the 9th century.
 
 ### 3.3. The Banū Mūsā Brothers: *Kitāb al-Ḥiyal* (c. 830–850 CE)
 
@@ -138,12 +138,13 @@ Al-Jazarī meticulously documented **50 distinct mechanical devices** across six
 **Critical Historiographical Correction (Addressing Common Errors):**
 1. **Device count confusion:** Popular retellings—and several online summaries—credit al-Jazarī with *"100+ devices."* That **~100 count belongs to the 9th-century Banū Mūsā brothers** (*Kitāb al-Ḥiyal*); al-Jazarī's 1206 treatise covers **50 devices**.
 2. **Birth year myth:** Historians do **not** know al-Jazarī's exact birth year. The date *"1136"* widely copied online (including in earlier project drafts) is unverified in primary sources.
+3. **Engineering control vs. adaptive intelligence:** Al-Jazarī's float valves and regulators exemplify **mechanical closed-loop engineering control** for steady operation—not cognitive reasoning, learning, or adaptive artificial intelligence.
 
 ### 3.5. Ramon Llull: *Ars generalis ultima* (1305–1308) & *Ars brevis* (1308)
 
-The Majorcan Catalan philosopher and Franciscan tertiary **Ramon Llull** (c. 1232–1316) sought a mechanical, universal art for discovering and demonstrating philosophical and theological truth. Following earlier drafts (c. 1274), he completed his definitive ***Ars generalis ultima*** (1305–1308) and condensed ***Ars brevis*** (**1308**).
+The Majorcan Catalan philosopher and Franciscan tertiary **Ramon Llull** (c. 1232–1316) pursued a **theological and apologetic project**: persuading audiences of Christian doctrines through systematic combination of divine attributes and universal categories. Following earlier drafts (c. 1274), he completed his definitive ***Ars generalis ultima*** (1305–1308) and condensed ***Ars brevis*** (**1308**).
 
-Llull mounted **concentric rotating paper disks (volvelles)** inscribed with letter-coded primitive categories. Turning the wheels physically combined letters to **generate structured propositions mechanically**. Over three centuries later, Gottfried Wilhelm Leibniz explicitly read and cited Llull when formulating his own dream of mechanized logic—making Llull one of Europe's earliest bridges from medieval scholasticism to combinatorial computation.
+Llull mounted **concentric rotating paper disks (volvelles)** inscribed with letter-coded primitive categories. Turning the wheels physically combined letters to display candidate combinations—though **without formal deductive validity rules, arithmetic, or general-purpose computation**. Over three centuries later, Gottfried Wilhelm Leibniz studied and cited Llull when formulating his own vision of mechanized logic, making Llull an influential historical stepping-stone toward combinatorial schemes.
 
 ---
 
@@ -211,7 +212,7 @@ Moving beyond the special-purpose *Difference Engine* (finite-difference polynom
 
 In **1843**, **Ada Lovelace (1815–1852)** published her English translation of Luigi Menabrea's memoir on the Analytical Engine in ***Taylor's Scientific Memoirs*** (Vol. 3, pp. 666–731), appending seven extensive *Notes by the Translator* (A–G):
 
-- **Note G** presented a detailed, looped algorithm for computing Bernoulli numbers—widely recognized as the **first published computer program**.
+- **Note G** presented a detailed, looped algorithm for computing Bernoulli numbers—often credited as the **first published computer program** for a proposed machine (historians note that Babbage drafted earlier unpublished calculation sketches for the never-built Analytical Engine, so attribution depends on whether one emphasizes unpublished design notes or the first formally published, annotated table and commentary).
 - **Note A** articulated the conceptual leap from arithmetic calculators to **universal symbol manipulation** (including music):
   > *"We may say most aptly, that the Analytical Engine weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves."* ([Fourmilab archive](https://www.fourmilab.ch/babbage/sketch.html))
 - In the same Note G commentary, she also authored what Alan Turing later dubbed **"Lady Lovelace's Objection"**—that the Engine *"has no pretensions whatever to originate anything"* and can only execute what humans know how to order it to perform. Turing dedicated an explicit rebuttal to this objection in 1950 using learning machines.
@@ -338,7 +339,7 @@ While public hype retreated, researchers quietly built the engine of modern AI:
 In the 1990s and 2000s, AI shifted decisively away from hand-coded rules toward **statistical inference from data**—Bayesian networks, Hidden Markov Models, Support Vector Machines, decision trees/random forests, and reinforcement learning.
 
 - **IBM Deep Blue vs. Garry Kasparov (May 11, 1997):** Defeated the reigning world chess champion **3.5–2.5** (2 wins, 1 loss, 3 draws) in New York under standard tournament controls using custom chess ASICs and high-speed heuristic search. Documented by **Murray Campbell, A. Joseph Hoane Jr., & Feng-hsiung Hsu** (2002, *Artificial Intelligence*, Vol. 134(1–2), pp. 57–83; DOI: [`10.1016/S0004-3702(01)00129-1`](https://doi.org/10.1016/S0004-3702(01)00129-1)).
-- **LSTM (1997):** **Sepp Hochreiter & Jürgen Schmidhuber**, *"Long Short-Term Memory,"* ***Neural Computation***, Vol. 9(8), pp. 1735–1780 (DOI: [`10.1162/neco.1997.9.8.1735`](https://doi.org/10.1162/neco.1997.9.8.1735)). Gated memory cells overcame vanishing gradients, powering speech recognition and machine translation for nearly two decades.
+- **LSTM (1997):** **Sepp Hochreiter & Jürgen Schmidhuber**, *"Long Short-Term Memory,"* ***Neural Computation***, Vol. 9(8), pp. 1735–1780 (DOI: [`10.1162/neco.1997.9.8.1735`](https://doi.org/10.1162/neco.1997.9.8.1735)). Gated memory cells **substantially mitigated** the vanishing-gradient problem for long sequences (without eliminating all optimization limits), powering speech recognition and machine translation for nearly two decades.
 - **ImageNet (2009):** **Jia Deng, Wei Dong, Richard Socher, Li-Jia Li, Kai Li, & Li Fei-Fei**, *"ImageNet: A Large-Scale Hierarchical Image Database,"* ***CVPR 2009*** (DOI: [`10.1109/CVPR.2009.5206848`](https://doi.org/10.1109/CVPR.2009.5206848)). Supplied the massive labeled dataset pillar that unlocked modern deep learning.
 - **AlexNet (2012):** **Alex Krizhevsky, Ilya Sutskever, & Geoffrey Hinton**, *"ImageNet Classification with Deep Convolutional Neural Networks,"* ***NeurIPS 25 (2012)***. A **~60-million-parameter** GPU-trained CNN (5 convolutional + 3 fully connected layers) achieved a **15.3% top-5 test error**—crushing the runner-up's **26.2%** and igniting the modern deep learning revolution. Crucially, the breakthrough came not from brand-new math, but from **backpropagation (1986) + ImageNet data (2009) + parallel GPU compute**.
 - **Word2Vec (2013):** **Mikolov et al.**, `arXiv:1301.3781`. Replaced discrete word IDs with dense continuous vector embeddings in $\mathbb{R}^d$, where semantic relationships behave geometrically.
@@ -362,7 +363,7 @@ This single architectural paradigm became the unifying backbone of modern LLMs, 
 
 - **GPT-1 & BERT (2018):** Established the *"pretrain once on web-scale text, adapt everywhere"* paradigm—OpenAI's autoregressive decoder vs. Google's bidirectional masked language model ([`arXiv:1810.04805`](https://arxiv.org/abs/1810.04805)).
 - **GPT-3 (May 2020):** **Brown et al.**, *"Language Models are Few-Shot Learners"* ([`arXiv:2005.14165`](https://arxiv.org/abs/2005.14165)). Scaled an autoregressive Transformer to **175 billion parameters**, revealing emergent **in-context few-shot learning** without gradient updates.
-- **AlphaFold 2 (July 2021):** **Jumper, Hassabis et al.**, *"Highly accurate protein structure prediction with AlphaFold,"* ***Nature***, Vol. 596, pp. 583–589 (DOI: [`10.1038/s41586-021-03819-2`](https://doi.org/10.1038/s41586-021-03819-2)). Achieved near-experimental accuracy on a 50-year grand challenge in molecular biology.
+- **AlphaFold 2 (July 2021):** **Jumper, Hassabis et al.**, *"Highly accurate protein structure prediction with AlphaFold,"* ***Nature***, Vol. 596, pp. 583–589 (DOI: [`10.1038/s41586-021-03819-2`](https://doi.org/10.1038/s41586-021-03819-2)). Achieved near-experimental benchmark accuracy on many monomeric protein structures (CASP14)—a landmark breakthrough, though predictive accuracy varies by structural context and does not replace experimental determination for protein dynamics, conformational ensembles, disordered regions, or all macromolecular interactions.
 - **InstructGPT / RLHF & ChatGPT (2022):** **Ouyang et al.**, *"Training language models to follow instructions with human feedback"* (March 2022, [`arXiv:2203.02155`](https://arxiv.org/abs/2203.02155)), established **Reinforcement Learning from Human Feedback (RLHF)** to align next-token predictors into helpful assistants. On **November 30, 2022**, OpenAI publicly launched **ChatGPT**, driving unprecedented consumer and enterprise adoption.
 
 ### 9.3. Nobel Recognition & Test-Time Reasoning (2024 – 2025)
@@ -371,18 +372,33 @@ This single architectural paradigm became the unifying backbone of modern LLMs, 
 - **The 2024 Nobel Prizes (October 2024):**
   - **Physics:** **John J. Hopfield** and **Geoffrey E. Hinton** — *"for foundational discoveries and inventions that enable machine learning with artificial neural networks."*
   - **Chemistry:** **Demis Hassabis** and **John J. Jumper** (sharing half the prize alongside David Baker) — *"for protein structure prediction"* (AlphaFold).
-- **DeepSeek-R1 & RLVR (Jan / Sept 2025):** **DeepSeek-AI** (corresponding author: Wenfeng Liang), *"DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning"* ([`arXiv:2501.12948`](https://arxiv.org/abs/2501.12948), Jan 2025; peer-reviewed cover story in ***Nature***, Vol. 645, Issue 8081, pp. **633–638**, **September 18, 2025**; DOI: [`10.1038/s41586-025-09422-z`](https://doi.org/10.1038/s41586-025-09422-z)). Demonstrated that **self-reflection, verification, and dynamic strategy adaptation** emerge through **pure reinforcement learning on verifiable rewards** (math, code, STEM)—conceptually reuniting the two oldest streams of AI: **Aristotle's formal verification** with **Hebb and Hinton's learned neural weights**.
+- **DeepSeek-R1-Zero & DeepSeek-R1 (Jan / Sept 2025):** **DeepSeek-AI** (corresponding author: Wenfeng Liang), *"DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning"* ([`arXiv:2501.12948`](https://arxiv.org/abs/2501.12948), Jan 2025; peer-reviewed cover story in ***Nature***, Vol. 645, Issue 8081, pp. **633–638**, **September 18, 2025**; DOI: [`10.1038/s41586-025-09422-z`](https://doi.org/10.1038/s41586-025-09422-z)). Crucially, the paper distinguishes two models: **DeepSeek-R1-Zero** applied large-scale reinforcement learning (GRPO) directly to the base model **without** an initial supervised fine-tuning (SFT) stage—demonstrating that behaviors such as self-reflection, verification, and dynamic strategy adaptation can emerge via pure RL on verifiable rewards (though suffering from readability and language-mixing issues)—whereas **DeepSeek-R1** used a **multi-stage training pipeline** incorporating cold-start SFT data, reasoning-oriented RL, rejection sampling combined with broader SFT data, and a final general RL stage. Conceptually, RLVR helps bridge two historic streams of AI: **formal verification** with **learned neural weights**.
 
 ### 9.4. The 2026 Frontier Landscape & Global Governance
 
 Two institutional milestones anchor the state of AI in **2026**:
 
-1. **UN Independent International Scientific Panel on AI (February 12, 2026):** Established under UN General Assembly Resolution **A/RES/79/325**, the General Assembly formally appointed **40 independent members** to the world's first IPCC-style scientific assessment body for AI, mandated to evaluate capabilities, risks, and societal impacts rigorously.
+1. **UN Independent International Scientific Panel on AI (established August 26, 2025; 40 members appointed February 12, 2026):** The UN General Assembly **established** the Panel under Resolution **A/RES/79/325** (adopted **August 26, 2025**, stemming from the 2024 Global Digital Compact) and formally **appointed its 40 independent members on February 12, 2026** for three-year personal-capacity terms (with Yoshua Bengio and Maria Ressa elected inaugural Co-Chairs on March 3, 2026)—creating the world's first IPCC-style non-regulatory scientific assessment body for AI.
 2. **Stanford HAI *2026 AI Index Report* (9th Edition, April 2026):**
    - **Adoption:** Global **organizational adoption reached 88%**, and generative AI reached **~53% population-level adoption** within three years (faster than early PC or internet adoption curves). Roughly 4 in 5 university students report regular GenAI use.
    - **Industry Concentration:** Private industry produced **over 90% of notable frontier models** in 2025 (led by the U.S. with ~59 notable releases, followed by China with ~35).
    - **U.S.–China Convergence:** By March 2026, the top U.S. model led its closest Chinese rival by **just 2.7%** on benchmark evaluations—even as 2025 private investment remained highly asymmetric (**$285.9 billion U.S.** vs. **$12.4 billion tracked China**; **$581.7 billion global corporate AI investment**). China accounted for **69.7% of global AI patent grants**.
    - **The "Jagged Frontier":** Frontier systems match or approach human expert baselines on PhD-level science, competition math, and coding benchmarks (e.g., SWE-bench Verified nearing saturation), while still exhibiting surprising fragility on simple spatial/contextual tasks such as reliably reading analog clocks.
+
+### 9.5. Mid-2025 to December 2026: Formal Mathematics, Scientific Discovery, Regulation & Agentic Frontier
+
+Ten additional milestones extend the atlas through **December 2026** (bringing the catalog to **76 milestones** and **130 archival images**):
+
+- **AlphaEvolve (June 16, 2025 — Google DeepMind, `arXiv:2506.13131`):** Evolutionary coding agent coupled with automated evaluators; discovered a rank-48 complex tensor decomposition for $4\times 4$ matrix multiplication (improving on Strassen's 1969 bound of 49 in the non-commutative setting) and raised the 11-dimensional kissing-number lower bound from 592 to 593.
+- **IMO Gold-Level & Lean 4 Formally Verified Math (2025–2026):** Harmonic's **Aristotle** (pairing informal reasoning with Lean 4 proof search and geometry solvers) and DeepMind pipelines reached formally verified IMO gold-medal-equivalent performance and launched automated work on open **Erdős problems** (e.g., Problem 728 and the 1946 unit-distance conjecture).
+- **AlphaGenome (preprint June 25, 2025; *Nature* Jan 28, 2026 — Vol. 649(8099), pp. 1206–1218, DOI: `10.1038/s41586-025-10014-0`):** Unified DNA sequence model processing up to 1 million base pairs to predict regulatory variant effects (in-silico prioritization rather than replacing wet-lab validation).
+- **Inaugural UN Global Dialogue on AI Governance (July 6–7, 2026, Geneva):** Convened under `A/RES/79/325` with 3,000+ participants and 163 national delegations (co-chaired by El Salvador and Estonia) alongside WSIS Forum and ITU AI for Good.
+- **EU AI Act Core Enforcement Wave (August 2, 2026; legacy transition Dec 2, 2026):** Regulation (EU) 2024/1689 activated **Article 50** transparency/synthetic-content marking duties and full European AI Office **GPAI** enforcement powers (fines up to €15M or 3% of global turnover).
+- **Navier–Stokes Claim & the Lean Autoformalization Debate (Sept 8 / Oct 6, 2026):** OpenAI announced parallel autonomous agents produced a proposed 3D incompressible Navier–Stokes finite-time singularity proof with Lean formalization. Bastounis, Circelli, and Hansen (`arXiv:2610.08144`) argued the compiled Lean proof did not semantically match the natural-language manuscript—demonstrating that *valid formal code does not guarantee faithfulness to the intended informal theorem*.
+- **AI-Generated Lean Proofs of Riemann Hypothesis Variants (Nov 20–21 / Dec 2026):** Levent Alpöge (Anthropic, using an internal Claude model) released a ~17.4-million-line Lean formalization claiming proofs of the classical and generalized Riemann hypothesis for Dirichlet $L$-functions (Lean FRO/Mathlib kernel check reported Nov 21, 2026; streamlined ~300k-line variants and Dec 7 de-obfuscated edition verified by MIT's Andrew Sutherland). OpenAI separately released preprints claiming a quasi-Riemann result ($\mathrm{Re}(s) > 7/8$, Oct 2026) and the Extended Riemann Hypothesis for Dedekind zeta functions (Dec 2026). **Qualification:** Kernel verification confirms formal internal consistency of encoded Lean statements—human comprehension and Clay Mathematics Institute adjudication remain ongoing.
+- **Elliptic Curves & the Birch–Swinnerton-Dyer (BSD) Claim (Dec 11 / Dec 19, 2026):** OpenAI (`openai/math`) released an *Arithmetic Tensor Geometry* preprint (Dec 11) and a BSD rank-conjecture preprint + `BSD.lean` repository (Dec 19–20) linking algebraic rank of elliptic curves over $\mathbb{Q}$ to $\operatorname{ord}_{s=1} L(E,s)$, alongside intense cryptographic debate over AI-accelerated elliptic-curve discrete logarithm (ECDLP) analyses and post-quantum timelines. **Qualification:** Independent audits and Clay Institute classification remain ongoing.
+- ***Science* 2026 Breakthrough of the Year (December 2026):** Named AI's transformation of mathematics its 2026 Breakthrough of the Year while highlighting the verification bottleneck of multi-million-line machine-checked proofs.
+- **2026 Agentic, Multimodal & Dual-Access Frontier Wave (Apr–Dec 2026):** Consolidated wave covering **DeepSeek-V4 / V4-Pro / V4.1-Flash** (inference-cost collapse), **Anthropic Claude Fable / Mythos (5→5.2) & Opus/Sonnet 5.6** (dual-wrapper enterprise vs. vetted cybersecurity/life-science access), **OpenAI GPT-6 (`Astra`/`Sol`/`Luna` → `6.3 Astra`)**, **Google Gemini 4 (`Argon`/`Carbon`/`Hydrogen`/`Neon`)**, **Mistral Large 4**, and **Qwen4-35B-A3B** (Apache 2.0, 1M context).
 
 ---
 
@@ -396,9 +412,9 @@ No single person invented AI. Accurate attribution requires matching each questi
 | Formal generative grammar, recursion & metarules | Pāṇini (*Aṣṭādhyāyī*, c. 6th–4th c. BCE) |
 | Classical deductive syllogistic logic | Aristotle (*Prior Analytics*, c. 350 BCE) |
 | Early non-Western formal logic traditions | Mohism (China) & Akṣapāda Gautama (*Nyāya Sūtras*, India) |
-| Etymology & formalization of "algorithm" | Muḥammad ibn Mūsā al-Khwārizmī (c. 820 CE) |
-| Programmable hydraulic sequencing & feedback valves | Banū Mūsā (*Kitāb al-Ḥiyal*, c. 850 CE) & al-Jazarī (1206 CE) |
-| Mechanical combinatorial logic wheel | Ramon Llull (*Ars generalis ultima* / *Ars brevis*, 1305–1308) |
+| Etymology of the word "algorithm" (procedures are far older) | Muḥammad ibn Mūsā al-Khwārizmī (c. 820 CE) |
+| Programmable hydraulic sequencing & mechanical feedback valves | Banū Mūsā (*Kitāb al-Ḥiyal*, c. 850 CE) & al-Jazarī (1206 CE) |
+| Combinatorial wheel scheme for theological apologetics | Ramon Llull (*Ars generalis ultima* / *Ars brevis*, 1305–1308) |
 | Language & generality criteria for minds vs. machines | René Descartes (*Discourse* V, 1637) |
 | Universal calculus & *Mill Argument* critique | Gottfried Wilhelm Leibniz (1666 / 1714) |
 | Inverse probability (Bayesian inference) | Thomas Bayes (*Phil. Trans.*, 1763) |
@@ -419,7 +435,7 @@ No single person invented AI. Accurate attribution requires matching each questi
 
 1. **Formal Rules vs. Learned Patterns:** Deduction (Pāṇini, Aristotle, Llull, Leibniz, GOFAI) repeatedly alternated with statistical association (Bayes, Hebb, Rosenblatt, Deep Learning). In 2024–2026, verifiable-reward reinforcement learning (RLVR) is actively fusing both traditions.
 2. **Simulation vs. Genuine Understanding:** Yan Shi's performer, *Sanhedrin* 65b's silent *gavra*, Descartes's language test, Leibniz's mill (1714), Lovelace's objection (1843), Turing's Imitation Game (1950), Weizenbaum's ELIZA (1966), and Searle's Chinese Room (1980) all probe the exact same fault line—still unresolved for modern LLMs.
-3. **Ideas Precede Hardware and Data:** Formal grammars waited ~2,400 years for compilers; Boolean algebra waited 83 years for switching relays; backpropagation waited 26 years for ImageNet and GPUs. AI advances in abrupt phase transitions whenever **mathematics, data, algorithms, energy, and compute** align simultaneously.
+3. **Ideas Precede Hardware and Data:** Formal grammatical systems existed ~2,400 years before modern compiler theory; Boolean algebra waited 83 years for switching relays; backpropagation waited 26 years for ImageNet and GPUs. AI advances in abrupt phase transitions whenever **mathematics, data, algorithms, energy, and compute** align simultaneously.
 
 ---
 
@@ -444,13 +460,13 @@ Comparing `research001.md` and `research002.md` against primary sources reveals 
 | c. 350 BCE | Aristotle, *Politics* I.4 & *Prior Analytics* | Automation thought experiment & formal syllogistic logic |
 | c. 2nd c. BCE | Antikythera Mechanism | Ancient analog geared astronomical calculator |
 | c. 1st c. CE | Hero of Alexandria | *Pneumatica* & *Automata* (open-loop mechanical sequences) |
-| c. 2nd c. CE | *Nyāya Sūtras* | Indian formal five-step syllogistic reasoning |
+| c. 2nd c. BCE–2nd c. CE (uncertain) | *Nyāya Sūtras* | Indian formal five-step syllogistic reasoning |
 | c. 4th c. CE | *Liezi* Ch. 5 (Zhang Zhan ed.) | Yan Shi's modular-organ humanoid automaton allegory |
-| c. 4th–6th c. CE | Babylonian Talmud, *Sanhedrin* 65b | Conversational language test on Rava's *gavra* |
-| c. 820 CE | al-Khwārizmī | *Al-Jabr* & *Algoritmi* (origin of "algorithm") |
+| c. 4th–6th c. CE | Babylonian Talmud, *Sanhedrin* 65b | *Gavra* narrative (retrospectively compared to language tests) |
+| c. 820 CE | al-Khwārizmī | *Al-Jabr* & *Algoritmi* (etymology of "algorithm") |
 | c. 830–850 CE | Banū Mūsā, *Kitāb al-Ḥiyal* | ~100 devices, programmable flute player, feedback valves |
-| 1206 CE | al-Jazarī | 50 devices, Elephant Clock, camshafts, closed-loop regulation |
-| 1305–1308 | Ramon Llull, *Ars generalis ultima* / *Ars brevis* | Rotating paper volvelles for combinatorial logic |
+| 1206 CE | al-Jazarī | 50 devices, Elephant Clock, camshafts, mechanical fluid regulation |
+| 1305–1308 | Ramon Llull, *Ars generalis ultima* / *Ars brevis* | Rotating paper volvelles for theological combinatorics |
 | 1637 | René Descartes, *Discourse* Part V | Language & universal reason tests against automata |
 | 1642 | Blaise Pascal, Pascaline | Mechanical gear-driven arithmetic with carry |
 | 1651 | Thomas Hobbes, *Leviathan* Ch. 5 | Reason explicitly defined as symbolic reckoning |
@@ -458,7 +474,7 @@ Comparing `research001.md` and `research002.md` against primary sources reveals 
 | 1763 | Thomas Bayes | Inverse probability (Bayes' theorem) |
 | 1804 | Joseph Marie Jacquard | Punched-card programmable textile loom |
 | 1830s (c. 1837) | Charles Babbage | Analytical Engine (general-purpose architecture) |
-| 1843 | Ada Lovelace, Notes A–G | First published algorithm & universal symbolic insight |
+| 1843 | Ada Lovelace, Notes A–G | First published algorithm for proposed engine & symbolic insight |
 | 1847 / 1854 | George Boole | Binary algebraic logic |
 | 1879 | Gottlob Frege, *Begriffsschrift* | First-order predicate logic & quantifiers |
 | 1931 | Kurt Gödel | Incompleteness Theorems |
@@ -492,11 +508,21 @@ Comparing `research001.md` and `research002.md` against primary sources reveals 
 | June 2017 | Vaswani et al., Transformer | *Attention Is All You Need* |
 | 2018 | GPT-1 & BERT | Pretrain-then-adapt foundation model paradigm |
 | May 2020 | GPT-3 (175B) | Emergent in-context few-shot learning |
-| July 2021 | AlphaFold 2 | Near-experimental 3D protein structure prediction |
+| July 2021 | AlphaFold 2 | Near-experimental benchmark accuracy for monomeric protein structures |
 | Mar / Nov 2022 | InstructGPT (RLHF) & ChatGPT | Human-preference alignment & global public launch |
 | Sept / Oct 2024 | OpenAI o1 & 2024 Nobel Prizes | Test-time reasoning; Nobels in Physics & Chemistry |
-| Jan / Sept 2025 | DeepSeek-R1 (RLVR) | Open-weight emergent reasoning (*Nature* cover story) |
-| Feb / Apr 2026 | UN AI Panel & Stanford AI Index | 40-member global panel; 88% org adoption; 2.7% U.S.–China gap |
+| Jan / Sept 2025 | DeepSeek-R1-Zero & R1 (RLVR) | Pure-RL emergent reasoning (R1-Zero) & multi-stage R1 (*Nature* cover) |
+| Aug 2025 / Feb–Apr 2026 | UN AI Panel & Stanford AI Index | Est. Aug 26, 2025; 40 members Feb 12, 2026; 88% org adoption |
+| June 2025 | DeepMind AlphaEvolve | Evolutionary coding agent; 4×4 rank-48 complex matrix mult. & 11D kissing 593 |
+| 2025–2026 | IMO Gold & Lean 4 Formal Math | Harmonic Aristotle + DeepMind formal proof search & Erdős problems |
+| Jan 28, 2026 | DeepMind AlphaGenome (*Nature* 649) | Unified 1M-bp DNA regulatory variant-effect prediction |
+| July 6–7, 2026 | UN Global Dialogue (Geneva) | 163 countries, 3,000+ participants under A/RES/79/325 |
+| Aug 2, 2026 | EU AI Act Core Enforcement | Article 50 transparency & AI Office GPAI enforcement powers |
+| Sept–Oct 2026 | Navier–Stokes & Lean Debate | Semantic mismatch critique (`arXiv:2610.08144`) of autoformalized proof |
+| Nov–Dec 2026 | Riemann Hypothesis Lean Proofs | Alpöge/Claude (~17.4M lines, kernel-checked) & OpenAI quasi-/Extended RH |
+| Dec 11–19, 2026 | Elliptic Curves & BSD Claim | OpenAI `openai/math` Arithmetic Tensor Geometry & `BSD.lean` (audits ongoing) |
+| Dec 2026 | *Science* Breakthrough of the Year | AI's transformation of mathematics named 2026 Breakthrough of the Year |
+| Apr–Dec 2026 | 2026 Agentic Frontier Wave | DeepSeek-V4, Claude Fable/Mythos, GPT-6, Gemini 4, Mistral Large 4, Qwen4 |
 
 ---
 

@@ -158,7 +158,7 @@
       85.14
     ],
     "primarySourceUrl": "https://plato.stanford.edu/entries/epistemology-india/",
-    "citation": "Nyāya Sūtras (c. 2nd c. CE)"
+    "citation": "Nyāya Sūtras (c. 2nd c. BCE–2nd c. CE; dating debated)"
   },
   {
     "id": "talmud-sanhedrin",
@@ -182,7 +182,7 @@
     "id": "al-khwarizmi",
     "yearStart": 820,
     "era": "medieval",
-    "region": "Baghdad (House of Wisdom)",
+    "region": "Baghdad (Bayt al-Ḥikma circle)",
     "figure": "Muḥammad ibn Mūsā al-Khwārizmī",
     "initials": "AK",
     "lineages": [
@@ -1366,5 +1366,226 @@
         "url": "https://arxiv.org/abs/2606.15708"
       }
     ]
+  },
+  {
+    "id": "alphaevolve-2025",
+    "yearStart": 2025,
+    "era": "modern",
+    "region": "London, UK (DeepMind)",
+    "figure": "Google DeepMind (AlphaEvolve)",
+    "initials": "AE",
+    "lineages": [
+      "formal-logic",
+      "computation",
+      "neural"
+    ],
+    "coords": [
+      51.53,
+      -0.12
+    ],
+    "primarySourceUrl": "https://arxiv.org/abs/2506.13131",
+    "citation": "Google DeepMind, arXiv:2506.13131 (June 16, 2025)",
+    "secondaryLinks": [
+      {
+        "label": "DeepMind AlphaEvolve Overview",
+        "url": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+      }
+    ]
+  },
+  {
+    "id": "imo-formal-math-2025",
+    "yearStart": 2025,
+    "era": "modern",
+    "region": "Palo Alto, CA / London, UK",
+    "figure": "Harmonic (Aristotle) & DeepMind",
+    "initials": "LN",
+    "lineages": [
+      "formal-logic",
+      "neural"
+    ],
+    "coords": [
+      37.44,
+      -122.14
+    ],
+    "primarySourceUrl": "https://harmonic.fun/",
+    "citation": "Harmonic Aristotle (Lean 4) & IMO 2025 formal proof systems (2025–2026)"
+  },
+  {
+    "id": "alphagenome-2026",
+    "yearStart": 2026,
+    "era": "modern",
+    "region": "London, UK (DeepMind)",
+    "figure": "Avsec, Latysheva, Hassabis, Kohli et al.",
+    "initials": "AG",
+    "lineages": [
+      "neural",
+      "info-theory"
+    ],
+    "coords": [
+      51.53,
+      -0.12
+    ],
+    "primarySourceUrl": "https://doi.org/10.1038/s41586-025-10014-0",
+    "citation": "Nature 649(8099), pp. 1206–1218 (Jan 28, 2026); preprint June 25, 2025"
+  },
+  {
+    "id": "un-global-dialogue-2026",
+    "yearStart": 2026,
+    "era": "modern",
+    "region": "Geneva, Switzerland (UN)",
+    "figure": "UN Global Dialogue (163 Countries)",
+    "initials": "GD",
+    "lineages": [
+      "control",
+      "formal-logic"
+    ],
+    "coords": [
+      46.23,
+      6.14
+    ],
+    "primarySourceUrl": "https://www.un.org/global-digital-compact/en",
+    "citation": "Inaugural UN Global Dialogue on AI Governance, Geneva (July 6–7, 2026; A/RES/79/325)"
+  },
+  {
+    "id": "eu-ai-act-enforcement-2026",
+    "yearStart": 2026,
+    "era": "modern",
+    "region": "Brussels, Belgium (EU)",
+    "figure": "European Commission AI Office",
+    "initials": "EU",
+    "lineages": [
+      "control",
+      "formal-logic"
+    ],
+    "coords": [
+      50.84,
+      4.38
+    ],
+    "primarySourceUrl": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+    "citation": "Regulation (EU) 2024/1689 — Art. 50 & GPAI enforcement (Aug 2, 2026; legacy Dec 2, 2026)"
+  },
+  {
+    "id": "navier-stokes-lean-2026",
+    "yearStart": 2026,
+    "era": "modern",
+    "region": "San Francisco / Cambridge, UK",
+    "figure": "OpenAI; Bastounis, Circelli & Hansen",
+    "initials": "NS",
+    "lineages": [
+      "formal-logic",
+      "neural",
+      "computation"
+    ],
+    "coords": [
+      52.21,
+      0.12
+    ],
+    "primarySourceUrl": "https://arxiv.org/abs/2610.08144",
+    "citation": "OpenAI release (Sept 8, 2026); Bastounis, Circelli & Hansen, arXiv:2610.08144 (Oct 6, 2026)",
+    "secondaryLinks": [
+      {
+        "label": "arXiv:2610.08144 Critique",
+        "url": "https://arxiv.org/abs/2610.08144"
+      }
+    ]
+  },
+  {
+    "id": "riemann-hypothesis-2026",
+    "yearStart": 2026,
+    "era": "modern",
+    "region": "San Francisco, CA / Cambridge, MA",
+    "figure": "Levent Alpöge (Anthropic/Claude) & OpenAI",
+    "initials": "RH",
+    "lineages": [
+      "formal-logic",
+      "neural",
+      "computation"
+    ],
+    "coords": [
+      37.77,
+      -122.42
+    ],
+    "primarySourceUrl": "https://github.com/Tomodovodoo/Riemann",
+    "citation": "Alpöge / Claude Lean proof (Nov 20–21, 2026); OpenAI quasi-RH & Extended RH (Oct–Dec 2026)",
+    "formula": "\\zeta(s) = \\sum_{n=1}^{\\infty} \\frac{1}{n^s}, \\qquad \\operatorname{Re}(s) = \\tfrac{1}{2}",
+    "secondaryLinks": [
+      {
+        "label": "De-obfuscated Lean Repo (MIT/Sutherland)",
+        "url": "https://github.com/AndrewVSutherland/alpoge-anon-claude"
+      },
+      {
+        "label": "Community Mirror (Tomodovodoo/Riemann)",
+        "url": "https://github.com/Tomodovodoo/Riemann"
+      }
+    ]
+  },
+  {
+    "id": "bsd-elliptic-curves-2026",
+    "yearStart": 2026,
+    "era": "modern",
+    "region": "San Francisco, CA",
+    "figure": "OpenAI (openai/math)",
+    "initials": "EC",
+    "lineages": [
+      "formal-logic",
+      "neural",
+      "computation"
+    ],
+    "coords": [
+      37.76,
+      -122.42
+    ],
+    "primarySourceUrl": "https://github.com/openai/math",
+    "citation": "Arithmetic Tensor Geometry (Dec 11, 2026) & BSD Conjecture Preprint + BSD.lean (Dec 19, 2026)",
+    "formula": "y^2 = x^3 + ax + b, \\qquad \\operatorname{ord}_{s=1} L(E,s) = \\operatorname{rank} E(\\mathbb{Q})",
+    "secondaryLinks": [
+      {
+        "label": "BSD Preprint PDF (Dec 19, 2026)",
+        "url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf"
+      },
+      {
+        "label": "BSD.lean Formalization",
+        "url": "https://github.com/openai/math/blob/main/lean/ComparatorChallenges/BSD.lean"
+      }
+    ]
+  },
+  {
+    "id": "science-breakthrough-2026",
+    "yearStart": 2026,
+    "era": "modern",
+    "region": "Washington, D.C. (Global)",
+    "figure": "Science Magazine (AAAS)",
+    "initials": "SC",
+    "lineages": [
+      "formal-logic",
+      "neural",
+      "computation"
+    ],
+    "coords": [
+      38.9,
+      -77.04
+    ],
+    "primarySourceUrl": "https://www.science.org/",
+    "citation": "Science, 2026 Breakthrough of the Year: AI Transformation of Mathematics (Dec 2026)"
+  },
+  {
+    "id": "agentic-frontier-2026",
+    "yearStart": 2026,
+    "era": "modern",
+    "region": "Global (U.S. · China · EU)",
+    "figure": "OpenAI · Anthropic · Google · DeepSeek · Mistral · Qwen",
+    "initials": "AF",
+    "lineages": [
+      "neural",
+      "linguistics",
+      "control",
+      "computation"
+    ],
+    "coords": [
+      37.42,
+      -122.08
+    ],
+    "primarySourceUrl": "https://github.com/deepseek-ai",
+    "citation": "DeepSeek-V4 (Apr–Sept), Claude Fable/Mythos 5–5.6 (June–Dec), GPT-6 (Sept–Dec), Gemini 4 (Sept–Dec), Mistral Large 4 & Qwen4 (2026)"
   }
 ]

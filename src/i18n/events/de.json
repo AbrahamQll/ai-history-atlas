@@ -1,0 +1,546 @@
+{
+  "homer-iliad": {
+    "title": "Homers Ilias, 18. Gesang (Goldene Dienerinnen & Talos)",
+    "displayDate": "ca. 8. Jh. v. Chr.",
+    "summary": "In der Schmiede des Hephaistos beschreibt Homer sich selbst bewegende Dreifüße und goldene Dienerinnen, ausgestattet mit noos/nous (Verstand), audē (Stimme), sthenos (Kraft) und erlernter Kunstfertigkeit – neben späteren griechischen Erzählungen über den bronzenen Riesen Talos (angetrieben von Ichor, versiegelt am Knöchel). Von der Althistorikerin Adrienne Mayor (Gods and Robots, 2018) als antike biotechne („Leben durch Handwerkskunst“) analysiert.",
+    "quote": "Goldene Dienerinnen …, in deren Herzen Verstand (noos) wohnt und Stimme (audē) und Kraft (sthenos).",
+    "whyItMatters": "Belegt, dass die Menschheit sich künstlich erschaffene Wesen mit Erkenntnisfähigkeit – nicht bloß Marionetten – fast drei Jahrtausende vor elektronischen Computern vorstellte.",
+    "misconceptionCheck": "Ausschließlich mythologische Imagination, kein Beleg für historische Ingenieurkunst."
+  },
+  "panini-ashtadhyayi": {
+    "title": "Pāṇinis Aṣṭādhyāyī (Formale generative Grammatik)",
+    "displayDate": "ca. 6.–4. Jh. v. Chr.",
+    "summary": "Verfasst im antiken Gandhāra, kodifiziert diese Sanskrit-Grammatik ca. 3.959–3.996 aphoristische Sūtras mit Hilfsphonemklassen (Śiva Sūtras / Akṣarasamāmnāya), diakritischen Hilfsmarkierungen (anubandhas), Rekursion, Vererbung des Regelbereichs (anuvṛtti) und Metaregeln zur Konfliktlösung, die gültige Sanskrit-Formen systematisch erzeugen können.",
+    "quote": "1967 schlug P. Z. Ingerman vor, die Backus-Naur-Form von ALGOL 60 in „Panini-Backus Form“ (PBF) umzubenennen (Comm. ACM 10(3), S. 137).",
+    "whyItMatters": "Ein wegweisendes formales Grammatiksystem, dessen Struktur bemerkenswerte retrospektive Parallelen zur modernen Theorie formaler Sprachen und regelbasierter Erzeugung aufweist.",
+    "misconceptionCheck": "Ein generatives Sprachsystem für das Sanskrit, keine Maschine und kein Compiler; Vergleiche mit der Syntax der modernen Informatik sind retrospektive strukturelle Parallelen und keine historische Entwicklungslinie."
+  },
+  "mohism-logic": {
+    "title": "Mohismus & Spätmohistischer Kanon (Chinesische Logik)",
+    "displayDate": "ca. 5.–3. Jh. v. Chr.",
+    "summary": "Die von Mozi gegründete mohistische Schule entwickelte eine eigenständige ostasiatische Tradition formaler Argumentation, semantischer Disputation, analogischen Schließens und erkenntnistheoretischer Prüfverfahren zur Unterscheidung gültiger von ungültigen Aussagen.",
+    "whyItMatters": "Zeigt, dass die systematische Analyse von Schlussfolgerungen und Sprache in China unabhängig entstand – parallel zu Aristoteles in Griechenland und den Grammatikern bzw. Logikern in Indien.",
+    "misconceptionCheck": "Richtet den Fokus auf Debatte, Semantik und praktische Klassifikation und nicht auf einen axiomatischen symbolischen Kalkül."
+  },
+  "aristotle-politics": {
+    "title": "Aristoteles’ Politik I.4 (Gedankenexperiment zur Automatisierung)",
+    "displayDate": "ca. 350 v. Chr.",
+    "summary": "Formuliert das früheste ökonomische Gedankenexperiment der Geschichte über autonome Arbeit: Es vergleicht sich selbst bewegende Werkzeuge mit den legendären Statuen des Daidalos und den Dreifüßen des Hephaistos und stellt sich Weberschiffchen vor, die von selbst weben, sowie Plektren, die auf Befehl die Kithara schlagen.",
+    "quote": "Denn wenn jedes Werkzeug auf Befehl oder voraussehend seine eigene Arbeit verrichten könnte, wie die Statuen des Daidalos in der Sage oder die Dreifüße des Hephaistos … wenn so die Weberschiffchen von selbst webten und die Plektren die Kithara schlügen, dann bedürften die Meister keiner Gehilfen und die Herren keiner Sklaven.",
+    "whyItMatters": "Verknüpft autonome Maschinen unmittelbar mit dem Ersatz von Arbeit und der gesellschaftlichen Organisation – genau jener ökonomischen Kernfrage, die die KI-Politik im Jahr 2026 prägt.",
+    "misconceptionCheck": "Philosophische Spekulation und kein mechanischer Entwurf (1253b33–1254a1)."
+  },
+  "aristotle-prior-analytics": {
+    "title": "Aristoteles’ Erste Analytiken (Syllogistische Logik)",
+    "displayDate": "ca. 350 v. Chr.",
+    "summary": "Indem er abstrakte Buchstaben (A, B, C) für konkrete Begriffe einsetzte, bewies Aristoteles, dass logische Gültigkeit strikt von der strukturellen Form und nicht vom inhaltlichen Gegenstand abhängt.",
+    "whyItMatters": "Die Entkopplung von Form und Bedeutung machte es denkbar, dass ein geistloser Mechanismus gültige Schlüsse ableitet – der geistige Vorläufer der symbolischen KI.",
+    "misconceptionCheck": "Aristoteles erfand nicht die Berechnung; moderne Analogien, die Prämissen/Regeln/Konklusion mit Eingabe/Verarbeitung/Ausgabe gleichsetzen, sind konzeptioneller und nicht wörtlicher Natur."
+  },
+  "liezi-yan-shi": {
+    "title": "Liezi, Kap. 5: Yan Shis modularer Automat",
+    "displayDate": "Trad. 5.–4. Jh. v. Chr.; Text ca. 4. Jh. n. Chr.",
+    "summary": "Im 5. Buch (Tang Wen) führt der Kunsthandwerker Yan Shi dem König Mu von Zhou (trad. Regierungszeit 1023–957 v. Chr.) eine singende, tanzende menschenähnliche Figur aus Leder, Holz, Leim und Lack vor. Das Entfernen innerer Organe schaltet gezielt Sprache, Sehvermögen oder Gang ab.",
+    "whyItMatters": "Eine der frühesten Artikulationen des Funktionalismus: Komplexes Verhalten entsteht aus miteinander verknüpften modularen physischen Komponenten.",
+    "misconceptionCheck": "Quellenkritischer Hinweis: Obwohl dem Meister Lie Yukou aus der Zeit der Streitenden Reiche zugeschrieben, datieren moderne Philologen (darunter A. C. Graham) die überlieferte Wei–Jin-Kompilation (herausgegeben vom Östlichen-Jin-Kommentator Zhang Zhan, geprägt von neodaoistischen und buddhistischen Strömungen) auf ca. das 4. Jh. n. Chr."
+  },
+  "antikythera-mechanism": {
+    "title": "Der Mechanismus von Antikythera (Analoger astronomischer Rechner)",
+    "displayDate": "ca. 2. Jh. v. Chr.",
+    "summary": "Aus einem römerzeitlichen Schiffswrack vor Griechenland geborgen und mittels 3D-Röntgentomografie entschlüsselt (Nature, Nov. 2006), verfolgte dieses bronzene Zahnradgerät Planeten- und Mondpositionen, astronomische Zyklen und Finsternisse mithilfe komplexer Planetengetriebe.",
+    "whyItMatters": "Beweist, dass die Antike tatsächlich hochentwickelte mathematische analoge Rechenhardware konstruierte – nicht bloß mythologische Automaten.",
+    "misconceptionCheck": "Ein zweckgebundener astronomischer Rechner, kein universell programmierbarer Computer und keine denkende Maschine."
+  },
+  "hero-alexandria": {
+    "title": "Heron von Alexandria (Pneumatika & Automaten)",
+    "displayDate": "ca. 1. Jh. n. Chr. (Wirkungszeit 62 n. Chr.)",
+    "summary": "Dokumentierte hellenistische Theaterautomaten, angetrieben durch fallende Gewichte, geknotete Seile, Dampf und Wassersiphons – sich öffnende Türen, singende Vögel und mehrszenige Miniaturaufführungen.",
+    "whyItMatters": "Schuf präzise physikalisch-mechanische Ingenieurvorbilder, die über Byzanz in das Islamische Goldene Zeitalter weitergegeben wurden.",
+    "misconceptionCheck": "Ältere Quellen datieren Heron ins 3.–2. Jh. v. Chr., der moderne Konsens (maßgeblich geprägt von Otto Neugebauer) ordnet ihn jedoch ins 1. Jh. n. Chr. ein (verankert durch seine Erwähnung einer Mondfinsternis im Jahr 62 n. Chr.). Ausschließlich gesteuerte Abläufe ohne Rückkopplung (Open-Loop)."
+  },
+  "nyaya-sutras": {
+    "title": "Nyāya Sūtras (Indisches fünfstufiges Schlussverfahren)",
+    "displayDate": "ca. 2. Jh. v. Chr.–2. Jh. n. Chr. (umstritten)",
+    "summary": "Akṣapāda Gautama zugeschrieben (wobei die vielschichtige Textdatierung unter Indologen weiterhin umstritten ist), kodifizierten die Nyāya Sūtras die klassische indische Erkenntnistheorie (pramāṇa) sowie einen strengen fünfstufigen deduktiv-induktiven Syllogismus (pañcāvayava: Behauptung, Grund, Beispiel mit allgemeiner Begleitbeziehung, Anwendung, Schlussfolgerung) für strukturierte Debatte und Inferenz.",
+    "whyItMatters": "Stellte eines der explizitesten Systeme der antiken Welt bereit, das deduktive Struktur mit empirischer Begleitbeziehung (Konkomitanz) verbindet.",
+    "misconceptionCheck": "Für strenge menschliche Erkenntnistheorie und Disputation konzipiert – zu unterscheiden von modernen symbolischen Logikmaschinen."
+  },
+  "talmud-sanhedrin": {
+    "title": "Babylonischer Talmud: Sanhedrin 65b (Der stumme Mann)",
+    "displayDate": "Kompiliert ca. 4.–6. Jh. n. Chr.",
+    "summary": "Berichtet, dass der Gelehrte Rava aus dem 4. Jahrhundert einen Mann erschuf (aramäisch: gavra / גברא) und ihn zu Rabbi Zeira sandte. Als Rabbi Zeira ihn ansprach, gab er keine Antwort – und es hieß: „Kehr zurück zu deinem Staub.“",
+    "quote": "Rabbi Zeira sprach zu ihm, doch er antwortete nicht. Er sagte zu ihm: Du bist ein Werk der Zauberei. Kehr zurück zu deinem Staub.",
+    "whyItMatters": "In einer modernen retrospektiven Lesart erinnert diese Passage an die Intuition des Turing-Tests, indem sie offene sprachliche Kommunikation als Trennlinie zwischen einem belebten Artefakt und einem lebendigen Geist behandelt.",
+    "misconceptionCheck": "Historisch geht es um rabbinische Ritual- und Schöpfungsmystik, nicht um Ingenieurwesen oder formale Tests; die Passage liegt rund ein Jahrtausend vor den mittelalterlichen Prager Golem-Legenden."
+  },
+  "al-khwarizmi": {
+    "title": "Al-Khwārizmī & die Etymologie des Wortes „Algorithmus“",
+    "displayDate": "ca. 820 n. Chr.",
+    "summary": "Muḥammad ibn Mūsā al-Khwārizmī, ein persischer Mathematiker im Umfeld des abbasidischen Gelehrtenkreises, der oft als Bagdader Haus der Weisheit (Bayt al-Ḥikma) bezeichnet wird, verfasste Kitāb al-mukhtaṣar fī ḥisāb al-jabr wa-l-muqābala (ins Lateinische übersetzt in Segovia ca. 1145 n. Chr. durch Robert von Chester und in Toledo durch Gerhard von Cremona) sowie ein Rechentraktat mit den Anfangsworten „Dixit Algorizmi“ (Algoritmi de numero Indorum) – dem die Informatik das Wort „Algorithmus“ verdankt.",
+    "whyItMatters": "Sein latinisierter Name gab der Informatik den Begriff „Algorithmus“ und übermittelte indisch-arabische Stellenwertverfahren nach Mitteleuropa.",
+    "misconceptionCheck": "Systematische algorithmische Verfahren selbst sind wesentlich älter und kulturübergreifend (babylonische, ägyptische, griechisch-euklidische und indische Traditionen). Historiker diskutieren zudem den genauen institutionellen Charakter des Hauses der Weisheit."
+  },
+  "banu-musa": {
+    "title": "Brüder Banū Mūsā: Buch der sinnreichen Vorrichtungen",
+    "displayDate": "ca. 850 n. Chr.",
+    "summary": "Drei in Bagdad wirkende Brüder – Muḥammad, Aḥmad und al-Ḥasan ibn Mūsā – dokumentierten ca. 100 pneumatische, hydraulische und selbstregulierende mechanische Vorrichtungen (Kitāb al-Ḥiyal, ca. 830–850 n. Chr., Übers. Donald R. Hill, 1979), darunter einen wasserbetriebenen automatischen Flötenspieler, gesteuert über austauschbare Stifte auf einer rotierenden Walze.",
+    "whyItMatters": "Führte frühe programmierbare Ablaufsteuerungen und automatische Zweipunkt-Rückkopplungsventile ein.",
+    "misconceptionCheck": "Die berühmte Zahl von „ca. 100 Vorrichtungen“ gehört zu den Brüdern Banū Mūsā (Kitāb al-Ḥiyal) – und wird häufig fälschlicherweise al-Jazarī zugeschrieben."
+  },
+  "al-jazari-1206": {
+    "title": "Al-Jazarī: Buch des Wissens von sinnreichen mechanischen Vorrichtungen",
+    "displayDate": "1206 n. Chr.",
+    "summary": "Badīʿ al-Zamān Abū al-ʿIzz ibn Ismāʿīl ibn al-Razzāz al-Jazarī, Hofingenieur im artuqidischen Diyarbakır, dokumentierte 50 mechanische Vorrichtungen in sechs Kategorien (Übers. Donald R. Hill, 1974), darunter Nockenwellen, Kurbelmechanismen, automatisierte Handwaschdiener, präzise Durchflussregler, die Elefantenuhr (Met Museum Folio 57.51.23) und einen musikalischen Bootsautomaten.",
+    "whyItMatters": "Demonstrierte mechanische geschlossene Flüssigkeitsregelung und physisch kodierte Verhaltenssequenzen (Ingenieursteuerung, keine adaptive oder kognitive KI).",
+    "misconceptionCheck": "Historiker kennen al-Jazarīs genaues Geburtsjahr NICHT (häufig fälschlich als „1136“ angegeben), und sein erhaltenes Traktat beschreibt 50 Vorrichtungen und nicht „über 100“ (letzteres stammt von den Banū Mūsā)."
+  },
+  "ramon-llull-1308": {
+    "title": "Ramon Llull: Ars generalis ultima & Ars brevis",
+    "displayDate": "1305–1308 n. Chr.",
+    "summary": "Katalanischer Philosoph und Franziskanertertiar (ca. 1232–1316), der konzentrisch drehbare Papierscheiben (Volvellen) mit Grundbegriffssymbolen für theologische und apologetische Disputationen konstruierte und damit mögliche Kombinationen mechanisch darstellte.",
+    "whyItMatters": "Ein einflussreiches mittelalterliches Kombinationsschema – über drei Jahrhunderte später von Leibniz studiert und zitiert.",
+    "misconceptionCheck": "Vollendet 1305–1308 (Ars brevis 1308; frühere Ars ca. 1274), nicht einfach pauschal „1300“. Entwickelt für theologische Überzeugungsarbeit, nicht für formale deduktive Beweisregeln, Arithmetik oder allgemeine Berechnung."
+  },
+  "descartes-1637": {
+    "title": "René Descartes: Abhandlung über die Methode (Teil V)",
+    "displayDate": "1637 n. Chr.",
+    "summary": "Betrachtete Tiere als mechanische Automaten (bête-machine) und formulierte „zwei sicherste Prüfmittel“ (deux moyens très-certains): (1) kreative, offene Sprache und (2) Vernunft als universelles, an alle Lebenslagen anpassbares Instrument – während Automaten für jede spezifische Handlung eine gesonderte physische Anordnung benötigen (AT VI 56–60; CSM I 139–140).",
+    "whyItMatters": "Formulierte genau jene philosophische Hürde – offene Sprache und Allgemeinheit –, der sich Alan Turing drei Jahrhunderte später stellte.",
+    "misconceptionCheck": "Der Leib-Seele-Dualismus rahmte Maschinen als bloße Reflexsysteme ohne allgemeines Verständnis.",
+    "quote": "Sie könnten niemals Worte oder andere Zeichen so zusammensetzen, wie es uns möglich ist, um unsere Gedanken anderen kundzutun … (nach engl. Übers. John Veitch, 1901)"
+  },
+  "pascaline-1642": {
+    "title": "Blaise Pascals Pascaline",
+    "displayDate": "1642 n. Chr.",
+    "summary": "Mechanische zahnradgetriebene Addiermaschine mit automatischem Übertragsmechanismus zur zuverlässigen Addition und Subtraktion.",
+    "whyItMatters": "Bewies physisch, dass eine geistige kognitive Tätigkeit (Arithmetik) an unbelebte Metallzahnräder ausgelagert werden kann.",
+    "misconceptionCheck": "Eine zweckgebundene Rechenmaschine, weder programmierbar noch universell einsetzbar."
+  },
+  "hobbes-1651": {
+    "title": "Thomas Hobbes: Leviathan (Kap. 5, Vernunft als Rechnen)",
+    "displayDate": "1651 n. Chr.",
+    "summary": "Verwarf einen immateriellen Dualismus für das Denken selbst und definierte menschliche Vernunft ausdrücklich als symbolische Arithmetik über vereinbarte Namen.",
+    "quote": "Denn Vernunft in diesem Sinne ist nichts anderes als Rechnen (das heißt Addieren und Subtrahieren) der Folgen allgemeiner Namen, auf die man sich geeinigt hat …",
+    "whyItMatters": "Das klarste Manifest des Komputationalismus im 17. Jahrhundert – der Grundannahme der modernen Kognitionswissenschaft und KI.",
+    "misconceptionCheck": "Eine kühne philosophische These ohne formalen Kalkül oder ausführende Maschinerie."
+  },
+  "leibniz-1666": {
+    "title": "Leibniz: De Arte Combinatoria & Calculus Ratiocinator",
+    "displayDate": "1666 n. Chr.",
+    "summary": "Angeregt von Llull und Hobbes, baute Leibniz die Staffelwalzenmaschine, förderte die Binärarithmetik und schlug eine universelle Formalsprache (characteristica universalis) samt mechanischem Schlusskalkül (calculus ratiocinator) vor.",
+    "quote": "Wenn Streitigkeiten entstünden, bedürfte es zwischen zwei Philosophen keiner Disputation mehr als zwischen zwei Rechenmeistern. Denn es würde genügen, die Feder zur Hand zu nehmen … und zu sagen: „Calculemus!“ [Lasst uns rechnen!]",
+    "whyItMatters": "Nahm formale Wissensrepräsentation, automatisches Theorembeweisen und die symbolische KI vorweg.",
+    "misconceptionCheck": "Blieb ein unvollendetes Forschungsprogramm und keine fertiggestellte funktionierende Maschine."
+  },
+  "leibniz-mill-1714": {
+    "title": "Leibniz’ Monadologie § 17 („Das Mühlengleichnis“)",
+    "displayDate": "1714 n. Chr.",
+    "summary": "Forderte die Leser auf, sich eine denkende Maschine auf die Größe einer Windmühle vergrößert vorzustellen und hineinzugehen: Man würde nur Teile sehen, die einander stoßen – niemals eine Wahrnehmung oder bewusste Erfahrung.",
+    "quote": "Angenommen, es gäbe eine Maschine, deren Einrichtung sie befähigte zu denken, zu fühlen und Wahrnehmung zu haben … so fände man bei ihrem Betreten nichts als Stücke, die einander stoßen, und niemals etwas, woraus sich eine Wahrnehmung erklären ließe.",
+    "whyItMatters": "Verfasste die erste bleibende philosophische Kritik am Maschinenbewusstsein – mit direktem Nachhall in den modernen Debatten über das Chinesische Zimmer und das schwere Problem des Bewusstseins.",
+    "misconceptionCheck": "Zeigt, dass Leibniz mechanisches Schließen befürwortete, zugleich aber skeptisch blieb, ob Mechanik allein Qualia hervorbringt."
+  },
+  "bayes-1763": {
+    "title": "Thomas Bayes: Inverse Wahrscheinlichkeit (Satz von Bayes)",
+    "displayDate": "1763 n. Chr.",
+    "summary": "Posthum durch Richard Price der Royal Society in den Philosophical Transactions vorgelegt, formulierte Bayes’ Abhandlung die Aktualisierung von Hypothesenwahrscheinlichkeiten anhand beobachteter Evidenz – zusammen mit späteren Methoden der kleinsten Quadrate und Markow-Ketten eine Grundlage des probabilistischen maschinellen Lernens.",
+    "whyItMatters": "Schuf den mathematischen Kern bayesscher Netze, statistischer Inferenz, der Modellierung von Unsicherheit und des modernen probabilistischen maschinellen Lernens.",
+    "misconceptionCheck": "Posthum veröffentlicht und später wesentlich verallgemeinert durch Pierre-Simon Laplace."
+  },
+  "jacquard-loom-1804": {
+    "title": "Joseph Marie Jacquard: Lochkarten-Webstuhl",
+    "displayDate": "1804 n. Chr.",
+    "summary": "Steuerte komplexe Seidenwebmuster automatisch über austauschbare Ketten gelochter Karten – und trennte so die physische Maschinerie von externen, wechselbaren symbolischen Anweisungen.",
+    "whyItMatters": "Inspirierte unmittelbar Babbages Operationskarten, Lovelaces Webstuhlmetapher und ein Jahrhundert der Datenverarbeitung mit Lochkarten.",
+    "misconceptionCheck": "Führt fest gespeicherte Muster ohne bedingte Verzweigungen oder Berechnung beliebiger Zustände aus."
+  },
+  "babbage-analytical": {
+    "title": "Charles Babbage: Die Analytical Engine",
+    "displayDate": "1830er-Jahre (ca. 1837)",
+    "summary": "Entwarf einen dampfbetriebenen, universell programmierbaren Computer mit einem Speicher (Store), einem Rechenwerk (Mill / CPU/ALU), Operationskarten (Befehle), Variablenkarten (Daten), bedingten Verzweigungen und Schleifen.",
+    "whyItMatters": "Verlagerte das Ingenieurwesen von spezialisierten Rechenmaschinen (Difference Engine) hin zu universeller, befehlsgesteuerter Architektur.",
+    "misconceptionCheck": "Zu Babbages Lebzeiten aufgrund begrenzter Präzisionsfertigung und Finanzierung nie vollständig gebaut."
+  },
+  "lovelace-1843": {
+    "title": "Ada Lovelace: Anmerkungen A–G zur Analytical Engine",
+    "displayDate": "1843 n. Chr.",
+    "summary": "Erschienen in Taylor’s Scientific Memoirs (Bd. 3, S. 666–731) neben ihrer Übersetzung von Luigi Menabreas Denkschrift. Anmerkung G (Note G) enthält einen schleifenbasierten Algorithmus für Bernoulli-Zahlen, und Anmerkung A (Note A) vollzieht den Schritt von der Arithmetik zur allgemeinen Symbolverarbeitung (einschließlich Musik).",
+    "quote": "Wir können sehr treffend sagen, dass die Analytical Engine algebraische Muster webt, ganz so wie der Jacquard-Webstuhl Blumen und Blätter webt.",
+    "whyItMatters": "Entwarf einerseits die Vision einer universellen symbolischen KI und formulierte andererseits „Lady Lovelaces Einwand“: Die Maschine habe „keinerlei Anspruch darauf, irgendetwas Neues hervorzubringen“.",
+    "misconceptionCheck": "Turing widmete in seinem Aufsatz von 1950 einen eigenen Abschnitt der Widerlegung von Lovelaces Einwand mithilfe lernender Maschinen. Historiker debattieren zudem über die Zuschreibung als „erste Programmiererin“, da Babbage frühere unveröffentlichte Berechnungsskizzen für die ungebaute Maschine hinterließ; Lovelaces Anmerkung G gilt als der erste formal veröffentlichte, kommentierte Schleifenalgorithmus."
+  },
+  "boole-1854": {
+    "title": "George Boole: The Laws of Thought (Boolesche Algebra)",
+    "displayDate": "1847 / 1854 n. Chr.",
+    "summary": "Aufbauend auf The Mathematical Analysis of Logic (1847), verwandelte Boole die aristotelische Logik in eine binäre Algebra (UND, ODER, NICHT), die exakten algebraischen Gleichungen gehorcht.",
+    "whyItMatters": "Schuf die mathematische Sprache, die in jedem digitalen Prozessor, jeder Speicherzelle und jedem Logikgatter implementiert ist.",
+    "misconceptionCheck": "Boole arbeitete rein mathematisch; die elektrische Umsetzung musste 83 Jahre bis zu Shannons Masterarbeit von 1937 warten."
+  },
+  "frege-1879": {
+    "title": "Gottlob Frege: Begriffsschrift",
+    "displayDate": "1879 n. Chr.",
+    "summary": "Schuf die moderne Prädikatenlogik erster Stufe mit Quantoren (für alle x, es gibt ein x) und einer strengen relationalen Syntax.",
+    "whyItMatters": "Machte mathematische Beweise, formale Semantik, automatisches Theorembeweisen und moderne Wissensgraphen formal ausdrückbar.",
+    "misconceptionCheck": "Weitaus ausdrucksstärker als Aristoteles’ klassenbasierte Syllogismen."
+  },
+  "godel-1931": {
+    "title": "Kurt Gödel: Unvollständigkeitssätze",
+    "displayDate": "1931 n. Chr.",
+    "summary": "Bewies, dass jedes konsistente formale Axiomensystem, das mächtig genug für elementare Arithmetik ist, wahre Aussagen enthält, die innerhalb dieses Systems nicht beweisbar sind.",
+    "whyItMatters": "Zerschlug Hilberts Traum einer vollständigen Mechanisierung aller mathematischen Wahrheit und erzwang die formale Definition von Berechenbarkeit.",
+    "misconceptionCheck": "Häufig fälschlich herangezogen, um KI als „unmöglich“ darzustellen – ein Fehlschluss, dem bereits Turing 1950 entgegentrat."
+  },
+  "church-1936": {
+    "title": "Alonzo Church: Lambda-Kalkül & Unentscheidbarkeit",
+    "displayDate": "1936 n. Chr.",
+    "summary": "Formalisierte unabhängig effektive Berechenbarkeit mittels reiner anonymer Funktionen (Lambda-Kalkül) und bewies, dass Hilberts Entscheidungsproblem keine allgemeine Lösung besitzt.",
+    "whyItMatters": "Inspirierte direkt funktionale Programmiersprachen, darunter John McCarthys Lisp (1958).",
+    "misconceptionCheck": "In der Berechenbarkeitsstärke äquivalent zu Turingmaschinen (Church-Turing-These)."
+  },
+  "turing-1936": {
+    "title": "Alan Turing: On Computable Numbers",
+    "displayDate": "1936–1937 n. Chr.",
+    "summary": "Eingegangen am 28. Mai 1936 und veröffentlicht am 1. Januar 1937 (Proc. LMS s2-42, S. 230–265; DOI: 10.1112/plms/s2-42.1.230). Definierte eine abstrakte bandbasierte Rechenmaschine und bewies, dass eine einzige Universelle Turingmaschine jedes andere berechenbare Verfahren simulieren kann, indem sie dessen Beschreibung als Daten liest. (Parallel zu Emil Posts unabhängiger Formalisierung.)",
+    "whyItMatters": "Lieferte das theoretische Fundament speicherprogrammierter Computer und softwarebasierter KI.",
+    "misconceptionCheck": "Turing baute 1936 keine elektronische KI – er etablierte die mathematischen Grenzen und die Universalität der Berechenbarkeit."
+  },
+  "shannon-1937": {
+    "title": "Claude Shannons MIT-Masterarbeit",
+    "displayDate": "1937 n. Chr.",
+    "summary": "„A Symbolic Analysis of Relay and Switching Circuits“ bewies, dass sich die Boolesche Algebra direkt auf physische elektrische Relaisschalter abbilden lässt (veröffentlicht in den AIEE Transactions, 1938).",
+    "whyItMatters": "Die buchstäbliche Ingenieursbrücke, die die symbolische Logik des 19. Jahrhunderts in digitale Computerhardware überführte.",
+    "misconceptionCheck": "Weithin als die folgenreichste Masterarbeit des 20. Jahrhunderts bezeichnet, in KI-Geschichten jedoch oft ausgelassen."
+  },
+  "mcculloch-pitts-1943": {
+    "title": "McCulloch & Pitts: Logischer Kalkül der Nervenaktivität",
+    "displayDate": "1943 n. Chr.",
+    "summary": "Modellierten idealisierte binäre Neuronen mit ungewichteten erregenden Eingängen (+1) und absoluten hemmenden Vetos in diskreten Zeitschritten (Bull. Math. Biophysics 5, S. 115–133) und bewiesen, dass Netze Aussagenlogik realisieren.",
+    "whyItMatters": "Verschmolz Neurowissenschaft und mathematische Logik – die Geburtsstunde des Konzepts künstlicher neuronaler Netze.",
+    "misconceptionCheck": "WICHTIGE KORREKTUR: Viele moderne KI-Zusammenfassungen zeigen hier anachronistisch Rosenblatts gewichtete Summenformel von 1958. Das Modell von 1943 hatte KEINE lernbaren reellwertigen Gewichte und KEINEN Trainingsalgorithmus."
+  },
+  "wiener-1948": {
+    "title": "Norbert Wiener: Kybernetik",
+    "displayDate": "1948 n. Chr.",
+    "summary": "Vereinigte Rückkopplungsschleifen, Regelungstheorie und Kommunikation über lebende Organismen und technische Maschinen hinweg.",
+    "whyItMatters": "Prägte unmittelbar Robotik, adaptive Regelung, autonome Navigation und geschlossenes Verstärkungslernen (Reinforcement Learning).",
+    "misconceptionCheck": "Kybernetik und KI sind keine austauschbaren Disziplinen: Die Kybernetik untersucht allgemeinere Prinzipien von Steuerung und Kommunikation bei Organismen und Maschinen, während die KI auf intelligente Fähigkeiten fokussiert. McCarthy prägte den Begriff „KI“ teilweise, um sein Projekt von Wieners Begriff abzugrenzen."
+  },
+  "shannon-1948": {
+    "title": "Claude Shannon: Mathematische Theorie der Kommunikation",
+    "displayDate": "Juli & Okt. 1948",
+    "summary": "Definierte Information quantitativ in Bits und führte die Shannon-Entropie H(X) = -sum p(x) log2 p(x) ein (Bell System Technical Journal 27, S. 379–423 Juli & S. 623–656 Oktober 1948) – mit Wirkung auf Datenkompression, Nachrichtentechnik, statistische Sprachverarbeitung (NLP) und Shannons eigene Arbeiten zu Schachmaschinen.",
+    "whyItMatters": "Die Kreuzentropie ist exakt jene mathematische Verlustfunktion, mit der moderne große Sprachmodelle (LLMs) trainiert werden.",
+    "misconceptionCheck": "Misst statistische Unsicherheit, nicht semantische Bedeutung."
+  },
+  "hebb-1949": {
+    "title": "Donald Hebb: The Organization of Behavior",
+    "displayDate": "1949 n. Chr.",
+    "summary": "Schlug die hebbsche synaptische Plastizität vor: Wiederholte gleichzeitige Aktivierung verbundener Neuronen verstärkt deren synaptische Verbindung.",
+    "whyItMatters": "Lieferte das biologische Lernprinzip, das bei McCulloch & Pitts (1943) noch fehlte – und inspirierte neuronale Lernregeln sowie Hopfield-Netze.",
+    "misconceptionCheck": "Ein biologisches Postulat und kein vollständiger gradientenbasierter Algorithmus."
+  },
+  "turing-1950": {
+    "title": "Alan Turing: Computing Machinery and Intelligence",
+    "displayDate": "Oktober 1950",
+    "summary": "Veröffentlicht in Mind (Bd. 59, Nr. 236, S. 433–460). Ersetzte die Frage „Können Maschinen denken?“ durch das Imitationsspiel, widerlegte neun Einwände (darunter Lovelace, Gödel, Bewusstsein) und schlug vor, eine „Kindmaschine“ durch Erfahrung, Belohnung/Bestrafung sowie genetische bzw. evolutionäre Suche zu erziehen.",
+    "quote": "Ich schlage vor, die Frage zu betrachten: „Können Maschinen denken?“",
+    "whyItMatters": "Verlagerte KI von der Metaphysik zu empirischen Verhaltenstests und nahm das maschinelle Lernen aus Erfahrung vorweg.",
+    "misconceptionCheck": "Turing behandelte das Imitationsspiel als pragmatischen Maßstab, nicht als vollständige Definition von Bewusstsein."
+  },
+  "snarc-1951": {
+    "title": "Marvin Minsky & Dean Edmonds: SNARC",
+    "displayDate": "1951 n. Chr.",
+    "summary": "Von Marvin Minsky und Dean Edmonds in Princeton aus 40 Vakuumröhren und Kupplungen gebaut, um ein stochastisches analoges neuronales Labyrinth-Lernnetz mit Verstärkungslernen (eine „virtuelle Ratte“) zu simulieren.",
+    "whyItMatters": "Gilt weithin als die erste gebaute lernfähige Hardware-Maschine auf Basis neuronaler Netze.",
+    "misconceptionCheck": "Fest verdrahtete analoge Maschine – lange vor dem universellen digitalen GPU-Training."
+  },
+  "dartmouth-1955": {
+    "title": "Dartmouth-Antrag (Formale Benennung der KI)",
+    "displayDate": "31. Aug. 1955 / Sommer 1956",
+    "summary": "John McCarthy (Dartmouth), Marvin Minsky (Harvard), Nathaniel Rochester (IBM) und Claude Shannon (Bell Labs) beantragten eine zweimonatige Studie mit zehn Teilnehmern und prägten den Begriff „artificial intelligence“ (Künstliche Intelligenz). Sie stellten fest, dass Computer bereits erhebliche Rechenleistung besaßen, Forscher jedoch noch nicht wussten, wie man sie für intelligentes Verhalten programmiert. Zu den Beteiligten zählten Newell, Simon, Samuel, Ray Solomonoff und Oliver Selfridge.",
+    "quote": "Wir schlagen vor, im Sommer 1956 am Dartmouth College in Hanover, New Hampshire, eine zweimonatige Studie mit zehn Männern über Künstliche Intelligenz durchzuführen. Die Studie soll auf der Vermutung beruhen, dass sich jeder Aspekt des Lernens oder jedes andere Merkmal der Intelligenz im Prinzip so präzise beschreiben lässt, dass eine Maschine so gebaut werden kann, dass sie es simuliert.",
+    "whyItMatters": "Etablierte KI formal als eigenständige wissenschaftliche Forschungsdisziplin mit Sprache, Abstraktion, Problemlösen und Selbstverbesserung auf der Agenda.",
+    "misconceptionCheck": "Antrag und Bezeichnung datieren auf den 31. August 1955 (nachgedruckt in AI Magazine 27(4), Winter 2006); der Workshop selbst fand im Sommer 1956 statt."
+  },
+  "logic-theorist-1956": {
+    "title": "Newell, Simon & J. Cliff Shaw: Der Logic Theorist",
+    "displayDate": "1955–1956 n. Chr.",
+    "summary": "Symbolisches heuristisches Suchprogramm (RAND Corporation Paper P-868, überarbeitet am 12. Juli 1956), das 38 der ersten 52 Theoreme aus Kapitel 2 von Russell & Whiteheads Principia Mathematica bewies.",
+    "whyItMatters": "Weithin als erstes funktionierendes KI-Programm gefeiert; stieß gemeinsam mit dem General Problem Solver (1959) die symbolische KI („GOFAI“) an.",
+    "misconceptionCheck": "Die Entwicklung begann Ende 1955; vorgeführt wurde es beim Dartmouth-Workshop 1956."
+  },
+  "lisp-1958": {
+    "title": "John McCarthy: Die Programmiersprache Lisp",
+    "displayDate": "1958 / 1960 n. Chr.",
+    "summary": "Am MIT in direkter Anlehnung an Churchs Lambda-Kalkül entwickelt (CACM 3(4), S. 184–195, 1960); führte rekursive Listenverarbeitung, S-Ausdrücke, universelles eval und automatische Speicherbereinigung (Garbage Collection) ein.",
+    "whyItMatters": "Wurde über mehr als drei Jahrzehnte zur Lingua franca der KI-Labore.",
+    "misconceptionCheck": "Beeinflusst noch heute moderne funktionale Programmierung und Metaprogrammierung nach dem Prinzip „Code als Daten“."
+  },
+  "rosenblatt-1958": {
+    "title": "Frank Rosenblatt: Das Perzeptron",
+    "displayDate": "November 1958",
+    "summary": "Führte lernbare reellwertige Gewichte, einen Bias-Term und eine fehlergetriebene Aktualisierungsregel ein (Psychological Review 65(6), S. 386–408), sodass Maschinen lineare Klassifikatoren aus annotierten Beispielen lernen konnten.",
+    "whyItMatters": "Erste praktische algorithmische Brücke von der McCulloch-Pitts-Logik zu trainierbaren statistischen neuronalen Netzen.",
+    "misconceptionCheck": "Reißerische Zeitungsberichte versprachen „bewusste“ Maschinen – und provozierten die scharfe theoretische Gegenreaktion von 1969."
+  },
+  "samuel-1959": {
+    "title": "Arthur Samuel: Damespiel & „Machine Learning“",
+    "displayDate": "1959 n. Chr.",
+    "summary": "IBM-Forscher, dessen Dame-Programm sich stetig verbesserte, indem es gegen sich selbst spielte und Brettstellungen bewertete – und damit den Begriff „maschinelles Lernen“ (Machine Learning) populär machte.",
+    "whyItMatters": "Demonstrierte empirisch, dass Programme lernen können, ihre eigenen Programmierer zu übertreffen.",
+    "misconceptionCheck": "Frühes tabellarisch-heuristisches Gewichtslernen, keine tiefen neuronalen Netze."
+  },
+  "dendral-1965": {
+    "title": "DENDRAL (Erstes großes Expertensystem)",
+    "displayDate": "1965–1970er-Jahre",
+    "summary": "An der Stanford University von Feigenbaum, Buchanan und Lederberg entwickelt, um Molekülstrukturen mithilfe expliziter Domänenexpertenregeln aus Massenspektrometriedaten abzuleiten.",
+    "whyItMatters": "Bewies, dass eng umgrenztes Fachwissen in Kombination mit symbolischer Inferenz menschliche Anfänger bei realen wissenschaftlichen Aufgaben übertreffen kann.",
+    "misconceptionCheck": "Wurde bis weit in die 1970er-Jahre hinein weiterentwickelt – keineswegs schon 1970 abgeschlossen."
+  },
+  "eliza-1966": {
+    "title": "Joseph Weizenbaum: ELIZA",
+    "displayDate": "1966 n. Chr.",
+    "summary": "Mustererkennungs-Skriptengine am MIT (berühmt in der Rolle des Rogerianischen Therapeuten „DOCTOR“), die verblüffend überzeugende Gesprächsantworten erzeugte.",
+    "whyItMatters": "Schuf den ersten berühmten Chatbot – und legte den „ELIZA-Effekt“ offen: Menschen projizieren mühelos Empathie und Geist in oberflächliche Textschablonen.",
+    "misconceptionCheck": "Besaß keinerlei semantisches Verständnis; Weizenbaum selbst wurde zu einem entschiedenen Kritiker anthropomorpher KI-Behauptungen.",
+    "quote": "Nutzer: „Ich fühle mich einsam.“ → ELIZA (DOCTOR): „Warum fühlen Sie sich einsam?“ (illustrative Schablonentransformation)"
+  },
+  "shakey-1966": {
+    "title": "SRI International: Shakey der Roboter",
+    "displayDate": "1966–1972 n. Chr.",
+    "summary": "Erster mobiler Roboter, der Wahrnehmung, symbolische Weltmodellierung, logische Planung (STRIPS) und physische Navigation integrierte – und zugleich die Entwicklung des A*-Suchalgorithmus vorantrieb.",
+    "whyItMatters": "Brachte unmittelbar die autonome Robotik und klassische Planungsverfahren hervor, die bis heute in der Pfadplanung genutzt werden.",
+    "misconceptionCheck": "In Echtzeit extrem langsam; pausierte minutenlang zwischen einzelnen Aktionen, um Pläne auf raumfüllenden Großrechnern zu berechnen."
+  },
+  "minsky-papert-1969": {
+    "title": "Minsky & Papert: Perceptrons",
+    "displayDate": "1969 n. Chr.",
+    "summary": "Bewiesen mathematisch, dass einschichtige Perzeptrons keine nicht-linear trennbaren Funktionen wie XOR (exklusives ODER) lösen können.",
+    "whyItMatters": "Ließ die Förderung der Forschung an neuronalen Netzen über ein Jahrzehnt einfrieren und sicherte der symbolischen KI in den 1970er-Jahren institutionelle Vorherrschaft.",
+    "misconceptionCheck": "Der Beweis beschränkte sich ausschließlich auf einschichtige Perzeptrons – mehrschichtige Netze überwinden XOR, sobald die Rückwärtspropagation (Backpropagation) verfügbar wurde."
+  },
+  "lighthill-1973": {
+    "title": "Lighthill-Bericht & Erster KI-Winter",
+    "displayDate": "Juli 1972 / 1973 n. Chr.",
+    "summary": "Im Auftrag des britischen Science Research Council diagnostizierte Sir James Lighthill die „kombinatorische Explosion“ – Algorithmen aus Spielzeugwelten brachen bei realer Komplexität zusammen –, was Förderkürzungen in Großbritannien und den USA auslöste (ca. 1973–1980).",
+    "whyItMatters": "Die erste systemische Ernüchterung der KI zwischen überhöhten Versprechungen und mathematischer sowie Hardware-Realität.",
+    "misconceptionCheck": "Im Juli 1972 entworfen, formal veröffentlicht in Artificial Intelligence: A Paper Symposium (1973)."
+  },
+  "searle-chinese-room-1980": {
+    "title": "John Searle: Das Argument vom Chinesischen Zimmer",
+    "displayDate": "1980 n. Chr.",
+    "summary": "In Behavioral and Brain Sciences (3(3), S. 417–457) veröffentlicht, stellte sich Searle einen Englischsprachigen in einem Raum vor, der chinesische Schriftzeichen strikt mithilfe eines englischen Regelbuchs manipuliert – und fließende Antworten ohne jedes Verständnis erzeugt.",
+    "whyItMatters": "Schärfte die Unterscheidung zwischen „schwacher KI“ (nützliche Simulation) und „starker KI“ (echtes semantisches Verständnis und Bewusstsein) – ein Echo von Leibniz’ Mühle aus dem Jahr 1714.",
+    "misconceptionCheck": "Bleibt heftig umstritten; Kritiker argumentieren, dass das Gesamtsystem aus Raum und Regelbuch – nicht der Bearbeiter allein – versteht."
+  },
+  "xcon-1980": {
+    "title": "XCON (R1) & der Boom der Expertensysteme",
+    "displayDate": "1980–1987 n. Chr.",
+    "summary": "Kommerzielles regelbasiertes System bei DEC zur Konfiguration von VAX-Computern neben Japans Projekt der Fünften Generation (1982) und Stanfords MYCIN (medizinische Diagnose- und Therapieempfehlungen) – bis spröde Wartungskosten und der Zusammenbruch des Lisp-Maschinenmarkts den Zweiten KI-Winter auslösten (ca. 1987–1993).",
+    "whyItMatters": "Zeigte kommerziellen Nutzen von KI in engen Domänen und bewies zugleich, dass handkodierte WENN-DANN-Regeln an eine nicht tragfähige Wartungsgrenze stoßen.",
+    "misconceptionCheck": "Beide KI-Winter entstanden aus der Diskrepanz zwischen wirtschaftlichen Erwartungen und verfügbaren Rechenkapazitäten, Daten und Algorithmen."
+  },
+  "hopfield-1982": {
+    "title": "John Hopfield: Assoziative Speichernetze",
+    "displayDate": "1982 n. Chr.",
+    "summary": "Bildete rekurrente neuronale Netze auf Energielandschaften von Spingläsern der statistischen Physik ab und zeigte, dass Netze Muster als Energieminima speichern und rekonstruieren.",
+    "whyItMatters": "Belebte die neuronale Informationsverarbeitung durch die Physik neu – ausgezeichnet mit einem Anteil am Nobelpreis für Physik 2024.",
+    "misconceptionCheck": "Verband die Physik unmittelbar mit dem maschinellen Lernen, Seite an Seite mit Hintons Boltzmann-Maschinen."
+  },
+  "backprop-1986": {
+    "title": "Renaissance der Rückwärtspropagation (Nature 323)",
+    "displayDate": "9. Oktober 1986",
+    "summary": "Rumelhart, Hinton und Williams zeigten, dass mehrschichtige neuronale Netze interne Merkmalsrepräsentationen automatisch lernen, indem sie Fehlergradienten rückwärts propagieren (Nature 323, S. 533–536, 9. Okt. 1986; DOI: 10.1038/323533a0). Begleitet von Yoshua Bengio, Terrence Sejnowski und Judea Pearl in der neuronalen und probabilistischen Renaissance.",
+    "whyItMatters": "Machte das Training tiefer neuronaler Netze möglich – bis heute der zentrale Optimierungsalgorithmus der modernen KI.",
+    "misconceptionCheck": "1986 populär gemacht, aber nicht erstmals erfunden; baute auf dem Rückwärtsmodus der automatischen Differentiation von Seppo Linnainmaa (1970) und Paul Werbos’ Harvard-Dissertation Beyond Regression (1974) auf."
+  },
+  "lecun-cnn-1989": {
+    "title": "Yann LeCun: Backprop-CNNs für Postleitzahlen",
+    "displayDate": "1989 n. Chr.",
+    "summary": "Wandte Backpropagation bei den Bell Labs auf Faltungsnetze (Convolutional Neural Networks, CNNs) zur Erkennung handgeschriebener Postleitzahlenziffern an – später gipfelnd in LeNet-5.",
+    "whyItMatters": "Demonstrierte praktische visuelle Mustererkennung in der realen Welt ohne handgefertigte Kantendetektoren.",
+    "misconceptionCheck": "Vorläufer des GPU-skalierten AlexNet (2012)."
+  },
+  "deep-blue-1997": {
+    "title": "IBM Deep Blue besiegt Garri Kasparow",
+    "displayDate": "11. Mai 1997",
+    "summary": "Gewann den New Yorker Rückkampf über sechs Partien (3,5–2,5: 2 Siege, 1 Niederlage, 3 Remis) gegen den amtierenden Schachweltmeister mithilfe spezialisierter Schach-ASICs, die ca. 200 Millionen Stellungen pro Sekunde bewerteten (Campbell, Hoane & Hsu, Artificial Intelligence 134, 2002).",
+    "whyItMatters": "Meilenstein symbolischer Suchverfahren, der bewies, dass Maschinen menschliches Spitzenspiel in einem Spiel mit vollständiger Information übertreffen können.",
+    "misconceptionCheck": "Beruhte auf handgefertigter heuristischer Suche und Spezialhardware – nicht auf allgemeinem Lernen oder neuronaler Intuition."
+  },
+  "lstm-1997": {
+    "title": "Hochreiter & Schmidhuber: LSTM-Netze",
+    "displayDate": "1997 n. Chr.",
+    "summary": "Führten gategesteuerte Speicherzellen ein, die das Problem verschwindender Gradienten bei langen Sequenzdaten entscheidend abmilderten (Neural Computation 9(8), S. 1735–1780).",
+    "whyItMatters": "Trieben zwei Jahrzehnte lang vor den Transformern weltweit Spracherkennung, maschinelle Übersetzung und Smartphones an.",
+    "misconceptionCheck": "Blieb eine schrittweise sequenzielle Berechnung, was massives paralleles Training einschränkte."
+  },
+  "imagenet-2009": {
+    "title": "ImageNet (Fei-Fei Li et al.)",
+    "displayDate": "2009 n. Chr.",
+    "summary": "Stellte Millionen von Menschen annotierter Webbilder aus Tausenden von Objektkategorien als öffentlichen Benchmark für Computer Vision zusammen.",
+    "whyItMatters": "Lieferte neben den Algorithmen (1986) und der GPU-Hardware die fehlende Datensäule – und löste die Revolution des tiefen Lernens (Deep Learning) aus.",
+    "misconceptionCheck": "Verlagerte die KI-Kultur hin zu großen standardisierten Datensätzen und offenem Benchmarking."
+  },
+  "alexnet-2012": {
+    "title": "AlexNet & die Ära des Deep Learning (NeurIPS 25)",
+    "displayDate": "2012 n. Chr.",
+    "summary": "Krizhevsky, Sutskever und Hinton trainierten ein GPU-beschleunigtes tiefes CNN mit ca. 60 Mio. Parametern (650.000 Neuronen; 5 Faltungs- + 3 vollverknüpfte Schichten) auf ImageNet und erreichten eine Top-5-Testfehlerrate von 15,3 % – deutlich besser als der Zweitplatzierte mit 26,2 %.",
+    "whyItMatters": "Bewies, dass bewährte Backpropagation-Mathematik + riesige Datenmengen + parallele GPU-Rechenleistung plötzliche qualitative Durchbrüche hervorbringen.",
+    "misconceptionCheck": "Entfachte die heutige KI-Welle nicht durch einen völlig neuen Algorithmus, sondern durch das Zusammenwirken von Hardware, Daten und Algorithmen."
+  },
+  "word2vec-2013": {
+    "title": "Word2Vec & dichte Vektoreinbettungen",
+    "displayDate": "2013 n. Chr.",
+    "summary": "Mikolov et al. zeigten, dass Wörter in kontinuierlichen Vektorräumen w in R^d eingebettet werden können, in denen sich semantische Analogien wie lineare Arithmetik verhalten (König - Mann + Frau ~ Königin).",
+    "whyItMatters": "Ersetzte spröde diskrete Wort-IDs durch geometrische Bedeutungsrepräsentationen, die für moderne LLMs unverzichtbar sind.",
+    "misconceptionCheck": "Statische Einbettungen ordneten jedem Wort einen einzigen Vektor zu; erst Transformer (2017) ergänzten kontextabhängige Bedeutung."
+  },
+  "alphago-2016": {
+    "title": "AlphaGo meistert Go (Nature 529)",
+    "displayDate": "28. Januar 2016",
+    "summary": "DeepMind kombinierte tiefe neuronale Policy- und Value-Netze mit Monte-Carlo-Baumsuche und Verstärkungslernen durch Selbstspiel, um den 18-fachen Weltmeister Lee Sedol zu besiegen.",
+    "whyItMatters": "Bezwang ein Spiel, dessen Suchraum Brute-Force-Ansätze wie Deep Blue bei Weitem übersteigt.",
+    "misconceptionCheck": "Erlernte strategische Intuition durch Selbstspiel statt durch handgefertigte Schachregeln."
+  },
+  "transformer-2017": {
+    "title": "Attention Is All You Need (Transformer)",
+    "displayDate": "Juni 2017",
+    "summary": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser und Illia Polosukhin (NeurIPS 30, S. 5998–6008; doi:10.48550/arXiv.1706.03762) ersetzten Rekurrenz durch parallelisierbare Multi-Head-Selbstaufmerksamkeit (Self-Attention).",
+    "whyItMatters": "Die eine vereinheitlichende Architektur hinter modernen LLMs, multimodalen Systemen, Programmieragenten und AlphaFold 2.",
+    "misconceptionCheck": "Baute auf früheren Aufmerksamkeitsmechanismen auf (Bahdanau 2014); der entscheidende Sprung war der vollständige Verzicht auf Rekurrenz zugunsten der Skalierbarkeit."
+  },
+  "gpt1-bert-2018": {
+    "title": "GPT-1 & BERT (Paradigma des Vortrainings)",
+    "displayDate": "2018 n. Chr.",
+    "summary": "OpenAIs GPT-1 (Radford et al., „Improving Language Understanding by Generative Pre-Training“) nutzte autoregressives unidirektionales Vortraining; Googles BERT (Devlin et al., arXiv:1810.04805) führte bidirektionale maskierte Sprachmodellierung ein – beide wurden für nachgelagerte Aufgaben feingetunt.",
+    "whyItMatters": "Etablierte das Fundamentmodell-Paradigma „einmal auf Text im Webmaßstab vortrainieren, überall anpassen“.",
+    "misconceptionCheck": "BERT dominierte anfangs die Benchmarks, bevor massive autoregressive Skalierung das Gewicht hin zu reinen Decoder-Modellen verschob."
+  },
+  "gpt3-2020": {
+    "title": "GPT-3: Few-Shot-Skalierung (175 Mrd. Parameter)",
+    "displayDate": "Mai 2020",
+    "summary": "Brown et al. (arXiv:2005.14165) zeigten, dass die Skalierung eines Transformer-Sprachmodells auf 175 Milliarden Parameter Few-Shot-Lernen im Kontext ermöglicht – Nutzer können Aufgaben wie Übersetzen, Programmieren, Zusammenfassen, Fragenbeantwortung und Mustererkennung per Prompt auslösen, ohne Gewichte zu aktualisieren.",
+    "whyItMatters": "Offenbarte emergente Generalität allein aus Skalierung und veränderte KI-Ökonomie und Forschungsprioritäten grundlegend.",
+    "misconceptionCheck": "Rohe Nächstes-Token-Vorhersagemodelle sträubten sich weiterhin dagegen, Anweisungen zuverlässig zu befolgen, bis RLHF eingeführt wurde."
+  },
+  "alphafold-2021": {
+    "title": "AlphaFold 2 und die Proteinfaltung (Nature 596)",
+    "displayDate": "Juli 2021",
+    "summary": "Jumper, Hassabis et al. (S. 583–589) erreichten in CASP14 mithilfe geometrischer Aufmerksamkeit nahezu experimentelle Benchmark-Genauigkeit bei der Vorhersage von 3D-Strukturen vieler monomerer Proteine.",
+    "whyItMatters": "Veränderte die Strukturbiologie grundlegend, indem es eine 50 Jahre alte Benchmark-Herausforderung in der rechnergestützten Proteinstrukturvorhersage löste.",
+    "misconceptionCheck": "Zeigt, dass moderne KI weit über Chatbots hinaus in die wissenschaftliche Grundlagenforschung vordringt. Die Vorhersagegenauigkeit variiert jedoch je nach Kontext und ersetzt keine experimentelle Bestimmung bei Proteindynamik, Konformationsensembles, ungeordneten Regionen oder allen makromolekularen Wechselwirkungen."
+  },
+  "instructgpt-2022": {
+    "title": "InstructGPT, RLHF & Veröffentlichung von ChatGPT",
+    "displayDate": "März / 30. Nov. 2022",
+    "summary": "Ouyang et al. (arXiv:2203.02155) richteten LLMs mithilfe von Verstärkungslernen aus menschlichem Feedback (RLHF) aus. Am 30. November 2022 machte OpenAI ChatGPT öffentlich zugänglich.",
+    "whyItMatters": "Verwandelte vortrainierte Sequenzvorhersagemodelle in zuverlässige Dialogassistenten mit historisch beispielloser weltweiter Verbreitung.",
+    "misconceptionCheck": "LLMs rufen keine vorformulierten Antworten aus einer Datenbank ab; sie ziehen Token-Wahrscheinlichkeitsverteilungen über gelernte Gewichte."
+  },
+  "nobels-2024": {
+    "title": "Nobelpreise 2024 für Physik & Chemie",
+    "displayDate": "Oktober 2024",
+    "summary": "John Hopfield und Geoffrey Hinton erhielten den Physik-Nobelpreis für grundlegende Entdeckungen zu neuronalen Netzen; Demis Hassabis und John Jumper teilten sich die Hälfte des Chemie-Nobelpreises für die Proteinstrukturvorhersage (AlphaFold2, vorgestellt 2020 / Nature 2021) neben David Baker für rechnergestütztes Proteindesign.",
+    "whyItMatters": "Krönte Jahrzehnte interdisziplinärer Forschung an neuronaler Berechnung mit der höchsten institutionellen Auszeichnung der Wissenschaft.",
+    "misconceptionCheck": "Würdigte statistische Physik, tiefes Lernen und Strukturbiologie – keine kommerziellen Hype-Zyklen."
+  },
+  "openai-o1-2024": {
+    "title": "OpenAI o1 & Skalierung von Schlussfolgerungen zur Inferenzzeit",
+    "displayDate": "September 2024",
+    "summary": "Am 12. September 2024 vorgestellt (o1-preview und o1-mini), trainierte OpenAI die o1-Serie mit großskaligem Verstärkungslernen darauf, eine ausgedehnte interne Gedankenkette (Chain of Thought) auszuführen – abzuwägen, Alternativen zu prüfen und Fehler zu korrigieren, bevor endgültige Antworten bei komplexer Mathematik (z. B. AIME), Naturwissenschaften und Wettbewerbsprogrammierung (Codeforces) ausgegeben werden.",
+    "whyItMatters": "Verschob die zentrale Skalierungsachse an der Forschungsgrenze von der reinen Vortrainingsgröße hin zu adaptiver Rechenleistung zur Inferenzzeit.",
+    "misconceptionCheck": "Gedankenketten-Schließen reduziert bestimmte Logikfehler, beseitigt jedoch weder Halluzinationen noch gewährleistet es formale Korrektheit."
+  },
+  "deepseek-r1-2025": {
+    "title": "RLVR & Denken zur Inferenzzeit (DeepSeek-R1-Zero & R1)",
+    "displayDate": "Jan. / 18. Sept. 2025",
+    "summary": "DeepSeek-AI (Korrespondenzautor: Wenfeng Liang; arXiv:2501.12948; Nature Bd. 645, Heft 8081, S. 633–638, 18. Sept. 2025; DOI: 10.1038/s41586-025-09422-z) unterschied zwei Modelle: DeepSeek-R1-Zero wandte großskaliges Verstärkungslernen (GRPO) ohne vorangehendes überwachtes Feintuning (SFT) direkt auf das Basismodell an und zeigte emergente Selbstreflexion und Überprüfung (mit Mängeln bei Lesbarkeit und Sprachmischung), während DeepSeek-R1 eine mehrstufige Pipeline nutzte, die Kaltstart-SFT-Daten, Reasoning-RL, Rejection Sampling mit SFT sowie abschließendes allgemeines RL kombinierte.",
+    "whyItMatters": "Zeigte bei R1-Zero, dass Verstärkungslernen mit überprüfbaren Belohnungen Denkverhalten ohne menschlich annotierte Lösungswege hervorrufen kann, und lieferte bei R1 ein wirksames mehrstufiges Rezept für Reasoning-Modelle mit offenen Gewichten.",
+    "misconceptionCheck": "Die beiden Modelle dürfen nicht verwechselt werden: R1-Zero nutzte reines RL direkt vom Basismodell ohne vorheriges SFT, während R1 Kaltstart-SFT, Rejection Sampling und mehrstufiges Training ergänzte. Verbindet konzeptionell formale Verifikation mit gelernten neuronalen Gewichten."
+  },
+  "un-ai-panel-2026": {
+    "title": "Unabhängiges Internationales Wissenschaftliches KI-Gremium der Vereinten Nationen",
+    "displayDate": "26. Aug. 2025 / 12. Feb. 2026",
+    "summary": "Gegründet am 26. August 2025 gemäß UN-Generalversammlungsresolution A/RES/79/325 (im Konsens verabschiedet, hervorgegangen aus dem Global Digital Compact). Die Versammlung berief am 12. Februar 2026 formal 40 unabhängige multidisziplinäre Mitglieder für dreijährige Amtszeiten in persönlicher Eigenschaft im nichtmilitärischen Bereich neben dem Global Dialogue on AI Governance (mit Yoshua Bengio und Maria Ressa als am 3. März 2026 gewählten ersten Co-Vorsitzenden).",
+    "whyItMatters": "Markiert die Geburtsstunde eines internationalen wissenschaftlichen Bewertungsgremiums nach dem Vorbild des Weltklimarats (IPCC) speziell für KI.",
+    "misconceptionCheck": "Ein beratendes wissenschaftliches Gremium und keine durchsetzungsfähige globale Regulierungsbehörde."
+  },
+  "frontier-2026": {
+    "title": "Stanford HAI AI Index 2026 & globale Konvergenz",
+    "displayDate": "April 2026",
+    "summary": "Laut der 9. Ausgabe des AI Index Report 2026 (arXiv:2606.15708): Die KI-Nutzung in Organisationen erreicht 88 %, generative KI erreicht innerhalb von drei Jahren ca. 53 % Bevölkerungsdurchdringung (schneller als frühe PC- oder Internet-Verbreitungskurven; 4 von 5 Universitätsstudierenden nutzen sie regelmäßig), der Spitzenabstand zwischen den USA und China bei Benchmarks schrumpft bis März 2026 auf 2,7 % (Anthropic, xAI, Google, OpenAI, Alibaba und DeepSeek liegen dicht beieinander), die privaten Investitionen 2025 belaufen sich auf 285,9 Mrd. US-$ in den USA gegenüber 12,4 Mrd. US-$ in China (581,7 Mrd. US-$ global privatwirtschaftlich), China hält 69,7 % der KI-Patentanmeldungen und -erteilungen, und die Industrie entwickelt >90 % der bedeutenden Spitzenmodelle (ca. 59 USA vs. ca. 35 China).",
+    "whyItMatters": "Dokumentiert die globale Institutionalisierung der KI neben einer „zerklüfteten Grenze“ (jagged frontier) – Programmier-Benchmarks wie SWE-bench Verified nähern sich der Sättigung, während Modelle noch bei einfachem physikalischem Schließen wie dem Ablesen analoger Uhren scheitern.",
+    "misconceptionCheck": "Eine „zerklüftete Grenze“ (jagged frontier): Spitzenmodelle nähern sich der Sättigung bei SWE-bench Verified sowie bei Naturwissenschafts- und Coding-Benchmarks auf Doktorandenniveau, versagen jedoch weiterhin in etwa der Hälfte der Fälle bei einfachen Kontextaufgaben wie dem zuverlässigen Ablesen einer analogen Uhr."
+  },
+  "alphaevolve-2025": {
+    "title": "AlphaEvolve (Evolutionäre algorithmische Entdeckung)",
+    "displayDate": "16. Juni 2025",
+    "summary": "Google DeepMind veröffentlichte AlphaEvolve (arXiv:2506.13131), einen Gemini-gestützten evolutionären Programmieragenten, gekoppelt mit automatisierten Evaluatoren. Unter mehr als 50 offenen mathematischen Optimierungsaufgaben entdeckte er eine Tensorzerlegung vom Rang 48 für die komplexe 4×4-Matrixmultiplikation (eine Verbesserung gegenüber Strassens Schranke von 49 aus dem Jahr 1969 im nicht-kommutativen Fall) und erhöhte die bekannte untere Schranke für die 11-dimensionale Kusszahl von 592 auf 593.",
+    "whyItMatters": "Demonstrierte, dass die Kopplung von LLMs mit deterministischen automatisierten Verifizierern echte algorithmische und mathematische Entdeckungen über bloße Musterimitation hinaus ermöglicht.",
+    "misconceptionCheck": "Das Rang-48-Ergebnis für 4×4-Matrizen gilt für komplexwertige Tensorzerlegungen (in Folgearbeiten später auf andere Körper ausgeweitet) – nicht als allgemeiner Beweis des optimalen Matrixmultiplikationsexponenten ω."
+  },
+  "imo-formal-math-2025": {
+    "title": "IMO-Goldniveau & in Lean 4 formal verifizierte Mathematik",
+    "displayDate": "2025–2026",
+    "summary": "Aufbauend auf früheren Olympiade-Systemen erreichten spezialisierte mathematische KI-Systeme – insbesondere Harmonics Aristotle, das informelles Schließen mit Beweissuche in Lean 4 und Geometrie-Lösern kombiniert, neben DeepMind-Pipelines – formal verifizierte Leistungen auf dem Niveau einer Goldmedaille der Internationalen Mathematik-Olympiade (IMO) und starteten automatisierte Angriffe auf offene Erdős-Probleme (darunter Problem 728 und die Einheitsdistanz-Vermutung von 1946).",
+    "whyItMatters": "Verlagerte die KI-Mathematik von unverifizierten Prosalösungen, bei denen subtile Halluzinationen drohen, hin zu maschinell geprüften Beweisen, die bis auf die Grundaxiome verifiziert sind.",
+    "misconceptionCheck": "Der Erfolg eines formalen Beweisprüfers sichert die logische Konsistenz der kodierten Aussage, hängt aber weiterhin von einer getreuen Übersetzung der ursprünglichen Aufgabenstellung ab."
+  },
+  "alphagenome-2026": {
+    "title": "AlphaGenome (Vorhersage regulatorischer DNA-Varianten)",
+    "displayDate": "Juni 2025 / 28. Jan. 2026",
+    "summary": "Veröffentlicht in Nature (Bd. 649, Heft 8099, S. 1206–1218; DOI: 10.1038/s41586-025-10014-0; Preprint vom 25. Juni 2025), stellten Avsec, Latysheva, Hassabis, Kohli und Kollegen ein einheitliches Sequenzmodell vor, das bis zu eine Million DNA-Basenpaare verarbeitet, um regulatorische Effekte von Einzelnukleotid-Varianten über verschiedene biologische Modalitäten hinweg vorherzusagen.",
+    "whyItMatters": "Erweiterte die KI-Revolution in der Molekularbiologie von der Faltung einzelner Proteine (AlphaFold 2) auf die regulatorische Sequenzmodellierung im Genommaßstab.",
+    "misconceptionCheck": "Wie bei AlphaFold 2 beschleunigen In-silico-Vorhersagen von Varianteneffekten die Hypothesenbildung und Priorisierung, ersetzen jedoch keine klinische oder experimentelle Validierung im Nasslabor."
+  },
+  "un-global-dialogue-2026": {
+    "title": "Erster Globaler UN-Dialog zur KI-Governance",
+    "displayDate": "6.–7. Juli 2026",
+    "summary": "Einberufen im Palexpo in Genf gemäß UN-Generalversammlungsresolution A/RES/79/325 (parallel zum WSIS-Forum und dem ITU AI for Good Global Summit), brachte der erste Globale Dialog zur KI-Governance über 3.000 Teilnehmende und 163 nationale Delegationen zusammen – unter dem gemeinsamen Vorsitz von El Salvador und Estland –, um nachhaltige Entwicklung, Kapazitätsklüfte, Sicherheit und Menschenrechte zu beraten.",
+    "whyItMatters": "Setzte neben dem Wissenschaftlichen Gremium das erste universelle, von Mitgliedstaaten geführte multilaterale Forum speziell für die internationale KI-Governance in Gang.",
+    "misconceptionCheck": "Eine rechtlich nicht bindende diplomatische Dialogplattform und kein durchsetzbarer globaler Vertrag oder eine Lizenzierungsbehörde."
+  },
+  "eu-ai-act-enforcement-2026": {
+    "title": "Kern-Durchsetzungswelle des EU AI Act (Art. 50 & GPAI)",
+    "displayDate": "2. August 2026",
+    "summary": "Gemäß der Verordnung (EU) 2024/1689 traten am 2. August 2026 zentrale Pflichten in die aktive Durchsetzung ein: die Transparenzregeln nach Artikel 50 (Offenlegung von KI-Interaktionen, maschinenlesbare Kennzeichnung synthetischer Inhalte, Deepfake-Kennzeichnung; Übergangsfrist für Altsysteme bis zum 2. Dezember 2026) sowie die vollen Durchsetzungsbefugnisse des Europäischen Amtes für Künstliche Intelligenz (AI Office) gegenüber Anbietern von KI-Modellen mit allgemeinem Verwendungszweck (GPAI), bewehrt mit Bußgeldern von bis zu 15 Mio. € oder 3 % des weltweiten Jahresumsatzes.",
+    "whyItMatters": "Markierte den Übergang von freiwilligen KI-Sicherheitszusagen zu verbindlicher, kontinentweiter gesetzlicher Durchsetzung mit technischen Transparenzpflichten.",
+    "misconceptionCheck": "Unterschiedliche Bestimmungen traten nach getrennten Zeitplänen gestaffelt in Kraft (Verbote, GPAI-Regeln, Artikel 50 und Hochrisiko-Pflichten); nicht jede Klausel wurde am selben Stichtag wirksam."
+  },
+  "navier-stokes-lean-2026": {
+    "title": "Navier–Stokes-Anspruch & die Debatte um Lean-Autoformalisierung",
+    "displayDate": "8. Sept. / 6. Okt. 2026",
+    "summary": "Am 8. September 2026 gab OpenAI bekannt, dass parallele autonome Agenten einen vorgeschlagenen Beweis für eine Singularität in endlicher Zeit bei dreidimensionalen inkompressiblen Navier–Stokes-Flüssigkeiten unter glatter äußerer Anregung hervorgebracht hätten, begleitet von einer Lean-Formalisierung. Am 6. Oktober 2026 argumentierten Bastounis, Circelli und Hansen (arXiv:2610.08144), dass der kompilierte Lean-Beweis aufgrund von Autoformalisierungsfehlern semantisch nicht mit dem natürlichsprachlichen Manuskript übereinstimmte.",
+    "whyItMatters": "Legte eine der prägendsten erkenntnistheoretischen Lehren der KI-Ära in der Mathematik offen: Die erfolgreiche Kompilierung eines formalen Beweises garantiert nicht, dass er die beabsichtigte informelle Behauptung beweist.",
+    "misconceptionCheck": "Der Status bleibt umstritten und als Lösung des Millennium-Problems unbestätigt; der Meilenstein veranschaulicht sowohl den Ehrgeiz von Multi-Agenten-Mathematik als auch die semantische Lücke bei der Autoformalisierung."
+  },
+  "riemann-hypothesis-2026": {
+    "title": "KI-generierte Lean-Beweise von Varianten der Riemannschen Vermutung",
+    "displayDate": "20.–21. Nov. / Dez. 2026",
+    "summary": "Am 20. November 2026 veröffentlichte der Mathematiker Levent Alpöge (Anthropic, in Zusammenarbeit mit einem internen Claude-Modell) eine ca. 17,4 Millionen Zeilen umfassende Lean-Formalisierung, die Beweise sowohl der klassischen Riemannschen Vermutung als auch der verallgemeinerten Riemannschen Vermutung für Dirichletsche L-Funktionen beanspruchte; Lean FRO/Mathlib meldete am 21. November 2026 die Verifikation auf Kernel-Ebene (gefolgt von verschlankten Varianten mit ca. 300.000 Zeilen sowie einer am 7. Dezember veröffentlichten, de-obfuskierten Ausgabe, verifiziert durch Andrew Sutherland vom MIT). Zeitgleich veröffentlichte OpenAI Preprints mit dem Anspruch eines Quasi-Riemann-Resultats (Re(s) > 7/8, Okt. 2026) sowie der erweiterten Riemannschen Vermutung für Dedekindsche Zetafunktionen (Dez. 2026).",
+    "whyItMatters": "Markierte einen beispiellosen Moment in der Mathematikgeschichte: millionenzeilige, maschinell geprüfte formale Beweise zu 167 Jahre alten zentralen Vermutungen der analytischen Zahlentheorie.",
+    "misconceptionCheck": "WICHTIGE EINSCHRÄNKUNG: Die Kernel-Kompilierung verifiziert die interne formale Konsistenz der kodierten Lean-Aussagen – NICHT, dass menschliche Mathematiker den konzeptionellen Beweis bereits vollständig durchdrungen haben oder dass das Clay Mathematics Institute das Millennium-Problem offiziell für gelöst erklärt hätte."
+  },
+  "bsd-elliptic-curves-2026": {
+    "title": "Elliptische Kurven & die Birch–Swinnerton-Dyer-Behauptung",
+    "displayDate": "11. Dez. / 19. Dez. 2026",
+    "summary": "Im Dezember 2026 veröffentlichte OpenAI einen Grundlagen-Preprint zur arithmetischen Tensorgeometrie (11. Dez.) sowie einen Preprint samt Repository (openai/math, 19.–20. Dez.), der einen Beweis der Rangvermutung von Birch und Swinnerton-Dyer (BSD) für elliptische Kurven über ℚ beanspruchte – die den algebraischen Rang mit der Nullstellenordnung von L(E,s) bei s = 1 verknüpft –, begleitet von Lean-Formalisierungsdateien (BSD.lean). Im selben Monat debattierten Spitzenlabore und Kryptografen zudem intensiv über KI-beschleunigte Analysen diskreter Logarithmen auf elliptischen Kurven (ECDLP) und Zeitpläne für die Migration zur Post-Quanten-Kryptografie.",
+    "whyItMatters": "Führte automatisierte Forschungsframeworks direkt an die Schnittstelle von arithmetischer Geometrie (BSD) und asymmetrischer Kryptografie (elliptische Kurven).",
+    "misconceptionCheck": "Unabhängige mathematische Prüfungen dauern mit Stand Dezember 2026 noch an, und das Clay Mathematics Institute hat das BSD-Millennium-Problem NICHT offiziell neu eingestuft. Ebenso werden Debatten über klassische Angriffe auf elliptische Kurven von Kryptografen weiterhin kritisch geprüft."
+  },
+  "science-breakthrough-2026": {
+    "title": "Science: Breakthrough of the Year 2026 (KI & Mathematik)",
+    "displayDate": "Dezember 2026",
+    "summary": "Die Fachzeitschrift Science kürte die Transformation der Mathematik durch Künstliche Intelligenz zum Breakthrough of the Year 2026 – unter Verweis auf die im Herbst 2026 ausgelöste Kaskade KI-gestützter Ergebnisse von Erdős-Problemen über Herausforderungen zur Jacobi-Vermutung und Navier–Stokes-Ansprüche bis hin zu Lean-geprüften Formalisierungen der Riemannschen Vermutung – und hob zugleich den Verifikationsengpass bei millionenzeiligen Maschinenbeweisen hervor.",
+    "whyItMatters": "Institutionalisierte einen historischen Kulturwandel: Formale Beweisassistenten und KI-Agenten führten die Mathematik in eine Ära, in der maschinelle Verifikation der menschlichen Lesbarkeit davonläuft.",
+    "misconceptionCheck": "Die Anerkennung historischer Bedeutung ersetzt weder das Peer-Review noch eine für Menschen nachvollziehbare Darstellung oder die offizielle Beurteilung einzelner Ansprüche durch Preiskomitees."
+  },
+  "agentic-frontier-2026": {
+    "title": "Die agentische, multimodale & Dual-Access-Spitzenwelle 2026",
+    "displayDate": "April – Dez. 2026",
+    "summary": "Im Verlauf des Jahres 2026 verlagerten große Labore ihren Fokus von Single-Turn-Chatbots hin zu ausdauernden, mehrstündig arbeitenden Agenten und gestuftem Routing: DeepSeek-V4 (Preview am 24. Apr.; V4-Pro GA am 13. Aug.; V4.1-Flash am 10. Sept.) trieb den Preisverfall bei den Inferenzkosten voran; Anthropics Claude Fable/Mythos 5→5.2 sowie Opus/Sonnet 5.6 (Juni–Dez.) leisteten Pionierarbeit beim Dual-Wrapper-Zugang (allgemeine Unternehmenskunden vs. geprüfte Cybersicherheits- und Life-Science-Partner); OpenAI führte GPT-6 Astra/Sol/Luna bis hin zu 6.3 Astra ein (Sept.–Dez.); Google startete Gemini 4 Argon/Carbon/Hydrogen/Neon (Sept.–Dez.); und Open-Weight-Veröffentlichungen wie Mistral Large 4 (Okt.) und Qwen4-35B-A3B (Dez., Apache 2.0, 1-Mio.-Token-Kontext) erweiterten die lokalen Fähigkeiten.",
+    "whyItMatters": "Markierte den operativen Übergang von dialogischen Assistenten zu über lange Zeithorizonte autonom agierenden Programmier-, Forschungs- und Computer-Use-Agenten bei drastisch niedrigeren API-Kosten.",
+    "misconceptionCheck": "Modell-Veröffentlichungsdaten und Benchmark-Behauptungen spiegeln rasche Anbieter-Rollouts Ende 2026 wider; die langfristige wissenschaftliche Bedeutung beruht auf architektonischen Verschiebungen (Agenten, Kostenverfall, gestufte Sicherheitsfreigaben) und nicht auf kurzlebigen Ranglistenplatzierungen."
+  }
+}

@@ -10,10 +10,10 @@
   "panini-ashtadhyayi": {
     "title": "Pāṇini's Aṣṭādhyāyī (Formal Generative Grammar)",
     "displayDate": "c. 6th–4th c. BCE",
-    "summary": "Composed in ancient Gandhāra, this Sanskrit grammar encodes ~3,959–3,996 aphoristic sūtras with auxiliary phoneme classes (Śiva Sūtras / Akṣarasamāmnāya), silent metadata markers (anubandhas), recursion, rule-scope inheritance (anuvṛtti), and conflict-resolution metarules capable of generating valid utterances algorithmically.",
+    "summary": "Composed in ancient Gandhāra, this Sanskrit grammar encodes ~3,959–3,996 aphoristic sūtras with auxiliary phoneme classes (Śiva Sūtras / Akṣarasamāmnāya), auxiliary diacritic markers (anubandhas), recursion, rule-scope inheritance (anuvṛtti), and conflict-resolution metarules capable of generating valid Sanskrit forms systematically.",
     "quote": "In 1967, P. Z. Ingerman proposed renaming ALGOL 60's Backus-Naur Form to 'Panini-Backus Form' (PBF) (Comm. ACM 10(3), p. 137).",
-    "whyItMatters": "Anticipated formal language theory, compiler grammars, and rule-based symbolic generation by over two thousand years.",
-    "misconceptionCheck": "A generative linguistic system rather than a machine—yet closer to modern computer science syntax than most Western timelines acknowledge."
+    "whyItMatters": "A landmark formal grammatical system whose structure shows striking retrospective parallels to modern formal-language theory and rule-based generation.",
+    "misconceptionCheck": "A generative linguistic system for Sanskrit, not a machine or compiler; comparisons to modern computer science syntax are retrospective structural parallels rather than historical lineage."
   },
   "mohism-logic": {
     "title": "Mohism & Later Mohist Canons (Chinese Logic)",
@@ -60,8 +60,8 @@
   },
   "nyaya-sutras": {
     "title": "Nyāya Sūtras (Indian Five-Step Inference)",
-    "displayDate": "c. 2nd c. CE",
-    "summary": "Attributed to Akṣapāda Gautama, the Nyāya Sūtras codified classical Indian epistemology (pramāṇa) and a rigorous five-step deductive-inductive syllogism (pañcāvayava: proposition, reason, example with universal concomitance, application, conclusion) for structured debate and inference.",
+    "displayDate": "c. 2nd c. BCE–2nd c. CE (uncertain)",
+    "summary": "Attributed to Akṣapāda Gautama (with multi-layer textual dating still debated among Indologists), the Nyāya Sūtras codified classical Indian epistemology (pramāṇa) and a rigorous five-step deductive-inductive syllogism (pañcāvayava: proposition, reason, example with universal concomitance, application, conclusion) for structured debate and inference.",
     "whyItMatters": "Provided one of the ancient world's most explicit frameworks combining deductive structure with empirical concomitance.",
     "misconceptionCheck": "Built for rigorous human epistemology and debate, distinct from modern symbolic logic machines."
   },
@@ -70,15 +70,15 @@
     "displayDate": "Compiled c. 4th–6th c. CE",
     "summary": "Records that the 4th-century sage Rava created a man (Aramaic: gavra / גברא) and sent him to Rabbi Zeira. When Rabbi Zeira spoke to him, he gave no reply—and was told 'Return to your dust.'",
     "quote": "Rabbi Zeira spoke to him, but he did not answer. He said to him: You are a product of magic. Return to your dust.",
-    "whyItMatters": "Long before the Turing Test, ancient thinkers used conversational language as the diagnostic line dividing an animated artifact from true intelligence.",
-    "misconceptionCheck": "Predates the famous medieval Prague Golem legends by roughly a millennium."
+    "whyItMatters": "In a modern retrospective reading, this passage parallels the Turing Test intuition by treating open-ended conversational speech as a marker dividing an animated artifact from a living mind.",
+    "misconceptionCheck": "Historically concerns rabbinic ritual and mystical creation rather than engineering or formal testing; predates the medieval Prague Golem legends by roughly a millennium."
   },
   "al-khwarizmi": {
-    "title": "Al-Khwārizmī & The Birth of 'Algorithm'",
+    "title": "Al-Khwārizmī & The Etymology of 'Algorithm'",
     "displayDate": "c. 820 CE",
-    "summary": "Muḥammad ibn Mūsā al-Khwārizmī, Persian mathematician at Baghdad's House of Wisdom, wrote Kitāb al-mukhtaṣar fī ḥisāb al-jabr wa-l-muqābala (translated into Latin in Segovia c. 1145 CE by Robert of Chester and in Toledo by Gerard of Cremona) and an arithmetic treatise opening 'Dixit Algorizmi' (Algoritmi de numero Indorum)—giving computing the word 'algorithm'.",
-    "whyItMatters": "Formalized finite, unambiguous, repeatable step-by-step procedures—the conceptual unit of all software and AI.",
-    "misconceptionCheck": "Often completely omitted in AI histories even when asked in Persian—a vivid example of English-web retrieval bias."
+    "summary": "Muḥammad ibn Mūsā al-Khwārizmī, Persian mathematician associated with the Abbasid scholarly circle often called Baghdad's House of Wisdom (Bayt al-Ḥikma), wrote Kitāb al-mukhtaṣar fī ḥisāb al-jabr wa-l-muqābala (translated into Latin in Segovia c. 1145 CE by Robert of Chester and in Toledo by Gerard of Cremona) and an arithmetic treatise opening 'Dixit Algorizmi' (Algoritmi de numero Indorum)—giving computing the word 'algorithm'.",
+    "whyItMatters": "His Latinized name gave computing the term 'algorithm' and transmitted Hindu–Arabic positional calculation methods across medieval Europe.",
+    "misconceptionCheck": "Systematic algorithmic procedures themselves are much older and cross-cultural (Babylonian, Egyptian, Greek/Euclidean, and Indian traditions). Historians also debate the exact institutional character of the House of Wisdom."
   },
   "banu-musa": {
     "title": "Banu Musa Brothers: Book of Ingenious Devices",
@@ -91,15 +91,15 @@
     "title": "Al-Jazarī: Book of Knowledge of Ingenious Mechanical Devices",
     "displayDate": "1206 CE",
     "summary": "Badīʿ al-Zamān Abū al-ʿIzz ibn Ismāʿīl ibn al-Razzāz al-Jazarī, court engineer in Artuqid Diyarbakır, documented 50 mechanical devices across six categories (trans. Donald R. Hill, 1974), including camshafts, crankshaft mechanisms, automated handwashing servants, precision flow regulators, the Elephant Clock (Met Museum folio 57.51.23), and a musical boat automaton.",
-    "whyItMatters": "Demonstrated continuous closed-loop fluid feedback and physically encoded behavioral sequences.",
+    "whyItMatters": "Demonstrated mechanical closed-loop fluid regulation and physically encoded behavioral sequences (engineering control, not adaptive or cognitive AI).",
     "misconceptionCheck": "Historians do NOT know al-Jazarī's exact birth year (commonly misstated as '1136'), and his surviving treatise covers 50 devices rather than '100+' (which belongs to Banū Mūsā)."
   },
   "ramon-llull-1308": {
     "title": "Ramon Llull: Ars generalis ultima & Ars brevis",
     "displayDate": "1305–1308 CE",
-    "summary": "Catalan philosopher and Franciscan tertiary (c. 1232–1316) who constructed concentric rotating paper disks (volvelles) inscribed with primitive conceptual symbols to mechanically generate propositions and proofs.",
-    "whyItMatters": "History's first mechanical combinatorial logic device—directly studied and cited by Leibniz over three centuries later.",
-    "misconceptionCheck": "Completed 1305–1308 (Ars brevis 1308; earlier Ars ~1274), not simply '1300' as often rounded."
+    "summary": "Catalan philosopher and Franciscan tertiary (c. 1232–1316) who constructed concentric rotating paper disks (volvelles) inscribed with primitive conceptual symbols for theological and apologetic disputation, mechanically displaying candidate combinations.",
+    "whyItMatters": "An influential medieval combinatorial scheme—later studied and cited by Leibniz over three centuries later.",
+    "misconceptionCheck": "Completed 1305–1308 (Ars brevis 1308; earlier Ars ~1274), not simply '1300' as often rounded. Built for theological persuasion rather than formal deductive proof, arithmetic, or general computation."
   },
   "descartes-1637": {
     "title": "René Descartes: Discourse on the Method (Part V)",
@@ -167,7 +167,7 @@
     "summary": "Published in Taylor's Scientific Memoirs (Vol. 3, pp. 666–731) alongside her translation of Luigi Menabrea's memoir. Note G presents a looped Bernoulli-number algorithm, and Note A leaps from arithmetic to general symbol manipulation (including music).",
     "quote": "We may say most aptly, that the Analytical Engine weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves.",
     "whyItMatters": "Both envisioned universal symbolic AI AND articulated 'Lady Lovelace's Objection': the machine has 'no pretensions whatever to originate anything.'",
-    "misconceptionCheck": "Turing spent a dedicated section of his 1950 paper refuting Lovelace's objection using learning machines."
+    "misconceptionCheck": "Turing spent a dedicated section of his 1950 paper refuting Lovelace's objection using learning machines. Historians also debate 'first programmer' attribution because Babbage left earlier unpublished calculation sketches for the unbuilt engine; Lovelace's Note G is the first formally published, annotated looped algorithm."
   },
   "boole-1854": {
     "title": "George Boole: The Laws of Thought",
@@ -371,7 +371,7 @@
   "lstm-1997": {
     "title": "Hochreiter & Schmidhuber: LSTM Networks",
     "displayDate": "1997 CE",
-    "summary": "Introduced gated memory cells solving the vanishing-gradient problem for long sequential data (Neural Computation 9(8), pp. 1735-1780).",
+    "summary": "Introduced gated memory cells that substantially mitigated the vanishing-gradient problem for long sequential data (Neural Computation 9(8), pp. 1735-1780).",
     "whyItMatters": "Powered speech recognition, machine translation, and smartphones worldwide for two decades prior to Transformers.",
     "misconceptionCheck": "Remained sequential step-by-step computation, limiting massive parallel training."
   },
@@ -427,9 +427,9 @@
   "alphafold-2021": {
     "title": "AlphaFold 2 Solves Protein Folding (Nature 596)",
     "displayDate": "July 2021",
-    "summary": "Jumper, Hassabis et al. (pp. 583-589) achieved near-experimental accuracy predicting 3D protein structures from amino-acid sequences using geometric attention.",
-    "whyItMatters": "Cracked a 50-year grand challenge in molecular biology and transformed global biomedical research.",
-    "misconceptionCheck": "Shows modern AI extends far beyond chatbots into fundamental scientific discovery."
+    "summary": "Jumper, Hassabis et al. (pp. 583-589) achieved near-experimental benchmark accuracy predicting 3D structures for many monomeric proteins in CASP14 using geometric attention.",
+    "whyItMatters": "Transformed structural biology by cracking a 50-year benchmark challenge in computational protein structure prediction.",
+    "misconceptionCheck": "Shows modern AI extends far beyond chatbots into fundamental scientific discovery. Predictive accuracy varies by context and does not replace experimental determination for protein dynamics, conformational ensembles, disordered regions, or all macromolecular interactions."
   },
   "instructgpt-2022": {
     "title": "InstructGPT, RLHF & ChatGPT Launch",
@@ -453,16 +453,16 @@
     "misconceptionCheck": "Chain-of-thought reasoning reduces certain logic errors without eliminating hallucinations or ensuring formal soundness."
   },
   "deepseek-r1-2025": {
-    "title": "RLVR & Test-Time Reasoning (DeepSeek-R1)",
+    "title": "RLVR & Test-Time Reasoning (DeepSeek-R1-Zero & R1)",
     "displayDate": "Jan / Sept 18, 2025",
-    "summary": "DeepSeek-AI (corresponding author: Wenfeng Liang) demonstrated Reinforcement Learning with Verifiable Rewards (arXiv:2501.12948; Nature Vol. 645, Issue 8081, pp. 633–638, Sept 18, 2025; DOI: 10.1038/s41586-025-09422-z), producing emergent self-reflection, verification, and dynamic strategy adaptation in open-weight models.",
-    "whyItMatters": "Shifted open science and frontier scaling toward pure RL reasoning over verifiable math, code, and STEM outcomes.",
-    "misconceptionCheck": "Conceptually reunites the two oldest streams of AI: formal verifiable correctness (Aristotle) + learned neural weights (Hebb/Hinton)."
+    "summary": "DeepSeek-AI (corresponding author: Wenfeng Liang; arXiv:2501.12948; Nature Vol. 645, Issue 8081, pp. 633–638, Sept 18, 2025; DOI: 10.1038/s41586-025-09422-z) distinguished two models: DeepSeek-R1-Zero applied large-scale reinforcement learning (GRPO) directly to the base model without initial supervised fine-tuning (SFT), showing emergent self-reflection and verification (with readability/language-mixing flaws), while DeepSeek-R1 used a multi-stage pipeline adding cold-start SFT data, reasoning RL, rejection sampling with SFT, and final general RL.",
+    "whyItMatters": "Showed that verifiable-reward RL can elicit reasoning behaviors without human-labeled trajectories in R1-Zero, and demonstrated an effective multi-stage recipe for open-weight reasoning models in R1.",
+    "misconceptionCheck": "Do not conflate the two models: R1-Zero used pure RL from the base model without prior SFT, whereas R1 added cold-start SFT, rejection sampling, and multi-stage training. Conceptually bridges formal verification with learned neural weights."
   },
   "un-ai-panel-2026": {
     "title": "UN Independent International Scientific Panel on AI",
-    "displayDate": "February 12, 2026",
-    "summary": "Established under UN General Assembly Resolution A/RES/79/325 (adopted by consensus August 26, 2025, stemming from the Global Digital Compact), the Assembly appointed 40 independent multidisciplinary members on February 12, 2026 to serve 3-year personal-capacity terms in the non-military domain alongside the Global Dialogue on AI Governance.",
+    "displayDate": "Aug 26, 2025 / Feb 12, 2026",
+    "summary": "Established on August 26, 2025 under UN General Assembly Resolution A/RES/79/325 (adopted by consensus, stemming from the Global Digital Compact). The Assembly formally appointed 40 independent multidisciplinary members on February 12, 2026 to serve 3-year personal-capacity terms in the non-military domain alongside the Global Dialogue on AI Governance (with Yoshua Bengio and Maria Ressa elected inaugural Co-Chairs on March 3, 2026).",
     "whyItMatters": "Marks the birth of an IPCC-style international scientific assessment body dedicated specifically to AI.",
     "misconceptionCheck": "An advisory scientific body rather than an enforceable global regulatory authority."
   },
@@ -472,5 +472,75 @@
     "summary": "Per the 9th edition 2026 AI Index Report (arXiv:2606.15708): organizational AI adoption hits 88%, GenAI reaches ~53% population adoption within three years (faster than early PC or internet adoption curves; 4 in 5 university students use it regularly), the top U.S.–China benchmark gap narrows to 2.7% by March 2026 (Anthropic, xAI, Google, OpenAI, Alibaba, DeepSeek clustered tightly), 2025 private investment hits $285.9B U.S. vs. $12.4B China ($581.7B global corporate), China holds 69.7% of AI patent filings/grants, and industry builds >90% of notable frontier models (~59 U.S. vs. ~35 China).",
     "whyItMatters": "Documents AI's global institutionalization alongside a 'jagged frontier'—SWE-bench Verified coding nearing saturation while models still err on simple physical reasoning such as reading analog clocks.",
     "misconceptionCheck": "A 'jagged frontier': top models near saturation on SWE-bench Verified and PhD-level science/coding benchmarks, yet still fail simple contextual tasks like reliably reading an analog clock roughly half the time."
+  },
+  "alphaevolve-2025": {
+    "title": "AlphaEvolve (Evolutionary Algorithmic Discovery)",
+    "displayDate": "June 16, 2025",
+    "summary": "Google DeepMind released AlphaEvolve (arXiv:2506.13131), a Gemini-powered evolutionary coding agent paired with automated evaluators. Among 50+ open mathematical optimization tasks, it discovered a rank-48 tensor decomposition for 4×4 complex matrix multiplication (improving on Strassen's 1969 bound of 49 in the non-commutative setting) and raised the known lower bound on the 11-dimensional kissing number from 592 to 593.",
+    "whyItMatters": "Demonstrated that coupling LLMs with deterministic automated verifiers enables genuine algorithmic and mathematical discovery beyond pattern imitation.",
+    "misconceptionCheck": "The 4×4 rank-48 result applies to complex-valued tensor decompositions (later extended in follow-up work to other fields)—not a general proof of optimal matrix multiplication exponent ω."
+  },
+  "imo-formal-math-2025": {
+    "title": "IMO Gold-Level & Lean 4 Formally Verified Math",
+    "displayDate": "2025–2026",
+    "summary": "Building on earlier Olympiad systems, specialized mathematical AI systems—notably Harmonic's Aristotle, pairing informal reasoning with Lean 4 proof search and geometry solvers, alongside DeepMind pipelines—reached formally verified International Mathematical Olympiad (IMO) gold-medal-equivalent performance and launched automated attacks on open Erdős problems (including Problem 728 and the 1946 unit-distance conjecture).",
+    "whyItMatters": "Shifted AI mathematics from unverified prose solutions that risk subtle hallucinations to machine-checked proofs verified down to foundational axioms.",
+    "misconceptionCheck": "Formal proof-checker success ensures logical consistency of the encoded statement, but still depends on faithful translation of the original problem statement."
+  },
+  "alphagenome-2026": {
+    "title": "AlphaGenome (Regulatory DNA Variant Prediction)",
+    "displayDate": "June 2025 / Jan 28, 2026",
+    "summary": "Published in Nature (Vol. 649, Issue 8099, pp. 1206–1218; DOI: 10.1038/s41586-025-10014-0; preprint June 25, 2025), Avsec, Latysheva, Hassabis, Kohli, and colleagues introduced a unified sequence model processing up to one million DNA base pairs to predict regulatory effects of single-nucleotide variants across diverse biological modalities.",
+    "whyItMatters": "Extended AI's molecular biology revolution from single-protein folding (AlphaFold 2) to genome-scale regulatory sequence modeling.",
+    "misconceptionCheck": "As with AlphaFold 2, in-silico variant-effect predictions accelerate hypotheses and prioritization rather than replacing wet-lab clinical or experimental validation."
+  },
+  "un-global-dialogue-2026": {
+    "title": "Inaugural UN Global Dialogue on AI Governance",
+    "displayDate": "July 6–7, 2026",
+    "summary": "Convened at Palexpo in Geneva under UN General Assembly Resolution A/RES/79/325 (alongside the WSIS Forum and ITU AI for Good Global Summit), the inaugural Dialogue brought together over 3,000 participants and 163 national delegations—co-chaired by El Salvador and Estonia—to deliberate sustainable development, capacity divides, safety, and human rights.",
+    "whyItMatters": "Operationalized the first universal, member-state-led multilateral forum dedicated specifically to international AI governance alongside the Scientific Panel.",
+    "misconceptionCheck": "A non-binding diplomatic dialogue platform rather than an enforceable global treaty or licensing regulator."
+  },
+  "eu-ai-act-enforcement-2026": {
+    "title": "EU AI Act Core Enforcement Wave (Art. 50 & GPAI)",
+    "displayDate": "August 2, 2026",
+    "summary": "Under Regulation (EU) 2024/1689, core obligations entered active enforcement on August 2, 2026: Article 50 transparency rules (AI-interaction disclosure, machine-readable marking for synthetic outputs, deepfake labeling; legacy transition to Dec 2, 2026) and full European AI Office enforcement powers over general-purpose AI (GPAI) providers, backed by fines up to €15M or 3% of global turnover.",
+    "whyItMatters": "Marked the transition from voluntary AI safety pledges to binding, continent-scale statutory enforcement with technical transparency mandates.",
+    "misconceptionCheck": "Different provisions phased in on separate schedules (prohibitions, GPAI rules, Article 50, and high-risk obligations); not every clause took effect on the same date."
+  },
+  "navier-stokes-lean-2026": {
+    "title": "Navier–Stokes Claim & the Lean Autoformalization Debate",
+    "displayDate": "Sept 8 / Oct 6, 2026",
+    "summary": "On September 8, 2026, OpenAI announced that parallel autonomous agents had produced a proposed finite-time singularity proof for 3D incompressible Navier–Stokes fluids under smooth forcing, accompanied by a Lean formalization. On October 6, 2026, Bastounis, Circelli, and Hansen (arXiv:2610.08144) argued that the compiled Lean proof did not semantically match the natural-language manuscript due to autoformalization errors.",
+    "whyItMatters": "Exposed one of the defining epistemological lessons of AI-era mathematics: compiling a formal proof does not guarantee it proves the intended informal claim.",
+    "misconceptionCheck": "Status remains contested and unconfirmed as a Millennium Prize resolution; the milestone illustrates both multi-agent mathematical ambition and the semantic gap in autoformalization."
+  },
+  "riemann-hypothesis-2026": {
+    "title": "AI-Generated Lean Proofs of Riemann Hypothesis Variants",
+    "displayDate": "Nov 20–21 / Dec 2026",
+    "summary": "On November 20, 2026, mathematician Levent Alpöge (Anthropic, working with an internal Claude model) released a ~17.4-million-line Lean formalization claiming proofs of both the classical Riemann hypothesis and the generalized Riemann hypothesis for Dirichlet L-functions; Lean FRO/Mathlib reported kernel-level compilation verification on November 21, 2026 (followed by streamlined ~300k-line variants and a Dec 7 de-obfuscated edition verified by MIT's Andrew Sutherland). Concurrently, OpenAI released preprints claiming a quasi-Riemann result (Re(s) > 7/8, Oct 2026) and the Extended Riemann Hypothesis for Dedekind zeta functions (Dec 2026).",
+    "whyItMatters": "Marked an unprecedented moment in mathematical history: million-line machine-checked formal proofs addressing 167-year-old central conjectures in analytic number theory.",
+    "misconceptionCheck": "CRITICAL QUALIFICATION: Kernel compilation verifies internal formal consistency of the encoded Lean statements, NOT that human mathematicians have yet fully digested the conceptual proof or that the Clay Mathematics Institute has officially closed the Millennium Prize Problem."
+  },
+  "bsd-elliptic-curves-2026": {
+    "title": "Elliptic Curves & the Birch–Swinnerton-Dyer Claim",
+    "displayDate": "Dec 11 / Dec 19, 2026",
+    "summary": "In December 2026, OpenAI released an Arithmetic Tensor Geometry foundation preprint (Dec 11) and a preprint + repository (openai/math, Dec 19–20) claiming a proof of the Birch and Swinnerton-Dyer (BSD) rank conjecture for elliptic curves over ℚ—linking algebraic rank to the order of vanishing of L(E,s) at s = 1—alongside Lean formalization files (BSD.lean). During the same month, frontier labs and cryptographers also intensely debated AI-accelerated analyses of elliptic-curve discrete logarithms (ECDLP) and post-quantum migration timelines.",
+    "whyItMatters": "Brought automated research frameworks directly onto the intersection of arithmetic geometry (BSD) and public-key cryptography (elliptic curves).",
+    "misconceptionCheck": "Independent mathematical audits are ongoing as of December 2026, and the Clay Mathematics Institute has NOT officially reclassified the BSD Millennium Prize Problem. Likewise, debates over classical elliptic-curve attacks remain actively scrutinized by cryptographers."
+  },
+  "science-breakthrough-2026": {
+    "title": "Science: 2026 Breakthrough of the Year (AI & Mathematics)",
+    "displayDate": "December 2026",
+    "summary": "The journal Science named artificial intelligence's transformation of mathematics its 2026 Breakthrough of the Year—citing the autumn 2026 cascade of AI-assisted results spanning Erdős problems, Jacobian conjecture challenges, Navier–Stokes claims, and Lean-checked Riemann hypothesis formalizations—while highlighting the verification bottleneck of multi-million-line machine proofs.",
+    "whyItMatters": "Institutionalized a historic cultural shift: formal proof assistants and AI agents moved mathematics into an era where machine verification outpaces human readability.",
+    "misconceptionCheck": "Recognition of historical significance does not substitute for peer review, human-readable exposition, or official prize committee adjudication of individual claims."
+  },
+  "agentic-frontier-2026": {
+    "title": "The 2026 Agentic, Multimodal & Dual-Access Frontier Wave",
+    "displayDate": "April – Dec 2026",
+    "summary": "Across 2026, major labs shifted from single-turn chatbots to persistent multi-hour agents and tiered routing: DeepSeek-V4 (preview Apr 24; V4-Pro GA Aug 13; V4.1-Flash Sept 10) pushed inference-cost collapse; Anthropic's Claude Fable/Mythos 5→5.2 and Opus/Sonnet 5.6 (June–Dec) pioneered dual-wrapper access (general enterprise vs. vetted cybersecurity/life-science partners); OpenAI rolled out GPT-6 Astra/Sol/Luna through 6.3 Astra (Sept–Dec); Google launched Gemini 4 Argon/Carbon/Hydrogen/Neon (Sept–Dec); and open-weight releases including Mistral Large 4 (Oct) and Qwen4-35B-A3B (Dec, Apache 2.0, 1M context) expanded local capability.",
+    "whyItMatters": "Marked the operational transition from conversational assistants to long-horizon autonomous coding, research, and computer-use agents paired with sharply lower API costs.",
+    "misconceptionCheck": "Model release dates and benchmark claims reflect rapid vendor rollouts in late 2026; long-term scientific significance rests on architectural shifts (agents, cost collapse, tiered safety gating) rather than fleeting leaderboard positions."
   }
 }

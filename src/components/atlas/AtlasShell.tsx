@@ -55,7 +55,7 @@ interface Props {
   totalCount: number;
 }
 
-const FOUR_BIRTHDATES = [
+const HISTORICAL_LAYERS = [
   {
     id: 'myth',
     roman: 'I',
@@ -346,7 +346,7 @@ export default function AtlasShell({
   };
 
   const exploredPct = Math.round((explored.length / Math.max(1, events.length)) * 100);
-  const activeBirth = FOUR_BIRTHDATES[birthIdx];
+  const activeBirth = HISTORICAL_LAYERS[birthIdx];
 
   return (
     <div className="space-y-8">
@@ -463,15 +463,15 @@ export default function AtlasShell({
          ================================================================ */}
       {tab === 'overview' && (
         <div className="space-y-10">
-          {/* Interactive Four Birthdates Exhibition */}
+          {/* Interactive Four Historical Layers Exhibition */}
           <section className="atlas-card overflow-hidden">
             <div className="grid lg:grid-cols-[310px_1fr]">
               <div className="border-b p-5 lg:border-b-0 lg:border-e" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)' }}>
                 <div className="mb-3 font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent)' }}>
-                  Exhibition Thesis &middot; Pick a Layer
+                  Exhibition Thesis &middot; Four Historical Layers
                 </div>
                 <div className="space-y-2">
-                  {FOUR_BIRTHDATES.map((b, i) => {
+                  {HISTORICAL_LAYERS.map((b, i) => {
                     const active = i === birthIdx;
                     return (
                       <button
@@ -508,7 +508,7 @@ export default function AtlasShell({
               <div className="flex flex-col justify-between gap-6 p-6 sm:p-8">
                 <div>
                   <span className="citation-ltr font-mono-archival text-[11px] uppercase tracking-[0.18em]" style={{ color: 'var(--accent)' }}>
-                    Birthdate {activeBirth.roman} &middot; {activeBirth.period}
+                    Layer {activeBirth.roman} &middot; {activeBirth.period}
                   </span>
                   <h2 className="font-editorial mt-2 text-2xl font-semibold sm:text-3xl" style={{ color: 'var(--ink)' }}>
                     {activeBirth.title}

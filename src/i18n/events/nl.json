@@ -1,0 +1,546 @@
+{
+  "homer-iliad": {
+    "title": "Homerus' Ilias, Boek 18 (Gouden dienaressen & Talos)",
+    "displayDate": "ca. 8e eeuw v.Chr.",
+    "summary": "In de smidse van Hephaistos beschrijft Homerus zelfbewegende drievoeten en gouden dienaressen die zijn begiftigd met noos/nous (verstand), audē (stem), sthenos (kracht) en aangeleerde vaardigheid — naast latere Griekse verhalen over de bronzen reus Talos (aangedreven door ichor, verzegeld bij zijn enkel). Door oudhistorica Adrienne Mayor (Gods and Robots, 2018) geanalyseerd als antieke biotechne ('leven door ambacht').",
+    "quote": "Gouden dienaressen... in wie verstand (noos) in het hart huist, en stem (audē) en kracht (sthenos).",
+    "whyItMatters": "Toont aan dat de mensheid zich bijna drie millennia vóór de elektronische computer vervaardigde wezens voorstelde die over cognitie beschikten — niet louter marionetten.",
+    "misconceptionCheck": "Strikt mythologische verbeelding, geen historisch bewijs voor feitelijke techniek."
+  },
+  "panini-ashtadhyayi": {
+    "title": "Pāṇini's Aṣṭādhyāyī (Formele generatieve grammatica)",
+    "displayDate": "ca. 6e–4e eeuw v.Chr.",
+    "summary": "Deze in het oude Gandhāra opgestelde Sanskrietgrammatica codeert ca. 3.959–3.996 aforistische sūtra's met hulptekens voor foneemklassen (Śiva Sūtras / Akṣarasamāmnāya), diakritische hulpmarkeringen (anubandha's), recursie, overerving van regelbereik (anuvṛtti) en metaregels voor conflictoplossing waarmee geldige Sanskrietvormen systematisch kunnen worden gegenereerd.",
+    "quote": "In 1967 stelde P. Z. Ingerman voor om de Backus-Naur-vorm van ALGOL 60 te hernoemen tot 'Panini-Backus Form' (PBF) (Comm. ACM 10(3), p. 137).",
+    "whyItMatters": "Een baanbrekend formeel grammaticasysteem waarvan de structuur opvallende retrospectieve parallellen vertoont met de moderne formele-taaltheorie en op regels gebaseerde generatie.",
+    "misconceptionCheck": "Een generatief taalsysteem voor het Sanskriet, geen machine of compiler; vergelijkingen met de syntaxis van de moderne informatica zijn retrospectieve structurele parallellen en geen directe historische afstamming."
+  },
+  "mohism-logic": {
+    "title": "Mohisme & de Latere Mohistische Canons (Chinese logica)",
+    "displayDate": "ca. 5e–3e eeuw v.Chr.",
+    "summary": "De door Mozi gestichte mohistische school ontwikkelde een zelfstandige Oost-Aziatische traditie van formele argumentatie, semantisch dispuut, analogisch redeneren en kentheoretische toetsen om geldige van ongeldige proposities te onderscheiden.",
+    "whyItMatters": "Toont aan dat systematische analyse van gevolgtrekking en taal onafhankelijk in China tot bloei kwam, parallel aan Aristoteles in Griekenland en grammatici en logici in India.",
+    "misconceptionCheck": "Richt zich op debat, semantiek en praktische classificatie, eerder dan op axiomatische symbolische calculus."
+  },
+  "aristotle-politics": {
+    "title": "Aristoteles' Politica I.4 (Gedachte-experiment over automatisering)",
+    "displayDate": "ca. 350 v.Chr.",
+    "summary": "Formuleert het vroegste economische gedachte-experiment uit de geschiedenis over autonome arbeid: zelfbewegende werktuigen worden vergeleken met de legendarische beelden van Daidalos en de drievoeten van Hephaistos, met weefspoelen die uit zichzelf weven en plectra die op bevel de lier bespelen.",
+    "quote": "Want als elk werktuig op bevel zijn eigen werk kon verrichten, of van tevoren kon zien wat te doen, zoals de beelden van Daidalos in het verhaal, of de drievoeten van Hephaistos... als zo weefspoelen vanzelf weefden en plectra uit zichzelf de lier bespeelden, zouden meester-ambachtslieden geen knechten nodig hebben en heren geen slaven.",
+    "whyItMatters": "Verbindt autonome werktuigen rechtstreeks met arbeidsvervanging en maatschappelijke ordening — precies de economische vraag die het AI-beleid in 2026 beheerst.",
+    "misconceptionCheck": "Filosofische speculatie en geen mechanisch ontwerp (1253b33–1254a1)."
+  },
+  "aristotle-prior-analytics": {
+    "title": "Aristoteles' Analytica priora (Syllogistische logica)",
+    "displayDate": "ca. 350 v.Chr.",
+    "summary": "Door abstracte letters (A, B, C) in de plaats te stellen van concrete zelfstandige naamwoorden bewees Aristoteles dat logische geldigheid uitsluitend afhangt van de structurele vorm en niet van het onderwerp.",
+    "whyItMatters": "Het loskoppelen van vorm en betekenis maakte het denkbaar dat een zielloos mechanisme geldige conclusies afleidt — de intellectuele voorloper van de symbolische AI.",
+    "misconceptionCheck": "Aristoteles vond het rekenen met machines (computatie) niet uit; moderne analogieën die premissen/regels/conclusie gelijkstellen aan invoer/berekening/uitvoer zijn conceptueel, niet letterlijk."
+  },
+  "liezi-yan-shi": {
+    "title": "Liezi, hfst. 5: Yan Shi's modulaire automaat",
+    "displayDate": "Trad. 5e–4e eeuw v.Chr.; tekst ca. 4e eeuw n.Chr.",
+    "summary": "In Boek 5 (Tang Wen) toont de ambachtsman Yan Shi aan koning Mu van Zhou (trad. regeringsperiode 1023–957 v.Chr.) een zingende en dansende mensfiguur gemaakt van leer, hout, lijm en lak. Het verwijderen van inwendige organen schakelt selectief het spreken, zien of lopen uit.",
+    "whyItMatters": "Een van de vroegste formuleringen van het functionalisme: complex gedrag dat voortkomt uit onderling verbonden, modulaire fysieke componenten.",
+    "misconceptionCheck": "Bronkritische aantekening: hoewel toegeschreven aan meester Lie Yukou uit de periode van de Strijdende Staten, dateren moderne filologen (onder wie A. C. Graham) de overgeleverde Wei–Jin-compilatie (bezorgd door de Oostelijke Jin-commentator Zhang Zhan, beïnvloed door neodaoïstische en boeddhistische stromingen) omstreeks de 4e eeuw n.Chr."
+  },
+  "antikythera-mechanism": {
+    "title": "Het mechanisme van Antikythera (Analoge astronomische rekenmachine)",
+    "displayDate": "ca. 2e eeuw v.Chr.",
+    "summary": "Dit bronzen tandwielinstrument, geborgen uit een Romeins scheepswrak voor de Griekse kust en ontcijferd via 3D-röntgentomografie (Nature, nov. 2006), berekende planeet- en maanstanden, astronomische cycli en verduisteringen met behulp van verfijnde epicyclische tandwieltreinen.",
+    "whyItMatters": "Bewijst dat de oudheid daadwerkelijk hoogwaardige wiskundige analoge rekenhardware heeft gebouwd, en niet alleen mythologische automaten.",
+    "misconceptionCheck": "Een gespecialiseerde astronomische rekenmachine, geen universeel programmeerbare computer of denkende machine."
+  },
+  "hero-alexandria": {
+    "title": "Heron van Alexandrië (Pneumatica & Automaten)",
+    "displayDate": "ca. 1e eeuw n.Chr. (fl. 62 n.Chr.)",
+    "summary": "Documenteerde hellenistische theaterautomaten aangedreven door vallende gewichten, geknoopte touwen, stoom en watersifons — met bewegende deuren, zingende vogels en miniatuurvoorstellingen in meerdere bedrijven.",
+    "whyItMatters": "Vestigde degelijke werktuigbouwkundige precedenten die via Byzantium werden doorgegeven aan de islamitische Gouden Eeuw.",
+    "misconceptionCheck": "Oudere bronnen dateren Heron in de 3e–2e eeuw v.Chr., maar de moderne consensus (sterk gevormd door Otto Neugebauer) plaatst hem in de 1e eeuw n.Chr. (verankerd aan zijn vermelding van een maansverduistering in 62 n.Chr.). Uitsluitend open-loopsequenties."
+  },
+  "nyaya-sutras": {
+    "title": "Nyāya Sūtras (Indiase vijfdelige gevolgtrekking)",
+    "displayDate": "ca. 2e eeuw v.Chr.–2e eeuw n.Chr. (onzeker)",
+    "summary": "De aan Akṣapāda Gautama toegeschreven Nyāya Sūtras (met een gelaagde tekstdatering waarover onder indologen nog altijd discussie bestaat) codificeerden de klassieke Indiase kentheorie (pramāṇa) en een strikt vijfdelig deductief-inductief syllogisme (pañcāvayava: stelling, reden, voorbeeld met universele samengang, toepassing, conclusie) voor gestructureerd debat en gevolgtrekking.",
+    "whyItMatters": "Bood een van de meest expliciete kaders uit de oudheid waarin deductieve structuur en empirische samengang werden gecombineerd.",
+    "misconceptionCheck": "Ontworpen voor strenge menselijke kentheorie en debat, fundamenteel verschillend van moderne symbolische logicamachines."
+  },
+  "talmud-sanhedrin": {
+    "title": "Babylonische Talmoed: Sanhedrin 65b (De zwijgende man)",
+    "displayDate": "Samengesteld ca. 4e–6e eeuw n.Chr.",
+    "summary": "Vermeldt dat de 4e-eeuwse wijze Rava een man schiep (Aramees: gavra / גברא) en hem naar rabbi Zeira stuurde. Toen rabbi Zeira hem aansprak, gaf hij geen antwoord — en kreeg te horen: 'Keer terug naar uw stof.'",
+    "quote": "Rabbi Zeira sprak tot hem, maar hij antwoordde niet. Hij zei tegen hem: Gij zijt een voortbrengsel van magie. Keer terug naar uw stof.",
+    "whyItMatters": "In een moderne retrospectieve lezing vertoont deze passage een parallel met de intuïtie achter de turingtest, door open conversatie als maatstaf te gebruiken tussen een bezield artefact en een levende geest.",
+    "misconceptionCheck": "Gaat historisch over rabbijns ritueel en mystieke schepping, niet over techniek of formeel testen; dateert ongeveer een millennium vóór de middeleeuwse Praagse Golem-legenden."
+  },
+  "al-khwarizmi": {
+    "title": "Al-Khwārizmī & de etymologie van 'algoritme'",
+    "displayDate": "ca. 820 n.Chr.",
+    "summary": "Muḥammad ibn Mūsā al-Khwārizmī, een Perzische wiskundige verbonden aan de Abbasidische geleerdenkring die vaak het Huis der Wijsheid (Bayt al-Ḥikma) in Bagdad wordt genoemd, schreef Kitāb al-mukhtaṣar fī ḥisāb al-jabr wa-l-muqābala (omstreeks 1145 n.Chr. in het Latijn vertaald door Robert van Chester in Segovia en in Toledo door Gerard van Cremona) en een rekenkundig traktaat dat opent met 'Dixit Algorizmi' (Algoritmi de numero Indorum) — waaraan de informatica het woord 'algoritme' ontleent.",
+    "whyItMatters": "Zijn gelatiniseerde naam schonk de informatica het begrip 'algoritme' en verspreidde de Hindoe-Arabische positierekenkunde door middeleeuws Europa.",
+    "misconceptionCheck": "Systematische algoritmische procedures zelf zijn veel ouder en cultuuroverschrijdend (Babylonische, Egyptische, Griekse/euclidische en Indiase tradities). Historici discussiëren bovendien over het precieze institutionele karakter van het Huis der Wijsheid."
+  },
+  "banu-musa": {
+    "title": "Gebroeders Banū Mūsā: Boek van Vernuftige Werktuigen",
+    "displayDate": "ca. 850 n.Chr.",
+    "summary": "Drie in Bagdad werkzame broers — Muḥammad, Aḥmad en al-Ḥasan ibn Mūsā — documenteerden ca. 100 pneumatische, hydraulische en zelfregulerende mechanische apparaten (Kitāb al-Ḥiyal, ca. 830–850 n.Chr., vert. Donald R. Hill, 1979), waaronder een door waterkracht aangedreven automatische fluitspeler, bestuurd door verwisselbare pinnen op een draaiende cilinder.",
+    "whyItMatters": "Introduceerde vroege programmeerbare sequentiëring en automatische terugkoppelkleppen met twee standen.",
+    "misconceptionCheck": "Het beroemde aantal van 'ca. 100 apparaten' hoort bij de gebroeders Banū Mūsā (Kitāb al-Ḥiyal) en wordt geregeld ten onrechte toegeschreven aan al-Jazarī."
+  },
+  "al-jazari-1206": {
+    "title": "Al-Jazarī: Boek der Kennis van Vernuftige Mechanische Werktuigen",
+    "displayDate": "1206 n.Chr.",
+    "summary": "Badīʿ al-Zamān Abū al-ʿIzz ibn Ismāʿīl ibn al-Razzāz al-Jazarī, hofingenieur in het Artukidische Diyarbakır, documenteerde 50 mechanische werktuigen in zes categorieën (vert. Donald R. Hill, 1974), waaronder nokkenassen, krukasmechanismen, automatische handenwassende bedienden, nauwkeurige stromingsregelaars, de Olifantenklok (Met Museum folio 57.51.23) en een muzikale bootautomaat.",
+    "whyItMatters": "Demonstreerde mechanische gesloten-lus vloeistofregeling en fysiek gecodeerde gedragssequenties (regeltechniek, geen adaptieve of cognitieve AI).",
+    "misconceptionCheck": "Historici kennen het exacte geboortejaar van al-Jazarī NIET (vaak ten onrechte als '1136' vermeld), en zijn overgeleverde traktaat beschrijft 50 werktuigen in plaats van '100+' (dat getal hoort bij Banū Mūsā)."
+  },
+  "ramon-llull-1308": {
+    "title": "Ramon Llull: Ars generalis ultima & Ars brevis",
+    "displayDate": "1305–1308 n.Chr.",
+    "summary": "Catalaanse filosoof en franciscaanse tertiaris (ca. 1232–1316) die concentrische draaiende papieren schijven (volvelles) construeerde, voorzien van fundamentele begripssymbolen voor theologisch en apologetisch dispuut, waarmee mogelijke combinaties mechanisch zichtbaar werden gemaakt.",
+    "whyItMatters": "Een invloedrijk middeleeuws combinatorisch schema — ruim drie eeuwen later bestudeerd en aangehaald door Leibniz.",
+    "misconceptionCheck": "Voltooid in 1305–1308 (Ars brevis 1308; een eerdere Ars dateert uit ca. 1274), niet simpelweg '1300' zoals vaak wordt afgerond. Ontworpen voor theologische overtuiging, niet voor formele deductieve bewijsregels, rekenkunde of algemene computatie."
+  },
+  "descartes-1637": {
+    "title": "René Descartes: Verhandeling over de methode (Deel V)",
+    "displayDate": "1637 n.Chr.",
+    "summary": "Behandelde dieren als mechanische automaten (bête-machine) en stelde 'twee meest zekere toetsen' (deux moyens très-certains) voor: (1) creatief, open taalgebruik, en (2) de rede als universeel instrument dat zich aan alle omstandigheden kan aanpassen — terwijl automaten voor elke afzonderlijke handeling een aparte fysieke inrichting vereisen (AT VI 56–60; CSM I 139–140).",
+    "whyItMatters": "Formuleerde precies de filosofische hindernis — open taalgebruik en algemeenheid — die Alan Turing drie eeuwen later zou aanpakken.",
+    "misconceptionCheck": "Het lichaam-geestdualisme stelde machines voor als reflexmatige reageerders zonder algemeen begrip.",
+    "quote": "Zij zouden nooit woorden of andere tekens op zo'n wijze kunnen rangschikken als waartoe wij in staat zijn om onze gedachten aan anderen kenbaar te maken... (naar de Engelse vert. van John Veitch, 1901)"
+  },
+  "pascaline-1642": {
+    "title": "Blaise Pascals Pascaline",
+    "displayDate": "1642 n.Chr.",
+    "summary": "Mechanische, door tandwielen aangedreven optelmachine met een automatisch overdrachtsmechanisme voor betrouwbaar optellen en aftrekken.",
+    "whyItMatters": "Bewees tastbaar dat een mentale cognitieve taak (rekenen) kon worden uitbesteed aan levenloze metalen tandwielen.",
+    "misconceptionCheck": "Een gespecialiseerde rekenmachine, niet programmeerbaar of universeel inzetbaar."
+  },
+  "hobbes-1651": {
+    "title": "Thomas Hobbes: Leviathan (hfst. 5, Rede als rekenen)",
+    "displayDate": "1651 n.Chr.",
+    "summary": "Verwierp een immaterieel dualisme voor het denken zelf en definieerde de menselijke rede uitdrukkelijk als symbolisch rekenen met overeengekomen namen.",
+    "quote": "Want de rede is in deze zin niets anders dan rekenen (dat is: optellen en aftrekken) met de gevolgen van algemene namen waarover men het eens is geworden...",
+    "whyItMatters": "Het helderste 17e-eeuwse manifest van het computationalisme — de kernaanname achter de moderne cognitiewetenschap en AI.",
+    "misconceptionCheck": "Een gedurfde filosofische stelling zonder formele calculus of uitvoerende machine."
+  },
+  "leibniz-1666": {
+    "title": "Leibniz: De Arte Combinatoria & Calculus Ratiocinator",
+    "displayDate": "1666 n.Chr.",
+    "summary": "Geïnspireerd door Llull en Hobbes bouwde hij de Staffelrekenmachine (Stepped Reckoner), werkte hij binaire rekenkunde uit en stelde hij een universele formele taal (characteristica universalis) plus een mechanische redeneercalculus (calculus ratiocinator) voor.",
+    "quote": "Zouden er geschillen rijzen, dan zou er tussen twee filosofen niet meer behoefte aan dispuut zijn dan tussen twee boekhouders. Het zou immers volstaan hun griffels ter hand te nemen... en te zeggen: 'Calculemus!' [Laten we rekenen!]",
+    "whyItMatters": "Liep vooruit op formele kennisrepresentatie, automatisch stellingen bewijzen en symbolische AI.",
+    "misconceptionCheck": "Bleef een onvoltooid onderzoeksprogramma in plaats van een afgebouwde, werkende machine."
+  },
+  "leibniz-mill-1714": {
+    "title": "Leibniz' Monadologie, paragraaf 17 ('Het molenargument')",
+    "displayDate": "1714 n.Chr.",
+    "summary": "Vroeg lezers zich voor te stellen een denkende machine te vergroten tot het formaat van een windmolen en erin rond te lopen: men zou uitsluitend tandwielen zien die tegen andere tandwielen duwen — nimmer een waarneming of bewuste ervaring.",
+    "quote": "Stel dat er een machine bestond die zo was gebouwd dat zij dacht, voelde en waarnemingen had... dan zouden wij bij een bezoek aan haar binnenzijde slechts onderdelen vinden die elkaar voortduwen, maar nooit iets waaruit een waarneming te verklaren valt.",
+    "whyItMatters": "Leverde de eerste blijvende filosofische kritiek op machinebewustzijn — met directe echo's in het moderne Chinese-kamerdebat en het 'moeilijke probleem' van het bewustzijn.",
+    "misconceptionCheck": "Laat zien dat Leibniz mechanisch redeneren bepleitte, maar sceptisch bleef over de vraag of louter mechaniek qualia voortbrengt."
+  },
+  "bayes-1763": {
+    "title": "Thomas Bayes: Inverse kansberekening (Stelling van Bayes)",
+    "displayDate": "1763 n.Chr.",
+    "summary": "Postuum aan de Royal Society voorgedragen door Richard Price in de Philosophical Transactions, formuleerde Bayes' essay het bijstellen van de geloofwaardigheid van een hypothese op basis van waargenomen bewijs — samen met latere kleinstekwadratenmethoden en Markov-ketens een pijler van probabilistische machine learning.",
+    "whyItMatters": "Legde de wiskundige kern van bayesiaanse netwerken, statistische inferentie, onzekerheidsmodellering en moderne probabilistische machine learning.",
+    "misconceptionCheck": "Postuum gepubliceerd en later aanzienlijk veralgemeend door Pierre-Simon Laplace."
+  },
+  "jacquard-loom-1804": {
+    "title": "Joseph Marie Jacquard: Ponspatronen-weefgetouw",
+    "displayDate": "1804 n.Chr.",
+    "summary": "Stuurde complexe geweven zijdepatronen automatisch aan met verwisselbare kettingen van geperforeerde kaarten — waardoor de fysieke machine werd gescheiden van externe, uitwisselbare symbolische instructies.",
+    "whyItMatters": "Inspireerde rechtstreeks Babbages operatiekaarten, Lovelaces weefgetouwmetafoor en een eeuw van ponskaart-gegevensverwerking.",
+    "misconceptionCheck": "Voert vast opgeslagen patronen uit zonder vertakkingen of berekening van willekeurige toestanden."
+  },
+  "babbage-analytical": {
+    "title": "Charles Babbage: De Analytische Machine",
+    "displayDate": "Jaren 1830 (ca. 1837)",
+    "summary": "Ontwierp een door stoom aangedreven, universeel programmeerbare computer met een Store (geheugen), Mill (CPU/ALU), Operation Cards (instructies), Variable Cards (gegevens), voorwaardelijke vertakkingen en lussen.",
+    "whyItMatters": "Verschoof de techniek van rekenmachines voor één taak (Difference Engine) naar een universele, instructiegestuurde architectuur.",
+    "misconceptionCheck": "Werd tijdens Babbages leven nooit volledig gebouwd vanwege beperkingen in precisiebewerking en financiering."
+  },
+  "lovelace-1843": {
+    "title": "Ada Lovelace: Aantekeningen A–G bij de Analytische Machine",
+    "displayDate": "1843 n.Chr.",
+    "summary": "Gepubliceerd in Taylor's Scientific Memoirs (dl. 3, pp. 666–731) naast haar vertaling van de verhandeling van Luigi Menabrea. Aantekening G presenteert een lusgebaseerd algoritme voor bernoulligetallen, en Aantekening A maakt de sprong van rekenkunde naar algemene symboolmanipulatie (inclusief muziek).",
+    "quote": "We kunnen zeer treffend zeggen dat de Analytische Machine algebraïsche patronen weeft precies zoals het Jacquard-weefgetouw bloemen en bladeren weeft.",
+    "whyItMatters": "Zowel het visioen van universele symbolische AI als de formulering van 'Lady Lovelaces bezwaar': de machine heeft 'generlei aanspraak erop om zelf iets voort te brengen.'",
+    "misconceptionCheck": "Turing wijdde een apart onderdeel van zijn artikel uit 1950 aan het weerleggen van Lovelaces bezwaar met lerende machines. Historici debatteren bovendien over de aanduiding 'eerste programmeur', omdat Babbage eerdere ongepubliceerde rekenschetsen naliet voor de niet-gebouwde machine; Lovelaces Aantekening G is het eerste formeel gepubliceerde, geannoteerde lusgebaseerde algoritme."
+  },
+  "boole-1854": {
+    "title": "George Boole: The Laws of Thought",
+    "displayDate": "1847 / 1854 n.Chr.",
+    "summary": "Voortbouwend op The Mathematical Analysis of Logic (1847) hervormde hij de aristotelische logica tot een binaire algebra (EN, OF, NIET) die exacte algebraïsche vergelijkingen volgt.",
+    "whyItMatters": "Legde de wiskundige taal vast die in elke digitale processor, geheugencel en logische poort is geïmplementeerd.",
+    "misconceptionCheck": "Boole werkte zuiver wiskundig; op de elektrische implementatie moest 83 jaar worden gewacht, tot Shannons scriptie uit 1937."
+  },
+  "frege-1879": {
+    "title": "Gottlob Frege: Begriffsschrift",
+    "displayDate": "1879 n.Chr.",
+    "summary": "Schiep de moderne eerste-orde predicaatlogica met kwantoren (voor alle x, er bestaat een x) en een strikte relationele syntaxis.",
+    "whyItMatters": "Maakte wiskundige bewijzen, formele semantiek, automatisch stellingen bewijzen en moderne kennisgrafen uitdrukbaar.",
+    "misconceptionCheck": "Verreweg expressiever dan de op klassen gebaseerde syllogismen van Aristoteles."
+  },
+  "godel-1931": {
+    "title": "Kurt Gödel: Onvolledigheidsstellingen",
+    "displayDate": "1931 n.Chr.",
+    "summary": "Bewees dat elk consistent formeel axiomatisch systeem dat rijk genoeg is voor elementaire rekenkunde ware uitspraken bevat die binnen dat systeem niet bewijsbaar zijn.",
+    "whyItMatters": "Verbrijzelde Hilberts droom om alle wiskundige waarheid volledig te mechaniseren en dwong tot een formele definitie van berekenbaarheid.",
+    "misconceptionCheck": "Wordt vaak misbruikt om te beweren dat AI 'onmogelijk' is — een drogreden die Turing al in 1950 behandelde."
+  },
+  "church-1936": {
+    "title": "Alonzo Church: Lambdacalculus & onbeslisbaarheid",
+    "displayDate": "1936 n.Chr.",
+    "summary": "Formaliseerde onafhankelijk effectieve berekenbaarheid via zuivere anonieme functies (lambdacalculus) en bewees dat Hilberts Entscheidungsproblem geen algemene oplossing heeft.",
+    "whyItMatters": "Inspireerde rechtstreeks functionele programmeertalen, waaronder John McCarthy's Lisp (1958).",
+    "misconceptionCheck": "In rekenkracht equivalent aan turingmachines (de Church-Turing-hypothese)."
+  },
+  "turing-1936": {
+    "title": "Alan Turing: On Computable Numbers",
+    "displayDate": "1936–1937 n.Chr.",
+    "summary": "Ontvangen op 28 mei 1936 en gepubliceerd op 1 januari 1937 (Proc. LMS s2-42, pp. 230–265; DOI: 10.1112/plms/s2-42.1.230). Definieerde een abstracte, op band werkende rekenmachine en bewees dat één enkele universele turingmachine elke andere berekenbare procedure kan simuleren door de beschrijving ervan als gegevens in te lezen. (Naast de onafhankelijke formalisering door Emil Post.)",
+    "whyItMatters": "Leverde het theoretische fundament voor computers met opgeslagen programma's en op software gebaseerde AI.",
+    "misconceptionCheck": "Turing bouwde in 1936 geen elektronische AI — hij stelde de wiskundige grenzen en universaliteit van berekenbaarheid vast."
+  },
+  "shannon-1937": {
+    "title": "Claude Shannons masterscriptie aan MIT",
+    "displayDate": "1937 n.Chr.",
+    "summary": "'A Symbolic Analysis of Relay and Switching Circuits' bewees dat booleaanse algebra rechtstreeks overeenkomt met fysieke elektrische relaisschakelaars (gepubliceerd in AIEE Transactions, 1938).",
+    "whyItMatters": "De letterlijke technische brug die 19e-eeuwse symbolische logica omzette in digitale computerhardware.",
+    "misconceptionCheck": "Breed beschouwd als de invloedrijkste masterscriptie van de 20e eeuw, maar vaak weggelaten uit geschiedenissen van AI."
+  },
+  "mcculloch-pitts-1943": {
+    "title": "McCulloch & Pitts: Logische calculus van zenuwactiviteit",
+    "displayDate": "1943 n.Chr.",
+    "summary": "Modelleerden geïdealiseerde binaire neuronen met ongewogen exciterende ingangen (+1) en absolute inhiberende veto's in discrete tijdstappen (Bull. Math. Biophysics 5, pp. 115–133), en bewezen dat netwerken propositielogica kunnen uitvoeren.",
+    "whyItMatters": "Verenigde neurowetenschap en wiskundige logica — de geboorte van het concept van het kunstmatige neurale netwerk.",
+    "misconceptionCheck": "CRUCIALE CORRECTIE: Veel moderne AI-samenvattingen tonen hier anachronistisch Rosenblatts gewogen-somformule uit 1958. Het model uit 1943 had GEEN leerbare reële gewichten en GEEN trainingsalgoritme."
+  },
+  "wiener-1948": {
+    "title": "Norbert Wiener: Cybernetica",
+    "displayDate": "1948 n.Chr.",
+    "summary": "Verenigde terugkoppelingslussen, regeltheorie en communicatie bij zowel levende organismen als ontworpen machines.",
+    "whyItMatters": "Vormde rechtstreeks de robotica, adaptieve regeling, autonome navigatie en gesloten-lus bekrachtigingsleren (reinforcement learning).",
+    "misconceptionCheck": "Cybernetica en AI zijn geen onderling verwisselbare disciplines: cybernetica bestudeert bredere principes van regeling en communicatie bij organismen en machines, terwijl AI zich richt op intelligente vermogens. McCarthy muntte 'AI' mede om zijn project te onderscheiden van Wieners term."
+  },
+  "shannon-1948": {
+    "title": "Claude Shannon: Wiskundige theorie van de communicatie",
+    "displayDate": "juli & okt. 1948",
+    "summary": "Definieerde informatie kwantitatief in bits en introduceerde de shannon-entropie H(X) = -sum p(x) log2 p(x) (Bell System Technical Journal 27, pp. 379–423 juli & 623–656 oktober 1948) — van grote invloed op datacompressie, communicatie, statistische NLP en Shannons eigen werk aan schaakmachines.",
+    "whyItMatters": "Kruisentropie (cross-entropy) is precies de wiskundige verliesfunctie waarmee moderne grote taalmodellen worden getraind.",
+    "misconceptionCheck": "Meet statistische onzekerheid, geen semantische betekenis."
+  },
+  "hebb-1949": {
+    "title": "Donald Hebb: The Organization of Behavior",
+    "displayDate": "1949 n.Chr.",
+    "summary": "Stelde hebbaanse synaptische plasticiteit voor: herhaalde gelijktijdige activatie van verbonden neuronen versterkt hun synaptische verbinding.",
+    "whyItMatters": "Leverde het biologische leerprincipe dat ontbrak bij McCulloch & Pitts (1943) — en inspireerde neurale leerregels en hopfieldnetwerken.",
+    "misconceptionCheck": "Een biologisch postulaat in plaats van een volledig op gradiënten gebaseerd algoritme."
+  },
+  "turing-1950": {
+    "title": "Alan Turing: Computing Machinery and Intelligence",
+    "displayDate": "oktober 1950",
+    "summary": "Gepubliceerd in Mind (dl. 59, nr. 236, pp. 433–460). Verving 'Kunnen machines denken?' door het imitatiespel, weerlegde negen tegenwerpingen (onder meer Lovelace, Gödel en bewustzijn) en stelde voor een 'kindmachine' op te voeden via ervaring, beloning/straf en genetisch/evolutionair zoeken.",
+    "quote": "Ik stel voor de vraag te onderzoeken: 'Kunnen machines denken?'",
+    "whyItMatters": "Verschoof AI van metafysica naar empirische gedragstoetsing en anticipeerde op machine learning op basis van ervaring.",
+    "misconceptionCheck": "Turing beschouwde het imitatiespel als een pragmatische maatstaf, niet als een volledige definitie van bewustzijn."
+  },
+  "snarc-1951": {
+    "title": "Marvin Minsky & Dean Edmonds: SNARC",
+    "displayDate": "1951 n.Chr.",
+    "summary": "Aan Princeton gebouwd door Marvin Minsky en Dean Edmonds uit 40 elektronenbuizen en koppelingen om een stochastische, analoge doolhofoplosser met bekrachtigingsleren te simuleren (een 'virtuele rat').",
+    "whyItMatters": "Breed beschouwd als de eerste gebouwde hardwarematige leermachine op basis van een neuraal netwerk.",
+    "misconceptionCheck": "Vast bedrade analoge machine — lang vóór universele digitale GPU-training."
+  },
+  "dartmouth-1955": {
+    "title": "Het Dartmouth-voorstel (Formele naamgeving van AI)",
+    "displayDate": "31 aug. 1955 / zomer 1956",
+    "summary": "John McCarthy (Dartmouth), Marvin Minsky (Harvard), Nathaniel Rochester (IBM) en Claude Shannon (Bell Labs) stelden een 2 maanden durende studie met 10 onderzoekers voor waarin zij de term 'artificial intelligence' (kunstmatige intelligentie) muntten. Zij merkten op dat computers al over aanzienlijke rekenkracht beschikten, maar stelden dat onderzoekers nog niet wisten hoe zij die konden programmeren om tot intelligent gedrag te komen. Tot de betrokkenen behoorden Newell, Simon, Samuel, Ray Solomonoff en Oliver Selfridge.",
+    "quote": "Wij stellen voor dat in de zomer van 1956 aan Dartmouth College in Hanover, New Hampshire, een studie van 2 maanden met 10 personen wordt uitgevoerd naar kunstmatige intelligentie. De studie moet uitgaan van het vermoeden dat elk aspect van leren of enig ander kenmerk van intelligentie in principe zo nauwkeurig kan worden beschreven dat er een machine kan worden gemaakt die het simuleert.",
+    "whyItMatters": "Vestigde AI formeel als een zelfstandige wetenschappelijke onderzoeksdiscipline met taal, abstractie, probleemoplossing en zelfverbetering op de agenda.",
+    "misconceptionCheck": "Het voorstel en de naam dateren van 31 augustus 1955 (herdrukt in AI Magazine 27(4), winter 2006); de workshop zelf vond plaats in de zomer van 1956."
+  },
+  "logic-theorist-1956": {
+    "title": "Newell, Simon & J. Cliff Shaw: De Logic Theorist",
+    "displayDate": "1955–1956 n.Chr.",
+    "summary": "Symbolisch heuristisch zoekprogramma (RAND Corporation Paper P-868, herzien op 12 juli 1956) dat 38 van de eerste 52 stellingen uit hoofdstuk 2 van Russells en Whiteheads Principia Mathematica bewees.",
+    "whyItMatters": "Alom gevierd als het eerste werkende AI-programma, waarmee symbolische AI ('GOFAI') werd gelanceerd naast de General Problem Solver uit 1959.",
+    "misconceptionCheck": "De ontwikkeling begon eind 1955; het programma werd gepresenteerd op de Dartmouth-workshop van 1956."
+  },
+  "lisp-1958": {
+    "title": "John McCarthy: Programmeertaal Lisp",
+    "displayDate": "1958 / 1960 n.Chr.",
+    "summary": "Ontwikkeld aan MIT in directe aansluiting op Church' lambdacalculus (CACM 3(4), pp. 184–195, 1960), met introductie van recursieve lijstverwerking, S-expressies, universele eval en garbage collection.",
+    "whyItMatters": "Werd gedurende ruim drie decennia de lingua franca van AI-laboratoria.",
+    "misconceptionCheck": "Beïnvloedt nog altijd het moderne functionele programmeren en metaprogrammeren volgens het principe 'code als gegevens'."
+  },
+  "rosenblatt-1958": {
+    "title": "Frank Rosenblatt: Het perceptron",
+    "displayDate": "november 1958",
+    "summary": "Introduceerde leerbare reële gewichten, een biasterm en een door fouten aangestuurde updateregel (Psychological Review 65(6), pp. 386–408), zodat machines lineaire classificatoren konden leren uit gelabelde voorbeelden.",
+    "whyItMatters": "Eerste praktische algoritmische brug van de logica van McCulloch en Pitts naar trainbare statistische neurale netwerken.",
+    "misconceptionCheck": "Sensationele krantenberichten beloofden 'bewuste' machines — wat de felle theoretische tegenreactie van 1969 uitlokte."
+  },
+  "samuel-1959": {
+    "title": "Arthur Samuel: Dammen & 'machine learning'",
+    "displayDate": "1959 n.Chr.",
+    "summary": "IBM-onderzoeker wiens damprogramma gestaag beter werd door tegen zichzelf te spelen en bordposities te evalueren — waarmee de term 'machine learning' populair werd.",
+    "whyItMatters": "Toonde empirisch aan dat programma's kunnen leren hun eigen programmeurs te overtreffen.",
+    "misconceptionCheck": "Vroeg tabulair/heuristisch leren van gewichten, geen diepe neurale netwerken."
+  },
+  "dendral-1965": {
+    "title": "DENDRAL (Eerste grote expertsysteem)",
+    "displayDate": "1965–jaren 1970",
+    "summary": "Aan Stanford ontwikkeld door Feigenbaum, Buchanan en Lederberg om molecuulstructuren af te leiden uit massaspectrometriegegevens met expliciete regels van domeinexperts.",
+    "whyItMatters": "Bewees dat afgebakende domeinkennis plus symbolische inferentie ongeoefende beginners kon overtreffen bij echte wetenschappelijke taken.",
+    "misconceptionCheck": "Werd tot ver in de jaren 1970 verder uitgebreid — niet strikt afgerond in 1970."
+  },
+  "eliza-1966": {
+    "title": "Joseph Weizenbaum: ELIZA",
+    "displayDate": "1966 n.Chr.",
+    "summary": "Op patroonherkenning gebaseerde scriptengine aan MIT (beroemd geworden met de 'DOCTOR'-persona van een rogeriaanse therapeut) die verrassend overtuigende gespreksantwoorden genereerde.",
+    "whyItMatters": "Schiep de eerste beroemde chatbot — en legde het 'ELIZA-effect' bloot: mensen projecteren moeiteloos empathie en een geest op oppervlakkige tekstsjablonen.",
+    "misconceptionCheck": "Had nul semantisch begrip; Weizenbaum zelf werd een uitgesproken criticus van antropomorfe AI-claims.",
+    "quote": "Gebruiker: \"Ik voel me eenzaam.\" → ELIZA (DOCTOR): \"Waarom voel je je eenzaam?\" (illustratieve sjabloontransformatie)"
+  },
+  "shakey-1966": {
+    "title": "SRI International: Shakey de robot",
+    "displayDate": "1966–1972 n.Chr.",
+    "summary": "Eerste mobiele robot die waarneming, symbolische wereldmodellering, logische planning (STRIPS) en fysieke navigatie integreerde — en tevens de aanleiding vormde voor de ontwikkeling van het A*-zoekalgoritme.",
+    "whyItMatters": "Bracht rechtstreeks de autonome robotica voort en klassieke planningspijplijnen die vandaag de dag nog bij padvinding worden gebruikt.",
+    "misconceptionCheck": "Extreem traag in real time: hij pauzeerde minutenlang tussen acties om plannen uit te rekenen op mainframes ter grootte van een kamer."
+  },
+  "minsky-papert-1969": {
+    "title": "Minsky & Papert: Perceptrons",
+    "displayDate": "1969 n.Chr.",
+    "summary": "Bewezen wiskundig dat enkellaagse perceptrons geen niet-lineair scheidbare functies zoals XOR (exclusieve OF) kunnen oplossen.",
+    "whyItMatters": "Bevroor de financiering van onderzoek naar neurale netwerken meer dan tien jaar lang, waardoor symbolische AI de hele jaren 1970 institutioneel domineerde.",
+    "misconceptionCheck": "Het bewijs beperkte uitsluitend enkellaagse perceptrons — meerlaagse netwerken overwinnen XOR, zodra backpropagation zijn intrede deed."
+  },
+  "lighthill-1973": {
+    "title": "Het rapport van Sir James Lighthill & de eerste AI-winter",
+    "displayDate": "juli 1972 / 1973 n.Chr.",
+    "summary": "In opdracht van de Britse Science Research Council stelde Lighthill een 'combinatorische explosie' vast — algoritmen uit speelgoedwerelden stortten in zodra zij werden opgeschaald naar de complexiteit van de echte wereld — wat leidde tot Britse en Amerikaanse bezuinigingen (ca. 1973–1980).",
+    "whyItMatters": "De eerste systemische confrontatie in de AI tussen opgeblazen beloften en de wiskundige en hardwarematige realiteit.",
+    "misconceptionCheck": "Opgesteld in juli 1972 en formeel gepubliceerd in Artificial Intelligence: A Paper Symposium (1973)."
+  },
+  "searle-chinese-room-1980": {
+    "title": "John Searle: Het Chinese-kamerargument",
+    "displayDate": "1980 n.Chr.",
+    "summary": "In Behavioral and Brain Sciences (3(3), pp. 417–457) stelde Searle zich een Engelstalige persoon in een kamer voor die Chinese symbolen uitsluitend aan de hand van een Engelstalig regelboek manipuleert — met vloeiende antwoorden maar zonder enig begrip.",
+    "whyItMatters": "Scherpte het onderscheid aan tussen 'zwakke AI' (nuttige simulatie) en 'sterke AI' (echt semantisch begrip en bewustzijn), in navolging van Leibniz' molen uit 1714.",
+    "misconceptionCheck": "Blijft fel omstreden; critici stellen dat het gehele systeem van kamer plus regels begrijpt, niet alleen de bediende."
+  },
+  "xcon-1980": {
+    "title": "XCON (R1) & de bloei van expertsystemen",
+    "displayDate": "1980–1987 n.Chr.",
+    "summary": "Commercieel op regels gebaseerd systeem bij DEC voor het configureren van VAX-computers, naast het Japanse Fifth Generation Project (1982) en Stanfords MYCIN (medische diagnose en behandeladvies) — totdat kwetsbare onderhoudskosten en de ineenstorting van de Lisp-machinemarkt de tweede AI-winter inluidden (ca. 1987–1993).",
+    "whyItMatters": "Toonde commerciële AI-waarde in smalle domeinen, terwijl het bewees dat met de hand gecodeerde ALS-DAN-regels tegen een onhoudbare onderhoudsmuur aanlopen.",
+    "misconceptionCheck": "Beide winters kwamen voort uit een kloof tussen economische verwachtingen en de beschikbare rekenkracht, gegevens en algoritmen."
+  },
+  "hopfield-1982": {
+    "title": "John Hopfield: Associatieve geheugennetwerken",
+    "displayDate": "1982 n.Chr.",
+    "summary": "Bracht recurrente neurale netwerken in verband met spinglas-energielandschappen uit de statistische fysica en liet zien dat netwerken patronen opslaan en reconstrueren als energieminima.",
+    "whyItMatters": "Gaf neuraal rekenen via de natuurkunde een nieuwe impuls — bekroond met een deel van de Nobelprijs voor Natuurkunde 2024.",
+    "misconceptionCheck": "Verbond natuurkunde rechtstreeks met machine learning, naast Hintons boltzmannmachines."
+  },
+  "backprop-1986": {
+    "title": "Herleving van backpropagation (Nature 323)",
+    "displayDate": "9 oktober 1986",
+    "summary": "Rumelhart, Hinton en Williams toonden aan dat meerlaagse neurale netwerken automatisch interne kenmerkrepresentaties leren door foutgradiënten terug te propageren (Nature 323, pp. 533–536, 9 okt. 1986; DOI: 10.1038/323533a0). Zij werkten naast Yoshua Bengio, Terrence Sejnowski en Judea Pearl in de neurale en probabilistische opleving.",
+    "whyItMatters": "Maakte het trainen van diepe neurale netwerken mogelijk — en blijft het centrale optimalisatie-algoritme van moderne AI.",
+    "misconceptionCheck": "In 1986 gepopulariseerd, niet voor het eerst uitgevonden; bouwde voort op omgekeerde automatische differentiatie door Seppo Linnainmaa (1970) en Paul Werbos' proefschrift aan Harvard, Beyond Regression (1974)."
+  },
+  "lecun-cnn-1989": {
+    "title": "Yann LeCun: Backprop-CNN's voor postcodes",
+    "displayDate": "1989 n.Chr.",
+    "summary": "Paste backpropagation toe op convolutionele neurale netwerken (CNN's) bij Bell Labs om handgeschreven postcijfers te herkennen — wat later uitmondde in LeNet-5.",
+    "whyItMatters": "Demonstreerde praktische visuele patroonherkenning in de echte wereld zonder met de hand ontworpen randdetectoren.",
+    "misconceptionCheck": "Voorloper van het op GPU's opgeschaalde AlexNet (2012)."
+  },
+  "deep-blue-1997": {
+    "title": "IBM Deep Blue verslaat Garri Kasparov",
+    "displayDate": "11 mei 1997",
+    "summary": "Won de zesdelige revanchematch in New York (3,5–2,5: 2 overwinningen, 1 nederlaag, 3 remises) tegen de regerend wereldkampioen schaken met gespecialiseerde schaak-ASIC's die ca. 200 miljoen stellingen per seconde evalueerden (Campbell, Hoane & Hsu, Artificial Intelligence 134, 2002).",
+    "whyItMatters": "Een symbolische en zoekgebaseerde mijlpaal die bewees dat machines het menselijke topniveau kunnen overtreffen in een strategisch spel met volledige informatie.",
+    "misconceptionCheck": "Steunde op handmatig ontworpen heuristisch zoeken en maatwerkhardware — niet op algemeen leren of neurale intuïtie."
+  },
+  "lstm-1997": {
+    "title": "Hochreiter & Schmidhuber: LSTM-netwerken",
+    "displayDate": "1997 n.Chr.",
+    "summary": "Introduceerden met poorten geregelde geheugencellen die het probleem van de verdwijnende gradiënt (vanishing gradient) bij lange sequentiële gegevens aanzienlijk verminderden (Neural Computation 9(8), pp. 1735–1780).",
+    "whyItMatters": "Dreef twee decennia lang wereldwijd spraakherkenning, automatische vertaling en smartphones aan, voorafgaand aan Transformers.",
+    "misconceptionCheck": "Bleef een sequentiële, stap-voor-stap berekening, wat massaal parallelle training beperkte."
+  },
+  "imagenet-2009": {
+    "title": "ImageNet (Fei-Fei Li e.a.)",
+    "displayDate": "2009 n.Chr.",
+    "summary": "Bracht miljoenen door mensen gelabelde webafbeeldingen over duizenden objectcategorieën samen als een openbare benchmark voor computervisie.",
+    "whyItMatters": "Leverde de ontbrekende datapijler naast algoritmen (1986) en GPU-hardware — en katalyseerde zo de revolutie in deep learning.",
+    "misconceptionCheck": "Verschoof de AI-cultuur naar grote, gestandaardiseerde datasets en open benchmarking."
+  },
+  "alexnet-2012": {
+    "title": "AlexNet & het tijdperk van deep learning (NeurIPS 25)",
+    "displayDate": "2012 n.Chr.",
+    "summary": "Krizhevsky, Sutskever en Hinton trainden een met GPU's versnelde diepe CNN van ca. 60 miljoen parameters (650.000 neuronen; 5 convolutionele + 3 volledig verbonden lagen) op ImageNet en behaalden een top-5-testfout van 15,3% — waarmee de nummer twee (26,2%) ver achter zich werd gelaten.",
+    "whyItMatters": "Bewees dat bestaande backpropagation-wiskunde + enorme datasets + parallelle GPU-rekenkracht plotse kwalitatieve doorbraken opleveren.",
+    "misconceptionCheck": "Ontstak de huidige AI-golf niet door een volstrekt nieuw algoritme, maar door de convergentie van hardware, data en algoritmen."
+  },
+  "word2vec-2013": {
+    "title": "Word2Vec & dichte vectorembeddings",
+    "displayDate": "2013 n.Chr.",
+    "summary": "Mikolov e.a. toonden aan dat woorden kunnen worden ingebed in continue vectorruimten w in R^d waarin semantische analogieën zich gedragen als lineaire rekenkunde (koning - man + vrouw ≈ koningin).",
+    "whyItMatters": "Verving kwetsbare discrete woord-ID's door meetkundige betekenisrepresentaties die essentieel zijn voor moderne LLM's.",
+    "misconceptionCheck": "Statische embeddings kenden één vector per woord toe; Transformers (2017) voegden contextafhankelijke betekenis toe."
+  },
+  "alphago-2016": {
+    "title": "AlphaGo beheerst Go (Nature 529)",
+    "displayDate": "28 januari 2016",
+    "summary": "DeepMind combineerde diepe beleids- en waardeneurale netwerken met Monte Carlo-boomzoeken en bekrachtigingsleren door zelfspel om 18-voudig wereldkampioen Lee Sedol te verslaan.",
+    "whyItMatters": "Veroverde een bordspel waarvan de zoekruimte brute-krachtbenaderingen zoals Deep Blue overstelpt.",
+    "misconceptionCheck": "Leerde strategische intuïtie via zelfspel in plaats van met de hand opgestelde schaakregels."
+  },
+  "transformer-2017": {
+    "title": "Attention Is All You Need (Transformer)",
+    "displayDate": "juni 2017",
+    "summary": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser en Illia Polosukhin (NeurIPS 30, pp. 5998–6008; doi:10.48550/arXiv.1706.03762) vervingen recurrentie door paralleliseerbare multi-head zelfaandacht (self-attention).",
+    "whyItMatters": "De ene verenigende architectuur achter moderne LLM's, multimodale systemen, codeeragenten en AlphaFold 2.",
+    "misconceptionCheck": "Bouwde voort op eerdere aandachtsmechanismen (Bahdanau 2014); de doorbraak was het volledig loslaten van recurrentie ten gunste van schaalbaarheid."
+  },
+  "gpt1-bert-2018": {
+    "title": "GPT-1 & BERT (Het pretrainingsparadigma)",
+    "displayDate": "2018 n.Chr.",
+    "summary": "OpenAI's GPT-1 (Radford e.a., 'Improving Language Understanding by Generative Pre-Training') gebruikte autoregressieve unidirectionele pretraining; Googles BERT (Devlin e.a., arXiv:1810.04805) introduceerde bidirectionele gemaskeerde taalmodellering — beide verfijnd (fine-tuned) voor vervolgtaken.",
+    "whyItMatters": "Vestigde het funderingsmodel-paradigma: 'eenmaal vooraf trainen op webschaaltekst, overal aanpassen'.",
+    "misconceptionCheck": "BERT domineerde aanvankelijk de benchmarks, totdat massale autoregressieve schaling het momentum verschoof naar decoder-only modellen."
+  },
+  "gpt3-2020": {
+    "title": "GPT-3: Few-shot schaling (175 miljard parameters)",
+    "displayDate": "mei 2020",
+    "summary": "Brown e.a. (arXiv:2005.14165) lieten zien dat het opschalen van een Transformer-taalmodel naar 175 miljard parameters few-shot in-context learning mogelijk maakt — waardoor gebruikers via prompts taken kunnen uitvoeren als vertalen, code schrijven, tekst samenvatten, vragen beantwoorden en nieuwe patronen herkennen zonder de gewichten aan te passen.",
+    "whyItMatters": "Onthulde emergente algemeenheid uit louter schaal, en hertekende de AI-economie en onderzoeksprioriteiten.",
+    "misconceptionCheck": "Ruwe volgend-tokenvoorspellers weigerden nog altijd betrouwbaar instructies op te volgen totdat RLHF zijn intrede deed."
+  },
+  "alphafold-2021": {
+    "title": "AlphaFold 2 kraakt eiwitvouwing (Nature 596)",
+    "displayDate": "juli 2021",
+    "summary": "Jumper, Hassabis e.a. (pp. 583–589) behaalden met meetkundige aandacht een bijna-experimentele benchmarknauwkeurigheid bij het voorspellen van 3D-structuren van veel monomere eiwitten in CASP14.",
+    "whyItMatters": "Transformeerde de structurele biologie door een 50 jaar oude benchmarkuitdaging in de computationele voorspelling van eiwitstructuren te kraken.",
+    "misconceptionCheck": "Toont aan dat moderne AI veel verder reikt dan chatbots en doordringt in fundamentele wetenschappelijke ontdekkingen. De voorspellingsnauwkeurigheid verschilt per context en vervangt niet de experimentele bepaling van eiwitdynamiek, conformatie-ensembles, ongeordende gebieden of alle macromoleculaire interacties."
+  },
+  "instructgpt-2022": {
+    "title": "InstructGPT, RLHF & lancering van ChatGPT",
+    "displayDate": "mrt. / 30 nov. 2022",
+    "summary": "Ouyang e.a. (arXiv:2203.02155) stemden LLM's af met bekrachtigingsleren uit menselijke feedback (RLHF). Op 30 november 2022 lanceerde OpenAI ChatGPT voor het grote publiek.",
+    "whyItMatters": "Veranderde vooraf getrainde sequentievoorspellers in betrouwbare gespreksassistenten met een historisch snelle wereldwijde adoptie.",
+    "misconceptionCheck": "LLM's halen geen vooraf geschreven antwoorden uit een database; zij samplen tokenverdelingen via geleerde gewichten."
+  },
+  "nobels-2024": {
+    "title": "Nobelprijzen 2024 voor Natuurkunde & Scheikunde",
+    "displayDate": "oktober 2024",
+    "summary": "John Hopfield en Geoffrey Hinton wonnen de Nobelprijs voor Natuurkunde voor fundamentele ontdekkingen op het gebied van neurale netwerken; Demis Hassabis en John Jumper deelden de helft van de Nobelprijs voor Scheikunde voor het voorspellen van eiwitstructuren (AlphaFold2, onthuld in 2020 / Nature 2021) naast David Baker voor computationeel eiwitontwerp.",
+    "whyItMatters": "Bekroonde decennia van interdisciplinaire neurale computatie met de hoogste institutionele eer in de wetenschap.",
+    "misconceptionCheck": "Erkende statistische fysica, deep learning en structurele biologie — geen commerciële hypecycli."
+  },
+  "openai-o1-2024": {
+    "title": "OpenAI o1 & schaling van redeneren tijdens testtijd",
+    "displayDate": "september 2024",
+    "summary": "Geïntroduceerd op 12 september 2024 (o1-preview en o1-mini), trainde OpenAI de o1-reeks met grootschalig bekrachtigingsleren om een uitgebreide interne gedachteketen (chain of thought) uit te voeren — door te overwegen, alternatieven te proberen en fouten te ontdekken voordat definitieve antwoorden worden gegeven op complexe wiskunde (bijv. AIME), natuurwetenschap en competitief programmeren (Codeforces).",
+    "whyItMatters": "Verschoof de voornaamste schalingsas aan de voorhoede van uitsluitend pretrainingsgrootte naar adaptieve rekenkracht tijdens inferentie.",
+    "misconceptionCheck": "Redeneren met gedachteketens vermindert bepaalde logische fouten, maar elimineert hallucinaties niet en waarborgt geen formele correctheid."
+  },
+  "deepseek-r1-2025": {
+    "title": "RLVR & redeneren tijdens testtijd (DeepSeek-R1-Zero & R1)",
+    "displayDate": "jan. / 18 sept. 2025",
+    "summary": "DeepSeek-AI (corresponderend auteur: Wenfeng Liang; arXiv:2501.12948; Nature dl. 645, afl. 8081, pp. 633–638, 18 sept. 2025; DOI: 10.1038/s41586-025-09422-z) onderscheidde twee modellen: DeepSeek-R1-Zero paste grootschalig bekrachtigingsleren (GRPO) rechtstreeks toe op het basismodel zonder voorafgaande gesuperviseerde fine-tuning (SFT), wat emergente zelfreflectie en verificatie liet zien (met gebreken in leesbaarheid en taalmenging), terwijl DeepSeek-R1 een meertraps pijplijn gebruikte met cold-start SFT-data, redeneer-RL, rejection sampling met SFT en afsluitende algemene RL.",
+    "whyItMatters": "Toonde aan dat bekrachtigingsleren met verifieerbare beloningen (RLVR) in R1-Zero redeneergedrag kan oproepen zonder door mensen gelabelde redeneertrajecten, en demonstreerde in R1 een effectief meertraps recept voor open-weight redeneermodellen.",
+    "misconceptionCheck": "Haal de twee modellen niet door elkaar: R1-Zero gebruikte zuivere RL rechtstreeks vanaf het basismodel zonder eerdere SFT, terwijl R1 cold-start SFT, rejection sampling en meertraps training toevoegde. Slaat conceptueel een brug tussen formele verificatie en geleerde neurale gewichten."
+  },
+  "un-ai-panel-2026": {
+    "title": "Onafhankelijk Internationaal Wetenschappelijk AI-panel van de VN",
+    "displayDate": "26 aug. 2025 / 12 feb. 2026",
+    "summary": "Opgericht op 26 augustus 2025 krachtens resolutie A/RES/79/325 van de Algemene Vergadering van de VN (bij consensus aangenomen, voortkomend uit het Global Digital Compact). De Vergadering benoemde op 12 februari 2026 formeel 40 onafhankelijke multidisciplinaire leden voor een termijn van 3 jaar op persoonlijke titel in het niet-militaire domein, naast de Global Dialogue on AI Governance (met Yoshua Bengio en Maria Ressa op 3 maart 2026 gekozen als eerste covoorzitters).",
+    "whyItMatters": "Markeert de geboorte van een internationaal wetenschappelijk beoordelingsorgaan naar IPCC-model dat specifiek aan AI is gewijd.",
+    "misconceptionCheck": "Een adviserend wetenschappelijk orgaan, geen afdwingbare mondiale regelgevende autoriteit."
+  },
+  "frontier-2026": {
+    "title": "Stanford HAI 2026 AI Index & mondiale convergentie",
+    "displayDate": "april 2026",
+    "summary": "Volgens de 9e editie van het AI Index Report 2026 (arXiv:2606.15708): de adoptie van AI in organisaties bereikt 88%, GenAI haalt binnen drie jaar ca. 53% adoptie onder de bevolking (sneller dan de vroege adoptiecurves van pc of internet; 4 op de 5 universiteitsstudenten gebruikt het regelmatig), de benchmarkkloof tussen de VS en China krimpt in maart 2026 tot 2,7% (Anthropic, xAI, Google, OpenAI, Alibaba en DeepSeek dicht bij elkaar), de private investeringen in 2025 bedragen $ 285,9 mld. in de VS tegenover $ 12,4 mld. in China ($ 581,7 mld. wereldwijd zakelijk), China bezit 69,7% van de AI-octrooiaanvragen en -verleningen, en de industrie bouwt >90% van de opmerkelijke frontiermodellen (ca. 59 VS tegenover ca. 35 China).",
+    "whyItMatters": "Documenteert de wereldwijde institutionalisering van AI naast een 'gekartelde grens' ('jagged frontier') — waar programmeren op SWE-bench Verified verzadiging nadert, terwijl modellen nog steeds fouten maken bij eenvoudig fysiek redeneren zoals het aflezen van analoge klokken.",
+    "misconceptionCheck": "Een 'gekartelde grens': topmodellen naderen verzadiging op SWE-bench Verified en op wetenschaps- en codeerbenchmarks op promotieniveau, maar falen nog steeds ongeveer de helft van de tijd bij eenvoudige contextuele taken zoals het betrouwbaar aflezen van een analoge klok."
+  },
+  "alphaevolve-2025": {
+    "title": "AlphaEvolve (Evolutionaire algoritmische ontdekking)",
+    "displayDate": "16 juni 2025",
+    "summary": "Google DeepMind bracht AlphaEvolve uit (arXiv:2506.13131), een door Gemini aangedreven evolutionaire codeeragent gekoppeld aan geautomatiseerde evaluatoren. Bij ruim 50 open wiskundige optimalisatietaken ontdekte het systeem een tensordecompositie van rang 48 voor 4×4-matrixvermenigvuldiging over de complexe getallen (een verbetering ten opzichte van Strassens grens van 49 uit 1969 in de niet-commutatieve setting) en verhoogde het de bekende ondergrens voor het 11-dimensionale kusgetal (kissing number) van 592 naar 593.",
+    "whyItMatters": "Demonstreerde dat het koppelen van LLM's aan deterministische geautomatiseerde verifieerders echte algoritmische en wiskundige ontdekkingen mogelijk maakt die verder gaan dan patroonimitatie.",
+    "misconceptionCheck": "Het resultaat van rang 48 voor 4×4 geldt voor complexwaardige tensordecomposities (in vervolgonderzoek later uitgebreid naar andere lichamen) — geen algemeen bewijs voor de optimale matrixvermenigvuldigingsexponent ω."
+  },
+  "imo-formal-math-2025": {
+    "title": "IMO-goudniveau & in Lean 4 formeel geverifieerde wiskunde",
+    "displayDate": "2025–2026",
+    "summary": "Voortbouwend op eerdere olympiadesystemen bereikten gespecialiseerde wiskundige AI-systemen — met name Harmonics Aristotle, dat informeel redeneren combineert met Lean 4-bewijszoeken en meetkundeoplossers, naast pijplijnen van DeepMind — formeel geverifieerde prestaties op het niveau van een gouden medaille op de Internationale Wiskunde Olympiade (IMO) en begonnen zij met geautomatiseerde aanvallen op open Erdős-problemen (waaronder Probleem 728 en het eenheidsafstandsvermoeden uit 1946).",
+    "whyItMatters": "Verschoof AI-wiskunde van ongeverifieerde prozaoplossingen die risico lopen op subtiele hallucinaties naar machinaal gecontroleerde bewijzen die tot op de fundamentele axioma's zijn geverifieerd.",
+    "misconceptionCheck": "Een succesvolle controle door een formele bewijsverifieerder waarborgt de logische consistentie van de gecodeerde uitspraak, maar blijft afhankelijk van een getrouwe vertaling van de oorspronkelijke probleemstelling."
+  },
+  "alphagenome-2026": {
+    "title": "AlphaGenome (Voorspelling van regulatoire DNA-varianten)",
+    "displayDate": "juni 2025 / 28 jan. 2026",
+    "summary": "In Nature (dl. 649, afl. 8099, pp. 1206–1218; DOI: 10.1038/s41586-025-10014-0; preprint 25 juni 2025) introduceerden Avsec, Latysheva, Hassabis, Kohli en collega's een uniform sequentiemodel dat tot één miljoen DNA-basenparen verwerkt om de regulatoire effecten van enkel-nucleotidevarianten over uiteenlopende biologische modaliteiten te voorspellen.",
+    "whyItMatters": "Breidde de AI-revolutie in de moleculaire biologie uit van de vouwing van afzonderlijke eiwitten (AlphaFold 2) naar regulatoire sequentiemodellering op genoomschaal.",
+    "misconceptionCheck": "Net als bij AlphaFold 2 versnellen in-silicovoorspellingen van varianteffecten de hypothesevorming en prioritering, zonder klinische of experimentele validatie in het natte laboratorium te vervangen."
+  },
+  "un-global-dialogue-2026": {
+    "title": "Eerste VN Global Dialogue on AI Governance",
+    "displayDate": "6–7 juli 2026",
+    "summary": "Bijeengeroepen in Palexpo in Genève krachtens resolutie A/RES/79/325 van de Algemene Vergadering van de VN (naast het WSIS Forum en de ITU AI for Good Global Summit), bracht de eerste Dialogue meer dan 3.000 deelnemers en 163 nationale delegaties samen — onder covoorzitterschap van El Salvador en Estland — om te beraadslagen over duurzame ontwikkeling, capaciteitskloven, veiligheid en mensenrechten.",
+    "whyItMatters": "Operationaliseerde naast het Wetenschappelijk Panel het eerste universele, door lidstaten geleide multilaterale forum dat specifiek is gewijd aan internationale AI-governance.",
+    "misconceptionCheck": "Een niet-bindend diplomatiek dialoogplatform en geen afdwingbaar mondiaal verdrag of vergunningverlenende toezichthouder."
+  },
+  "eu-ai-act-enforcement-2026": {
+    "title": "Kernhandhavingsgolf van de EU AI-verordening (art. 50 & GPAI)",
+    "displayDate": "2 augustus 2026",
+    "summary": "Krachtens Verordening (EU) 2024/1689 traden kernverplichtingen op 2 augustus 2026 actief in handhaving: de transparantieregels van artikel 50 (bekendmaking van AI-interactie, machineleesbare markering van synthetische uitvoer, deepfakelabeling; overgangsregeling voor bestaande systemen tot 2 dec. 2026) en volledige handhavingsbevoegdheden van het Europees AI-bureau over aanbieders van AI-modellen voor algemene doeleinden (GPAI), ondersteund door boetes tot € 15 miljoen of 3% van de wereldwijde omzet.",
+    "whyItMatters": "Markeerde de overgang van vrijwillige toezeggingen rond AI-veiligheid naar bindende, wettelijke handhaving op continentschaal met technische transparantiemandaten.",
+    "misconceptionCheck": "Verschillende bepalingen werden volgens afzonderlijke tijdschema's gefaseerd ingevoerd (verboden, GPAI-regels, artikel 50 en verplichtingen voor hoog risico); niet elke clausule trad op dezelfde datum in werking."
+  },
+  "navier-stokes-lean-2026": {
+    "title": "Navier–Stokes-claim & het debat over autoformalisering in Lean",
+    "displayDate": "8 sept. / 6 okt. 2026",
+    "summary": "Op 8 september 2026 maakte OpenAI bekend dat parallelle autonome agenten een voorgesteld bewijs voor een eindige-tijdsingulariteit bij oncomprimeerbare 3D-Navier–Stokes-stromingen onder gladde aandrijving hadden geproduceerd, vergezeld van een Lean-formalisering. Op 6 oktober 2026 betoogden Bastounis, Circelli en Hansen (arXiv:2610.08144) dat het gecompileerde Lean-bewijs door autoformaliseringsfouten semantisch niet overeenkwam met het manuscript in natuurlijke taal.",
+    "whyItMatters": "Legde een van de bepalende kentheoretische lessen van de wiskunde in het AI-tijdperk bloot: dat een formeel bewijs compileert, garandeert niet dat het de beoogde informele stelling bewijst.",
+    "misconceptionCheck": "De status blijft betwist en onbevestigd als oplossing van het Millenniumprijsprobleem; deze mijlpaal illustreert zowel multi-agent wiskundige ambitie als de semantische kloof bij autoformalisering."
+  },
+  "riemann-hypothesis-2026": {
+    "title": "Door AI gegenereerde Lean-bewijzen van varianten van de Riemann-hypothese",
+    "displayDate": "20–21 nov. / dec. 2026",
+    "summary": "Op 20 november 2026 bracht wiskundige Levent Alpöge (Anthropic, samenwerkend met een intern Claude-model) een ca. 17,4 miljoen regels tellende Lean-formalisering uit met geclaimde bewijzen voor zowel de klassieke Riemann-hypothese als de gegeneraliseerde Riemann-hypothese voor Dirichlet-L-functies; Lean FRO/Mathlib rapporteerde op 21 november 2026 verificatie van de compilatie op kernelniveau (gevolgd door gestroomlijnde varianten van ca. 300.000 regels en een op 7 dec. gede-obfusceerde editie die werd geverifieerd door Andrew Sutherland van MIT). Tegelijkertijd publiceerde OpenAI preprints waarin een quasi-Riemann-resultaat (Re(s) > 7/8, okt. 2026) en de uitgebreide Riemann-hypothese voor Dedekind-zètafuncties (dec. 2026) werden geclaimd.",
+    "whyItMatters": "Markeerde een ongekend moment in de geschiedenis van de wiskunde: miljoenen regels tellende, machinaal gecontroleerde formele bewijzen gericht op 167 jaar oude centrale vermoedens in de analytische getaltheorie.",
+    "misconceptionCheck": "CRUCIALE KANTTEKENING: Kernelcompilatie verifieert de interne formele consistentie van de gecodeerde Lean-uitspraken, NIET dat menselijke wiskundigen het conceptuele bewijs al volledig hebben doorgrond of dat het Clay Mathematics Institute het Millenniumprijsprobleem officieel heeft afgesloten."
+  },
+  "bsd-elliptic-curves-2026": {
+    "title": "Elliptische krommen & de Birch–Swinnerton-Dyer-claim",
+    "displayDate": "11 dec. / 19 dec. 2026",
+    "summary": "In december 2026 bracht OpenAI een basispreprint over Arithmetic Tensor Geometry (11 dec.) en een preprint + repository (openai/math, 19–20 dec.) uit met een geclaimd bewijs voor het rangvermoeden van Birch en Swinnerton-Dyer (BSD) voor elliptische krommen over ℚ — dat de algebraïsche rang koppelt aan de verdwijningsorde van L(E,s) in s = 1 — naast Lean-formaliseringsbestanden (BSD.lean). In dezelfde maand debatteerden frontierlabs en cryptografen ook intensief over door AI versnelde analyses van discrete logaritmen op elliptische krommen (ECDLP) en tijdschema's voor de migratie naar post-kwantumcryptografie.",
+    "whyItMatters": "Bracht geautomatiseerde onderzoekskaders rechtstreeks op het snijvlak van rekenkundige meetkunde (BSD) en publiekesleutelcryptografie (elliptische krommen).",
+    "misconceptionCheck": "Onafhankelijke wiskundige audits lopen per december 2026 nog, en het Clay Mathematics Institute heeft het BSD-Millenniumprijsprobleem NIET officieel geherclassificeerd. Evenzo worden debatten over klassieke aanvallen op elliptische krommen nog actief door cryptografen doorgelicht."
+  },
+  "science-breakthrough-2026": {
+    "title": "Science: Doorbraak van het Jaar 2026 (AI & wiskunde)",
+    "displayDate": "december 2026",
+    "summary": "Het tijdschrift Science riep de transformatie van de wiskunde door kunstmatige intelligentie uit tot Doorbraak van het Jaar 2026 — verwijzend naar de golf van door AI ondersteunde resultaten in het najaar van 2026, van Erdős-problemen en uitdagingen rond het Jacobi-vermoeden tot Navier–Stokes-claims en in Lean gecontroleerde formaliseringen van de Riemann-hypothese — en wees daarbij op het verificatieknelpunt van miljoenen regels tellende machinebewijzen.",
+    "whyItMatters": "Institutionaliseerde een historische cultuuromslag: formele bewijsassistenten en AI-agenten brachten de wiskunde naar een tijdperk waarin machinale verificatie de menselijke leesbaarheid voorbijstreeft.",
+    "misconceptionCheck": "Erkenning van historisch belang vervangt geen peer review, geen voor mensen leesbare uiteenzetting en geen officiële beoordeling door prijscomités van afzonderlijke claims."
+  },
+  "agentic-frontier-2026": {
+    "title": "De agentische, multimodale & dual-access frontiergolf van 2026",
+    "displayDate": "april – dec. 2026",
+    "summary": "Gedurende 2026 verschoven grote labs van eenmalige chatbots naar volhardende, urenlang werkende agenten en gelaagde routering: DeepSeek-V4 (preview 24 apr.; V4-Pro GA 13 aug.; V4.1-Flash 10 sept.) joeg de daling van inferentiekosten verder aan; Anthropics Claude Fable/Mythos 5→5.2 en Opus/Sonnet 5.6 (juni–dec.) pionierden met toegang via een dubbele schil (algemene zakelijke gebruikers tegenover gescreende partners in cyberbeveiliging en levenswetenschappen); OpenAI rolde GPT-6 Astra/Sol/Luna uit tot en met 6.3 Astra (sept.–dec.); Google lanceerde Gemini 4 Argon/Carbon/Hydrogen/Neon (sept.–dec.); en open-weight releases zoals Mistral Large 4 (okt.) en Qwen4-35B-A3B (dec., Apache 2.0, context van 1 miljoen tokens) breidden de lokale mogelijkheden uit.",
+    "whyItMatters": "Markeerde de operationele overgang van gespreksassistenten naar autonome agenten voor langdurig programmeren, onderzoek en computergebruik, gekoppeld aan scherp lagere API-kosten.",
+    "misconceptionCheck": "Uitgavedata van modellen en benchmarkclaims weerspiegelen snelle uitrollen door aanbieders eind 2026; het wetenschappelijk belang op lange termijn berust op architecturale verschuivingen (agenten, kostenval, gelaagde veiligheidstoegang) en niet op vluchtige ranglijstposities."
+  }
+}
