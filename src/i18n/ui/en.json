@@ -27,7 +27,7 @@
   "fallbackBadge": "EN Source",
   "translationNotice": "This edition is currently partially translated and displays verified English source entries where translations are pending.",
   "footerLine": "An open, primary-source interactive monograph on the global origins of intelligent machines.",
-  "footerStats": "Milestones · 7 Lineages · 10 Labs · 5 Themes · 14 Languages",
+  "footerStats": "Milestones · 7 Lineages · 16 Labs · 5 Themes · 14 Languages",
   "quickThemeToggleAria": "Toggle dark or light theme",
   "quickThemeToggleTitle": "Toggle Observatory (dark) / Archival Folio (light)",
   "themesMenuHeading": "5 Editorial Themes",
@@ -72,8 +72,8 @@
     "sevenLineagesHeading": "Seven Converging Intellectual Lineages",
     "traceOnWorldMap": "Trace on World Map",
     "handsOnStudio": "Hands-On Studio",
-    "openTenLabs": "Open 10 Interactive Labs",
-    "labsPreviewList": "Turing Machine, Backprop XOR, CNN, Bayes, Attention",
+    "openTenLabs": "Open 16 Interactive ML Labs",
+    "labsPreviewList": "Turing, Backprop, CNN, K-Means, SVM, Hopfield, Q-Learning, Attention, BPE",
     "walkThroughTime": "Walk Through Time",
     "cataloguedEntries": "catalogued entries"
   },
@@ -220,7 +220,17 @@
     "shannon-1948": "Measure Shannon Entropy (Plate VIII)",
     "bayes-1763": "Run Bayes Belief Updater (Plate IX)",
     "gpt3-2020": "Try Softmax Temperature Sampler (Plate IX)",
-    "transformer-2017": "Inspect Self-Attention Weights (Plate X)"
+    "transformer-2017": "Run Multi-Head Self-Attention (Plate X)",
+    "hopfield-1982": "Test Hopfield Associative Memory (Plate XIV)",
+    "nobels-2024": "Explore Hopfield Energy Landscape (Plate XIV)",
+    "wiener-1948": "Train Q-Learning RL Agent (Plate XV)",
+    "samuel-1959": "Train Q-Learning RL Agent (Plate XV)",
+    "alphago-2016": "Train Q-Learning Policy Grid (Plate XV)",
+    "deepseek-r1-2025": "Explore RL Bellman Updates (Plate XV)",
+    "imagenet-2009": "Compare Linear vs. RBF SVM Kernel (Plate XIII)",
+    "word2vec-2013": "Train BPE Subwords & Mini LM (Plate XVI)",
+    "gpt1-bert-2018": "Run BPE Tokenizer & Mini LM (Plate XVI)",
+    "instructgpt-2022": "Inspect BPE & Autoregressive LM (Plate XVI)"
   },
   "worldMap": {
     "eyebrow": "Cartography of Ideas · Clustered Markers",

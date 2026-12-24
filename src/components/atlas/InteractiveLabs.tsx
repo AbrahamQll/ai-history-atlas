@@ -5,84 +5,54 @@ import TuringMachineLab from '../labs/TuringMachineLab';
 import XorBackpropLab from '../labs/XorBackpropLab';
 import ConvolutionLab from '../labs/ConvolutionLab';
 import BayesSoftmaxLab from '../labs/BayesSoftmaxLab';
+import OptimizerRaceLab from '../labs/OptimizerRaceLab';
+import SelfAttentionLab from '../labs/SelfAttentionLab';
+import KMeansLab from '../labs/KMeansLab';
+import RegressionLab from '../labs/RegressionLab';
+import SvmKernelLab from '../labs/SvmKernelLab';
+import HopfieldLab from '../labs/HopfieldLab';
+import QLearningLab from '../labs/QLearningLab';
+import BpeLmLab from '../labs/BpeLmLab';
 import type { AtlasSections } from './constants';
 
 export type LabId =
   | 'llull'
   | 'neuron'
   | 'logic'
-  | 'gradient'
-  | 'entropy'
-  | 'attention'
   | 'turing'
+  | 'gradient'
   | 'backprop'
   | 'cnn'
-  | 'bayes';
+  | 'entropy'
+  | 'bayes'
+  | 'attention'
+  | 'kmeans'
+  | 'regression'
+  | 'svm'
+  | 'hopfield'
+  | 'qlearning'
+  | 'bpe';
 
-const LAB_ORDER: LabId[] = [
-  'llull', 'neuron', 'logic', 'turing', 'gradient', 'backprop', 'cnn', 'entropy', 'bayes', 'attention',
+type LabCategory = 'all' | 'foundations' | 'ml' | 'neural' | 'rl-genai';
+
+const LAB_ITEMS: Array<{ id: LabId; cat: Exclude<LabCategory, 'all'> }> = [
+  { id: 'llull', cat: 'foundations' },
+  { id: 'neuron', cat: 'neural' },
+  { id: 'logic', cat: 'foundations' },
+  { id: 'turing', cat: 'foundations' },
+  { id: 'gradient', cat: 'neural' },
+  { id: 'backprop', cat: 'neural' },
+  { id: 'cnn', cat: 'neural' },
+  { id: 'entropy', cat: 'ml' },
+  { id: 'bayes', cat: 'ml' },
+  { id: 'attention', cat: 'rl-genai' },
+  { id: 'kmeans', cat: 'ml' },
+  { id: 'regression', cat: 'ml' },
+  { id: 'svm', cat: 'ml' },
+  { id: 'hopfield', cat: 'neural' },
+  { id: 'qlearning', cat: 'rl-genai' },
+  { id: 'bpe', cat: 'rl-genai' },
 ];
-
-const lossFn = (x: number) => 0.28 * x * x + 0.45 * Math.sin(2.4 * x) + 0.6;
-const gradFn = (x: number) => 0.56 * x + 0.45 * 2.4 * Math.cos(2.4 * x);
-
-const ATT_SAMPLES = {
-  en: {
-    label: 'English',
-    dir: 'ltr' as const,
-    tokens: ['The', 'programmer', 'deployed', 'the', 'app', 'because', 'it', 'was', 'ready'],
-    weights: {
-      6: [0.02, 0.14, 0.08, 0.04, 0.48, 0.05, 0.04, 0.05, 0.10],
-      8: [0.02, 0.10, 0.07, 0.03, 0.34, 0.04, 0.25, 0.09, 0.06],
-      2: [0.04, 0.42, 0.06, 0.04, 0.30, 0.03, 0.04, 0.02, 0.05],
-    } as Record<number, number[]>,
-    defaultFocus: 6,
-  },
-  fa: {
-    label: 'فارسی (۱)',
-    dir: 'rtl' as const,
-    tokens: ['برنامه‌نویس', 'برنامه', 'را', 'منتشر', 'کرد', 'چون', 'آماده', 'بود'],
-    weights: {
-      6: [0.12, 0.50, 0.05, 0.08, 0.05, 0.04, 0.06, 0.10],
-      3: [0.40, 0.38, 0.04, 0.06, 0.05, 0.02, 0.03, 0.02],
-      1: [0.22, 0.08, 0.08, 0.30, 0.08, 0.04, 0.15, 0.05],
-    } as Record<number, number[]>,
-    defaultFocus: 6,
-  },
-  fa2: {
-    label: 'فارسی (علی/رضا)',
-    dir: 'rtl' as const,
-    tokens: ['علی', 'کتاب', 'را', 'به', 'رضا', 'داد،', 'چون', 'او', 'به', 'آن', 'نیاز', 'داشت.'],
-    weights: {
-      7: [0.18, 0.05, 0.02, 0.03, 0.48, 0.06, 0.04, 0.05, 0.02, 0.03, 0.02, 0.02],
-      9: [0.04, 0.56, 0.03, 0.02, 0.06, 0.05, 0.03, 0.06, 0.02, 0.04, 0.06, 0.03],
-      5: [0.30, 0.28, 0.04, 0.05, 0.22, 0.03, 0.01, 0.02, 0.01, 0.02, 0.01, 0.01],
-    } as Record<number, number[]>,
-    defaultFocus: 9,
-  },
-  ar: {
-    label: 'العربية',
-    dir: 'rtl' as const,
-    tokens: ['المبرمج', 'نشر', 'التطبيق', 'لأنه', 'كان', 'جاهزاً'],
-    weights: {
-      3: [0.12, 0.08, 0.56, 0.06, 0.06, 0.12],
-      5: [0.08, 0.08, 0.42, 0.22, 0.12, 0.08],
-      1: [0.44, 0.08, 0.36, 0.04, 0.04, 0.04],
-    } as Record<number, number[]>,
-    defaultFocus: 3,
-  },
-  zh: {
-    label: '简体中文',
-    dir: 'ltr' as const,
-    tokens: ['程序员', '发布了', '这个', '应用', '因为', '它', '准备好了'],
-    weights: {
-      5: [0.10, 0.06, 0.04, 0.56, 0.06, 0.06, 0.12],
-      6: [0.08, 0.08, 0.03, 0.38, 0.05, 0.28, 0.10],
-      1: [0.42, 0.06, 0.04, 0.36, 0.04, 0.04, 0.04],
-    } as Record<number, number[]>,
-    defaultFocus: 5,
-  },
-};
 
 const XOR_DATA = [
   { x1: 0, x2: 0, t: 0 },
@@ -101,6 +71,7 @@ export default function InteractiveLabs({
   copy: AtlasSections['labs'];
 }) {
   const [plate, setPlate] = useState<LabId>(initialLab);
+  const [category, setCategory] = useState<LabCategory>('all');
 
   useEffect(() => {
     setPlate(initialLab);
@@ -133,33 +104,8 @@ export default function InteractiveLabs({
   const [swB, setSwB] = useState(1);
   const [gateType, setGateType] = useState<'AND' | 'OR' | 'XOR' | 'NAND'>('AND');
 
-  // Plate V state — Gradient Descent
-  const [lr, setLr] = useState(0.28);
-  const [trail, setTrail] = useState<number[]>([-2.6]);
-  const [autoTrain, setAutoTrain] = useState(false);
-
   // Plate VIII state — Entropy
   const [logits, setLogits] = useState([60, 20, 12, 5, 3]);
-
-  // Plate X state — Attention
-  const [attLang, setAttLang] = useState<keyof typeof ATT_SAMPLES>('en');
-  const [focusIdx, setFocusIdx] = useState(6);
-
-  useEffect(() => {
-    if (!autoTrain || plate !== 'gradient') return;
-    const t = setInterval(() => {
-      setTrail((prev) => {
-        const curr = prev[prev.length - 1];
-        const next = Math.max(-3.4, Math.min(3.4, curr - lr * gradFn(curr)));
-        if (prev.length >= 28 || Math.abs(next - curr) < 0.008) {
-          setAutoTrain(false);
-          return prev;
-        }
-        return [...prev, next];
-      });
-    }, 260);
-    return () => clearInterval(t);
-  }, [autoTrain, lr, plate]);
 
   const mpFires = inhib === 0 && x1 + x2 >= theta;
   const pScore = w1 * x1 + w2 * x2 + bias;
@@ -198,31 +144,40 @@ export default function InteractiveLabs({
   const entropy = -probs.reduce((acc, p) => (p > 0 ? acc + p * Math.log2(p) : acc), 0);
   const maxEntropy = Math.log2(probs.length);
 
-  const currX = trail[trail.length - 1];
-  const currL = lossFn(currX);
-  const currG = gradFn(currX);
-
-  const sample = ATT_SAMPLES[attLang];
-  const weights =
-    sample.weights[focusIdx] ??
-    sample.tokens.map((_, i) => (i === focusIdx ? 0.38 : 0.62 / Math.max(1, sample.tokens.length - 1)));
-
   const correctCount = XOR_DATA.filter(
     (r) => (w1 * r.x1 + w2 * r.x2 + bias >= 0 ? 1 : 0) === targetVal(r.x1, r.x2)
   ).length;
 
+  const visibleLabs = category === 'all' ? LAB_ITEMS : LAB_ITEMS.filter((item) => item.cat === category);
   const llull = copy.llull;
   const neuron = copy.neuron;
   const logic = copy.logic;
-  const grad = copy.gradient;
   const ent = copy.entropy;
-  const att = copy.attention;
 
   return (
     <div className="space-y-6">
+      {/* Category Filter Bar */}
+      <div className="flex flex-wrap items-center gap-1.5">
+        {(['all', 'foundations', 'ml', 'neural', 'rl-genai'] as LabCategory[]).map((cat) => (
+          <button
+            key={cat}
+            type="button"
+            onClick={() => setCategory(cat)}
+            className="atlas-btn px-3 py-1.5 text-xs font-semibold"
+            style={
+              category === cat
+                ? { backgroundColor: 'var(--ink)', color: 'var(--bg)', borderColor: 'var(--ink)' }
+                : undefined
+            }
+          >
+            {copy.categories[cat]}
+          </button>
+        ))}
+      </div>
+
       {/* Lab Picker Strip */}
-      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
-        {LAB_ORDER.map((id) => {
+      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
+        {visibleLabs.map(({ id }) => {
           const p = copy.plates[id];
           const active = plate === id;
           return (
@@ -560,115 +515,19 @@ export default function InteractiveLabs({
         </figure>
       )}
 
-      {/* PLATE IV: Interactive Turing Machine (1936) */}
+      {/* STANDALONE FUNCTIONAL LABS */}
       {plate === 'turing' && <TuringMachineLab copy={copy.turing} />}
-
-      {/* PLATE VI: Live XOR Backpropagation MLP (1986) */}
+      {plate === 'gradient' && <OptimizerRaceLab copy={copy.optimizerRace} />}
       {plate === 'backprop' && <XorBackpropLab copy={copy.backprop} />}
-
-      {/* PLATE VII: 2D Convolution & Max-Pooling Lab (1989 / 2012) */}
       {plate === 'cnn' && <ConvolutionLab copy={copy.cnn} />}
-
-      {/* PLATE IX: Bayes' Theorem & Softmax Temperature Sampler */}
       {plate === 'bayes' && <BayesSoftmaxLab copy={copy.bayes} />}
-
-      {/* PLATE V: Gradient Descent */}
-      {plate === 'gradient' && (
-        <figure className="atlas-card grid gap-6 p-6 lg:grid-cols-[1.3fr_1fr]">
-          <div className="border p-3" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
-            <svg viewBox="0 0 460 250" className="block h-auto w-full">
-              {(() => {
-                const toX = (v: number) => ((v + 3.5) / 7) * 420 + 20;
-                const toY = (l: number) => 225 - Math.min(4.2, Math.max(0, l)) * 46;
-                const pts = Array.from({ length: 120 }, (_, i) => {
-                  const x = -3.4 + (i / 119) * 6.8;
-                  return `${i === 0 ? 'M' : 'L'} ${toX(x).toFixed(1)} ${toY(lossFn(x)).toFixed(1)}`;
-                }).join(' ');
-                return (
-                  <>
-                    <line x1="20" y1="225" x2="440" y2="225" stroke="var(--border)" strokeWidth="1" />
-                    <path d={pts} fill="none" stroke="var(--accent-2)" strokeWidth="2.4" />
-                    {trail.slice(1).map((x, idx) => {
-                      const prev = trail[idx];
-                      return (
-                        <line
-                          key={idx}
-                          x1={toX(prev)}
-                          y1={toY(lossFn(prev))}
-                          x2={toX(x)}
-                          y2={toY(lossFn(x))}
-                          stroke="var(--accent)"
-                          strokeWidth="1.5"
-                          opacity="0.7"
-                        />
-                      );
-                    })}
-                    {trail.map((x, i) => (
-                      <circle
-                        key={i}
-                        cx={toX(x)}
-                        cy={toY(lossFn(x))}
-                        r={i === trail.length - 1 ? 6 : 3}
-                        fill={i === trail.length - 1 ? 'var(--accent)' : 'var(--surface)'}
-                        stroke="var(--accent)"
-                        strokeWidth="1.5"
-                      />
-                    ))}
-                  </>
-                );
-              })()}
-            </svg>
-          </div>
-          <div className="flex flex-col justify-center space-y-4">
-            <span className="font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent)' }}>
-              {grad.eyebrow}
-            </span>
-            <h3 className="font-editorial text-2xl font-semibold" style={{ color: 'var(--ink)' }}>
-              {grad.title}
-            </h3>
-            <div className="atlas-card p-3" style={{ backgroundColor: 'var(--surface-alt)' }}>
-              <MathFormula display tex="\theta_{t+1} = \theta_t - \eta\, \nabla_\theta L(\theta_t)" />
-            </div>
-            <label className="block text-xs" style={{ color: 'var(--ink-muted)' }}>
-              {grad.lrLabel} <strong>{lr.toFixed(2)}</strong>
-              <input type="range" min={0.05} max={1.35} step={0.05} value={lr} onChange={(e) => setLr(Number(e.target.value))} className="atlas-range mt-1.5 w-full" />
-            </label>
-            <div className="grid grid-cols-3 gap-2 font-mono-archival text-xs">
-              <div className="atlas-card p-2.5"><span className="block text-[9px] uppercase" style={{ color: 'var(--ink-muted)' }}>{grad.stepLabel}</span><strong>{trail.length - 1}</strong></div>
-              <div className="atlas-card p-2.5"><span className="block text-[9px] uppercase" style={{ color: 'var(--ink-muted)' }}>&theta;</span><strong>{currX.toFixed(2)}</strong></div>
-              <div className="atlas-card p-2.5"><span className="block text-[9px] uppercase" style={{ color: 'var(--ink-muted)' }}>{grad.lossLabel}</span><strong>{currL.toFixed(2)}</strong></div>
-            </div>
-            <div className="flex flex-wrap gap-2">
-              <button
-                type="button"
-                onClick={() => {
-                  const next = Math.max(-3.4, Math.min(3.4, currX - lr * currG));
-                  setTrail((p) => [...p, next]);
-                }}
-                className="atlas-btn px-3 py-1.5 text-xs font-medium"
-              >
-                {grad.stepPlus1}
-              </button>
-              <button type="button" onClick={() => setAutoTrain((a) => !a)} className="atlas-btn-primary px-3 py-1.5 text-xs font-medium">
-                {autoTrain ? grad.pause : grad.autoTrain}
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  setAutoTrain(false);
-                  setTrail([-2.6]);
-                }}
-                className="atlas-btn px-3 py-1.5 text-xs"
-              >
-                {grad.reset}
-              </button>
-            </div>
-            <p className="text-xs" style={{ color: 'var(--ink-muted)' }}>
-              {grad.hint}
-            </p>
-          </div>
-        </figure>
-      )}
+      {plate === 'attention' && <SelfAttentionLab copy={copy.selfAttention} />}
+      {plate === 'kmeans' && <KMeansLab copy={copy.kmeans} />}
+      {plate === 'regression' && <RegressionLab copy={copy.regression} />}
+      {plate === 'svm' && <SvmKernelLab copy={copy.svm} />}
+      {plate === 'hopfield' && <HopfieldLab copy={copy.hopfield} />}
+      {plate === 'qlearning' && <QLearningLab copy={copy.qlearning} />}
+      {plate === 'bpe' && <BpeLmLab copy={copy.bpe} />}
 
       {/* PLATE VIII: Shannon Entropy */}
       {plate === 'entropy' && (
@@ -729,75 +588,6 @@ export default function InteractiveLabs({
               </div>
             </div>
           </div>
-        </figure>
-      )}
-
-      {/* PLATE X: Multi-language Self-Attention */}
-      {plate === 'attention' && (
-        <figure className="atlas-card space-y-5 p-6">
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b pb-4" style={{ borderColor: 'var(--border)' }}>
-            <div>
-              <span className="font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent)' }}>
-                {att.eyebrow}
-              </span>
-              <h3 className="font-editorial text-2xl font-semibold" style={{ color: 'var(--ink)' }}>
-                {att.title}
-              </h3>
-            </div>
-            <div className="flex flex-wrap gap-1.5">
-              {(Object.keys(ATT_SAMPLES) as Array<keyof typeof ATT_SAMPLES>).map((code) => (
-                <button
-                  key={code}
-                  type="button"
-                  onClick={() => {
-                    setAttLang(code);
-                    setFocusIdx(ATT_SAMPLES[code].defaultFocus);
-                  }}
-                  className="atlas-btn px-3 py-1 text-xs font-medium"
-                  style={attLang === code ? { backgroundColor: 'var(--accent-2)', color: '#fff', borderColor: 'var(--accent-2)' } : undefined}
-                >
-                  {ATT_SAMPLES[code].label}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          <div
-            dir={sample.dir}
-            className="flex flex-wrap justify-center gap-2 border p-6"
-            style={{ backgroundColor: 'var(--surface-alt)', borderColor: 'var(--border)', borderRadius: 'var(--radius-sm)' }}
-          >
-            {sample.tokens.map((tok, i) => {
-              const w = weights[i] ?? 0;
-              const isFocus = i === focusIdx;
-              return (
-                <button
-                  key={`${tok}-${i}`}
-                  type="button"
-                  onClick={() => setFocusIdx(i)}
-                  className="cursor-pointer border px-3.5 py-2.5 text-sm font-medium transition"
-                  style={{
-                    borderRadius: 'var(--radius-sm)',
-                    borderColor: isFocus ? 'var(--accent)' : 'var(--border)',
-                    backgroundColor: isFocus
-                      ? 'var(--accent)'
-                      : `color-mix(in srgb, var(--accent-2) ${Math.round(Math.min(0.65, w * 1.1) * 100)}%, var(--surface))`,
-                    color: isFocus ? 'var(--accent-ink)' : 'var(--ink)',
-                  }}
-                >
-                  <div>{tok}</div>
-                  <div className="citation-ltr font-mono-archival text-[10px] opacity-85">{(w * 100).toFixed(0)}%</div>
-                </button>
-              );
-            })}
-          </div>
-
-          <div className="atlas-card p-3" style={{ backgroundColor: 'var(--surface-alt)' }}>
-            <MathFormula display tex="\mathrm{Attention}(Q,K,V) = \mathrm{softmax}\!\left(\frac{QK^T}{\sqrt{d_k}}\right)V" />
-          </div>
-          <p className="text-center text-xs italic" style={{ color: 'var(--ink-muted)' }}>
-            {att.hint}
-          </p>
         </figure>
       )}
     </div>

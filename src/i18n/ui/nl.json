@@ -27,7 +27,7 @@
   "fallbackBadge": "EN-bron",
   "translationNotice": "Deze editie is momenteel gedeeltelijk vertaald en toont geverifieerde Engelstalige bronlemma's waar vertalingen nog in voorbereiding zijn.",
   "footerLine": "Een open, op primaire bronnen gebaseerde interactieve monografie over de mondiale oorsprong van intelligente machines.",
-  "footerStats": "Mijlpalen · 7 tradities · 10 labs · 5 thema's · 14 talen",
+  "footerStats": "Mijlpalen · 7 tradities · 16 labs · 5 thema's · 14 talen",
   "quickThemeToggleAria": "Schakel tussen donker en licht thema",
   "quickThemeToggleTitle": "Schakel tussen Observatorium (donker) / Archieffolio (licht)",
   "themesMenuHeading": "5 redactionele thema's",
@@ -72,8 +72,8 @@
     "sevenLineagesHeading": "Zeven convergerende intellectuele tradities",
     "traceOnWorldMap": "Volg op de wereldkaart",
     "handsOnStudio": "Praktijkstudio",
-    "openTenLabs": "Open 10 interactieve labs",
-    "labsPreviewList": "Turingmachine, Backprop-XOR, CNN, Bayes, Self-Attention",
+    "openTenLabs": "Open 16 interactieve ML-labs",
+    "labsPreviewList": "Turing, Backprop, CNN, K-Means, SVM, Hopfield, Q-Learning, Self-Attention, BPE",
     "walkThroughTime": "Wandel door de tijd",
     "cataloguedEntries": "gecatalogiseerde lemma's"
   },
@@ -220,7 +220,17 @@
     "shannon-1948": "Meet Shannon-entropie (Plaat VIII)",
     "bayes-1763": "Gebruik de bayesiaanse bijwerker (Plaat IX)",
     "gpt3-2020": "Probeer de Softmax-temperatuursampler (Plaat IX)",
-    "transformer-2017": "Inspecteer self-attentiongewichten (Plaat X)"
+    "transformer-2017": "Start multi-head self-attention (Plaat X)",
+    "hopfield-1982": "Test Hopfields associatieve geheugen (Plaat XIV)",
+    "nobels-2024": "Verken het Hopfield-energielandschap (Plaat XIV)",
+    "wiener-1948": "Train de Q-Learning RL-agent (Plaat XV)",
+    "samuel-1959": "Train de Q-Learning RL-agent (Plaat XV)",
+    "alphago-2016": "Train het Q-Learning-beleidsraster (Plaat XV)",
+    "deepseek-r1-2025": "Verken RL-Bellman-updates (Plaat XV)",
+    "imagenet-2009": "Vergelijk lineaire vs. RBF-SVM-kernel (Plaat XIII)",
+    "word2vec-2013": "Train BPE-subwoorden & mini-taalmodel (Plaat XVI)",
+    "gpt1-bert-2018": "Start BPE-tokenizer & mini-taalmodel (Plaat XVI)",
+    "instructgpt-2022": "Inspecteer BPE & autoregressief taalmodel (Plaat XVI)"
   },
   "worldMap": {
     "eyebrow": "Cartografie van ideeën · Geclusterde markeringen",

@@ -27,7 +27,7 @@
   "fallbackBadge": "Source EN",
   "translationNotice": "Cette édition est actuellement partiellement traduite et affiche les notices vérifiées en anglais lorsque la traduction est en cours.",
   "footerLine": "Une monographie interactive ouverte, fondée sur les sources primaires, consacrée aux origines mondiales des machines intelligentes.",
-  "footerStats": "Jalons · 7 Lignées · 10 Laboratoires · 5 Thèmes · 14 Langues",
+  "footerStats": "Jalons · 7 Lignées · 16 Laboratoires · 5 Thèmes · 14 Langues",
   "quickThemeToggleAria": "Basculer entre le thème sombre et le thème clair",
   "quickThemeToggleTitle": "Basculer Observatoire (sombre) / Folio d’archives (clair)",
   "themesMenuHeading": "5 thèmes éditoriaux",
@@ -72,8 +72,8 @@
     "sevenLineagesHeading": "Sept lignées intellectuelles convergentes",
     "traceOnWorldMap": "Parcourir sur la carte mondiale",
     "handsOnStudio": "Atelier pratique",
-    "openTenLabs": "Ouvrir les 10 laboratoires interactifs",
-    "labsPreviewList": "Machine de Turing, Rétropropagation XOR, CNN, Bayes, Attention",
+    "openTenLabs": "Ouvrir les 16 laboratoires interactifs de ML",
+    "labsPreviewList": "Turing, Rétropropagation, CNN, K-Means, SVM, Hopfield, Q-Learning, Attention, BPE",
     "walkThroughTime": "Remonter le temps",
     "cataloguedEntries": "entrées cataloguées"
   },
@@ -220,7 +220,17 @@
     "shannon-1948": "Mesurer l’entropie de Shannon (Planche VIII)",
     "bayes-1763": "Lancer la mise à jour bayésienne (Planche IX)",
     "gpt3-2020": "Tester l’échantillonneur Softmax à température (Planche IX)",
-    "transformer-2017": "Inspecter les poids d’auto-attention (Planche X)"
+    "transformer-2017": "Exécuter l’auto-attention multi-têtes (Planche X)",
+    "hopfield-1982": "Tester la mémoire associative de Hopfield (Planche XIV)",
+    "nobels-2024": "Explorer le paysage énergétique de Hopfield (Planche XIV)",
+    "wiener-1948": "Entraîner l’agent RL par Q-Learning (Planche XV)",
+    "samuel-1959": "Entraîner l’agent RL par Q-Learning (Planche XV)",
+    "alphago-2016": "Entraîner la grille de politique Q-Learning (Planche XV)",
+    "deepseek-r1-2025": "Explorer les mises à jour de Bellman en RL (Planche XV)",
+    "imagenet-2009": "Comparer les noyaux SVM linéaire et RBF (Planche XIII)",
+    "word2vec-2013": "Entraîner les sous-mots BPE et un mini-modèle de langage (Planche XVI)",
+    "gpt1-bert-2018": "Exécuter le tokéniseur BPE et un mini-modèle de langage (Planche XVI)",
+    "instructgpt-2022": "Inspecter le BPE et le modèle de langage autorégressif (Planche XVI)"
   },
   "worldMap": {
     "eyebrow": "Cartographie des idées · Marqueurs groupés",

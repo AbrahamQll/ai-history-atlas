@@ -27,7 +27,7 @@
   "fallbackBadge": "EN-Quelle",
   "translationNotice": "Diese Ausgabe ist derzeit teilweise übersetzt und zeigt verifizierte englische Quelleneinträge an, wo Übersetzungen noch ausstehen.",
   "footerLine": "Eine offene, quellengestützte interaktive Monografie über die globalen Ursprünge intelligenter Maschinen.",
-  "footerStats": "Meilensteine · 7 Entwicklungslinien · 10 Labore · 5 Themen · 14 Sprachen",
+  "footerStats": "Meilensteine · 7 Entwicklungslinien · 16 Labore · 5 Themen · 14 Sprachen",
   "quickThemeToggleAria": "Dunkles oder helles Thema umschalten",
   "quickThemeToggleTitle": "Observatorium (dunkel) / Archiv-Folio (hell) umschalten",
   "themesMenuHeading": "5 editorische Themen",
@@ -72,8 +72,8 @@
     "sevenLineagesHeading": "Sieben konvergierende Ideengeschichten",
     "traceOnWorldMap": "Auf der Weltkarte verfolgen",
     "handsOnStudio": "Praxis-Studio",
-    "openTenLabs": "10 interaktive Labore öffnen",
-    "labsPreviewList": "Turingmaschine, Backprop-XOR, CNN, Bayes, Attention",
+    "openTenLabs": "16 interaktive ML-Labore öffnen",
+    "labsPreviewList": "Turing, Backprop, CNN, K-Means, SVM, Hopfield, Q-Learning, Attention, BPE",
     "walkThroughTime": "Zeitreise durch die Epochen",
     "cataloguedEntries": "katalogisierte Einträge"
   },
@@ -220,7 +220,17 @@
     "shannon-1948": "Shannon-Entropie messen (Tafel VIII)",
     "bayes-1763": "Bayes-Aktualisierer starten (Tafel IX)",
     "gpt3-2020": "Softmax-Temperatur-Sampler testen (Tafel IX)",
-    "transformer-2017": "Self-Attention-Gewichte prüfen (Tafel X)"
+    "transformer-2017": "Multi-Head Self-Attention ausführen (Tafel X)",
+    "hopfield-1982": "Hopfield-Assoziativspeicher testen (Tafel XIV)",
+    "nobels-2024": "Hopfield-Energielandschaft erkunden (Tafel XIV)",
+    "wiener-1948": "Q-Learning-RL-Agenten trainieren (Tafel XV)",
+    "samuel-1959": "Q-Learning-RL-Agenten trainieren (Tafel XV)",
+    "alphago-2016": "Q-Learning-Strategieraster trainieren (Tafel XV)",
+    "deepseek-r1-2025": "Bellman-Aktualisierungen im RL erkunden (Tafel XV)",
+    "imagenet-2009": "Linearen vs. RBF-SVM-Kernel vergleichen (Tafel XIII)",
+    "word2vec-2013": "BPE-Teilwörter & Mini-LM trainieren (Tafel XVI)",
+    "gpt1-bert-2018": "BPE-Tokenizer & Mini-LM ausführen (Tafel XVI)",
+    "instructgpt-2022": "BPE & autoregressives LM untersuchen (Tafel XVI)"
   },
   "worldMap": {
     "eyebrow": "Kartografie der Ideen · Gruppierte Markierungen",

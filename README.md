@@ -6,17 +6,23 @@ An interactive, primary-source archival atlas tracing the global intellectual an
 
 - **76 historical milestones** (`src/data/events.json`, `src/i18n/events/en.json`) organized across **7 historical eras** and **7 converging intellectual lineages** (Formal Logic, Linguistics, Automata, Control / RL, Computation, Info & Probability, Neural Nets).
 - **130 locally hosted archival images** (`public/images/`, catalogued in `src/data/media.json`), each with Wikimedia Commons provenance, creator credit, license metadata, dimensions, and source URL.
-- **10 interactive laboratories** (`src/components/atlas/InteractiveLabs.tsx`, `src/components/labs/`):
+- **16 interactive ML & AI laboratories** (`src/components/atlas/InteractiveLabs.tsx`, `src/components/labs/`):
   1. Ramon Llull Volvelle (1308)
   2. McCulloch–Pitts (1943) vs. Rosenblatt Perceptron (1958)
   3. Syllogism & Relay Gates (350 BCE / 1937)
   4. Turing Machine (1936)
-  5. Gradient Descent (1986)
+  5. Live Optimizer Race: SGD vs. Momentum vs. Adam (1986 / 2014)
   6. XOR Backpropagation MLP (1986)
-  7. 2D Convolution CNN (1989 / 2012)
+  7. 2D Convolution, ReLU & Max-Pooling CNN (1989 / 2012)
   8. Shannon Entropy (1948)
   9. Bayes & Softmax Temperature Sampler (1763 / 2020s)
-  10. Illustrative Self-Attention Weights (2017)
+  10. Multi-Head Scaled Dot-Product Self-Attention (2017)
+  11. Interactive K-Means++ Clustering & Voronoi Regions (1957 / 2007)
+  12. Polynomial Regression, Overfitting & Ridge Regularization (1805 / 1970)
+  13. Support Vector Machine & RBF Kernel Trick (1995)
+  14. Hopfield Associative Memory & Lyapunov Energy Descent (1982 / 2024)
+  15. Q-Learning Reinforcement Learning Gridworld (1989 / 2016)
+  16. Live Byte-Pair Encoding (BPE) Tokenizer & N-Gram Language Model (2016 / 2020s)
 - **5 editorial themes** (Parchment, Obsidian, Swiss, Botanical, Porcelain).
 - **14 locale routes** (including RTL layouts for Arabic, Persian, and Urdu).
 

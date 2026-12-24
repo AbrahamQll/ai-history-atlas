@@ -37,10 +37,21 @@ const EVENT_TO_LAB_ID: Record<string, LabId> = {
   'bayes-1763': 'bayes',
   'gpt3-2020': 'bayes',
   'transformer-2017': 'attention',
+  'hopfield-1982': 'hopfield',
+  'nobels-2024': 'hopfield',
+  'wiener-1948': 'qlearning',
+  'samuel-1959': 'qlearning',
+  'alphago-2016': 'qlearning',
+  'deepseek-r1-2025': 'qlearning',
+  'imagenet-2009': 'svm',
+  'word2vec-2013': 'bpe',
+  'gpt1-bert-2018': 'bpe',
+  'instructgpt-2022': 'bpe',
 };
 
 const VALID_LABS: LabId[] = [
   'llull', 'neuron', 'logic', 'turing', 'gradient', 'backprop', 'cnn', 'entropy', 'bayes', 'attention',
+  'kmeans', 'regression', 'svm', 'hopfield', 'qlearning', 'bpe',
 ];
 
 type TabId = 'overview' | 'essay' | 'atlas' | 'catalogue' | 'labs' | 'sources';
@@ -278,7 +289,7 @@ export default function AtlasShell({
     { id: 'essay', label: ui.tabEssay },
     { id: 'atlas', label: ui.tabAtlas },
     { id: 'catalogue', label: ui.tabCatalogue, badge: String(events.length) },
-    { id: 'labs', label: ui.tabLabs, badge: '10' },
+    { id: 'labs', label: ui.tabLabs, badge: '16' },
     { id: 'sources', label: ui.tabSources },
   ];
 
@@ -347,7 +358,7 @@ export default function AtlasShell({
           <span><strong style={{ color: 'var(--ink)' }}>{events.length}</strong> {ui.stats.milestones}</span>
           <span><strong style={{ color: 'var(--ink)' }}>{totalImages}</strong> {ui.stats.archivalImages}</span>
           <span><strong style={{ color: 'var(--ink)' }}>{LINEAGES.length}</strong> {ui.stats.lineages}</span>
-          <span><strong style={{ color: 'var(--ink)' }}>10</strong> {ui.stats.interactiveLabs}</span>
+          <span><strong style={{ color: 'var(--ink)' }}>16</strong> {ui.stats.interactiveLabs}</span>
           <span><strong style={{ color: 'var(--ink)' }}>5</strong> {ui.stats.themes}</span>
           <span>
             <strong style={{ color: isTranslated ? 'var(--accent-3)' : 'var(--accent)' }}>
