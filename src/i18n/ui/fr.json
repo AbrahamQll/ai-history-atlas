@@ -1,0 +1,333 @@
+{
+  "siteTitle": "L’Histoire mondiale de l’intelligence artificielle",
+  "brandEyebrow": "Atlas archivistique interactif",
+  "brandTitle": "Histoire de l’IA",
+  "heroBadge": "v. 800 av. J.-C. — 2026 apr. J.-C. · Édition sur sources primaires",
+  "heroTitle": "Où commence réellement l’intelligence artificielle ?",
+  "heroSubtitle": "Un atlas interactif fondé sur les sources primaires, retraçant comment la logique formelle, la grammaire, les automates, la cybernétique, la théorie de l’information et les réseaux de neurones ont convergé à travers les civilisations.",
+  "tabOverview": "Exposition",
+  "tabEssay": "Monographie",
+  "tabAtlas": "Chronologie & Carte",
+  "tabCatalogue": "Catalogue",
+  "tabLabs": "Laboratoires interactifs",
+  "tabSources": "Errata & Sources",
+  "searchPlaceholder": "Rechercher penseurs, traités, années, villes, DOI...",
+  "quickSearch": "Rechercher",
+  "themeLabel": "Thème",
+  "languageLabel": "Langue",
+  "allEras": "Toutes les époques",
+  "allLineages": "Toutes les lignées",
+  "whyItMatters": "Portée historique",
+  "misconceptionCheck": "Note critique sur les sources",
+  "primarySource": "Consulter la source primaire",
+  "closeLabel": "Fermer",
+  "prevLabel": "Précédent",
+  "nextLabel": "Suivant",
+  "localizedSuffix": "entrées traduites",
+  "fallbackBadge": "Source EN",
+  "translationNotice": "Cette édition est actuellement partiellement traduite et affiche les notices vérifiées en anglais lorsque la traduction est en cours.",
+  "footerLine": "Une monographie interactive ouverte, fondée sur les sources primaires, consacrée aux origines mondiales des machines intelligentes.",
+  "footerStats": "Jalons · 7 Lignées · 10 Laboratoires · 5 Thèmes · 14 Langues",
+  "quickThemeToggleAria": "Basculer entre le thème sombre et le thème clair",
+  "quickThemeToggleTitle": "Basculer Observatoire (sombre) / Folio d’archives (clair)",
+  "themesMenuHeading": "5 thèmes éditoriaux",
+  "themes": {
+    "obsidian": {
+      "name": "Observatoire",
+      "tagline": "Nuit graphite profonde, laiton bruni et bleu-vert céladon"
+    },
+    "parchment": {
+      "name": "Folio d’archives",
+      "tagline": "Papier chiffon chaleureux, rubrique vermillon et bleu de Prusse"
+    },
+    "swiss": {
+      "name": "Grille Bauhaus",
+      "tagline": "Blanc galerie, filets nets et rouge signal"
+    },
+    "botanical": {
+      "name": "Herbier",
+      "tagline": "Papier lin sauge, ocre ancien et vert pin de bibliothèque"
+    },
+    "porcelain": {
+      "name": "Estampe indigo",
+      "tagline": "Albâtre papier de riz, encre cobalt et sceau cinabre"
+    }
+  },
+  "stats": {
+    "milestones": "Jalons",
+    "archivalImages": "Images d’archives",
+    "lineages": "Lignées",
+    "interactiveLabs": "Laboratoires interactifs",
+    "themes": "Thèmes"
+  },
+  "progress": {
+    "explored": "Explorés",
+    "surpriseMe": "Au hasard (R)",
+    "surpriseShortcut": "Raccourci : touche R"
+  },
+  "exhibition": {
+    "thesisEyebrow": "Thèse de l’exposition · Quatre strates historiques",
+    "layerPrefix": "Strate",
+    "exploreByThread": "Explorer par fil conducteur",
+    "sevenLineagesHeading": "Sept lignées intellectuelles convergentes",
+    "traceOnWorldMap": "Parcourir sur la carte mondiale",
+    "handsOnStudio": "Atelier pratique",
+    "openTenLabs": "Ouvrir les 10 laboratoires interactifs",
+    "labsPreviewList": "Machine de Turing, Rétropropagation XOR, CNN, Bayes, Attention",
+    "walkThroughTime": "Remonter le temps",
+    "cataloguedEntries": "entrées cataloguées"
+  },
+  "historicalLayers": {
+    "myth": {
+      "roman": "I",
+      "title": "Mythe et agentivité imaginée",
+      "period": "v. VIIIe–IVe s. av. J.-C.",
+      "thesis": "L’humanité imagina des êtres fabriqués dotés d’esprit (noos), d’organes fonctionnels modulaires et d’un travail autonome des millénaires avant l’électronique."
+    },
+    "formal": {
+      "roman": "II",
+      "title": "Systèmes formels et règles",
+      "period": "v. VIe s. av. J.-C. – 1308 apr. J.-C.",
+      "thesis": "Le langage, la logique, le calcul et la combinatoire furent abstraits en règles explicites et reproductibles, détachées de l’intuition humaine."
+    },
+    "compute": {
+      "roman": "III",
+      "title": "Calcul, probabilités et neurones",
+      "period": "1637 – 1950 apr. J.-C.",
+      "thesis": "Machines programmables, relais booléens, calculabilité universelle, neurones logiques binaires, entropie et inférence bayésienne s’unirent en une théorie moderne."
+    },
+    "discipline": {
+      "roman": "IV",
+      "title": "Discipline scientifique nommée",
+      "period": "31 août 1955 / Été 1956",
+      "thesis": "McCarthy, Minsky, Rochester et Shannon forgèrent l’expression « intelligence artificielle » et lancèrent un programme de recherche coordonné qui se poursuit jusqu’en 2026."
+    }
+  },
+  "lineages": {
+    "formal-logic": {
+      "label": "Logique formelle",
+      "desc": "Règles, syllogismes, calcul des prédicats et démonstration"
+    },
+    "linguistics": {
+      "label": "Linguistique",
+      "desc": "Grammaire générative, sémantique et tests de langage"
+    },
+    "automata": {
+      "label": "Automates",
+      "desc": "Corps mécaniques, robotique et outils autonomes"
+    },
+    "control": {
+      "label": "Contrôle / RL",
+      "desc": "Boucles de rétroaction, cybernétique et optimisation de récompense"
+    },
+    "computation": {
+      "label": "Calcul",
+      "desc": "Algorithmes, machines, relais et universalité"
+    },
+    "info-theory": {
+      "label": "Information & Probabilités",
+      "desc": "Bayes, entropie, données et modélisation de l’incertitude"
+    },
+    "neural": {
+      "label": "Réseaux neuronaux",
+      "desc": "Neurones à seuil, rétropropagation et apprentissage profond"
+    }
+  },
+  "eras": {
+    "all": {
+      "label": "Toutes les époques",
+      "range": "800 av. J.-C.–2026"
+    },
+    "antiquity": {
+      "label": "Antiquité",
+      "range": "v. 800 av. J.-C.–200 apr. J.-C."
+    },
+    "medieval": {
+      "label": "Moyen Âge",
+      "range": "500–1308 apr. J.-C."
+    },
+    "early-modern": {
+      "label": "Époque moderne & XIXe s.",
+      "range": "1637–1879"
+    },
+    "foundations": {
+      "label": "Fondements formels",
+      "range": "1931–1950"
+    },
+    "classical": {
+      "label": "IA classique & Hivers",
+      "range": "1951–1989"
+    },
+    "statistical": {
+      "label": "Apprentissage statistique",
+      "range": "1997–2009"
+    },
+    "modern": {
+      "label": "Deep Learning & Frontière",
+      "range": "2012–2026"
+    }
+  },
+  "timeline": {
+    "loadingMap": "Chargement de l’atlas cartographique...",
+    "ribbonEyebrow": "Ruban chronologique · Défilement horizontal",
+    "everyMilestone": "Chaque jalon",
+    "spanLabel": "750 av. J.-C. → 2026 apr. J.-C."
+  },
+  "catalogue": {
+    "primaryQuotes": "Citations primaires",
+    "equations": "Équations",
+    "readAll": "Lecture : tout",
+    "unreadOnly": "Non lus uniquement",
+    "exploredOnly": "Explorés uniquement",
+    "reset": "Réinitialiser",
+    "grid": "Grille",
+    "list": "Liste",
+    "showing": "Affichage",
+    "albumBadge": "Album",
+    "entryNoPrefix": "N°"
+  },
+  "command": {
+    "dialogLabel": "Recherche rapide",
+    "placeholder": "Accéder à un penseur, une année, un traité ou un DOI...",
+    "noMatches": "Aucun jalon correspondant."
+  },
+  "dossier": {
+    "keyFormula": "Formulation mathématique clé",
+    "citationPrefix": "Référence :",
+    "companionLabPrefix": "Laboratoire pratique associé :",
+    "additionalLinks": "Autres liens primaires et archivistiques",
+    "copyCitation": "Copier la référence",
+    "citationCopied": "✓ Référence copiée",
+    "copyBibtex": "Copier BibTeX",
+    "bibtexCopied": "✓ BibTeX copié",
+    "copyShareLink": "Copier le lien de partage",
+    "linkCopied": "✓ Lien copié",
+    "loadingLabs": "Chargement des laboratoires interactifs..."
+  },
+  "eventToLab": {
+    "ramon-llull-1308": "Faire tourner la volvelle de Lulle (Planche I)",
+    "aristotle-prior-analytics": "Tester le vérificateur de syllogismes (Planche III)",
+    "boole-1854": "Tester les portes à relais booléens (Planche III)",
+    "shannon-1937": "Explorer le laboratoire de circuits de commutation (Planche III)",
+    "turing-1936": "Lancer le simulateur de machine de Turing (Planche IV)",
+    "church-1936": "Explorer la calculabilité dans le labo Turing (Planche IV)",
+    "mcculloch-pitts-1943": "Comparer le neurone de 1943 et celui de 1958 (Planche II)",
+    "rosenblatt-1958": "Entraîner le perceptron de 1958 (Planche II)",
+    "minsky-papert-1969": "Résoudre XOR par rétropropagation à 2 couches (Planche VI)",
+    "backprop-1986": "Entraîner le MLP par rétropropagation en direct (Planche VI)",
+    "lecun-cnn-1989": "Explorer le laboratoire de convolution 2D (Planche VII)",
+    "alexnet-2012": "Explorer les cartes de caractéristiques CNN (Planche VII)",
+    "shannon-1948": "Mesurer l’entropie de Shannon (Planche VIII)",
+    "bayes-1763": "Lancer la mise à jour bayésienne (Planche IX)",
+    "gpt3-2020": "Tester l’échantillonneur Softmax à température (Planche IX)",
+    "transformer-2017": "Inspecter les poids d’auto-attention (Planche X)"
+  },
+  "worldMap": {
+    "eyebrow": "Cartographie des idées · Marqueurs groupés",
+    "headingPrefix": "Diffusion mondiale",
+    "ofConnector": "sur",
+    "milestonesSuffix": "jalons",
+    "playHistory": "Lancer la chronologie",
+    "pause": "Pause",
+    "allLineages": "Toutes les lignées",
+    "arcsLabel": "Arcs :",
+    "arcModes": {
+      "lineage": "Lignée",
+      "chronological": "Chronologique",
+      "none": "Aucun"
+    },
+    "colocatedLabel": "Jalons colocalisés",
+    "uniqueLocations": "lieux distincts",
+    "caption": "Les marqueurs numérotés regroupent les pôles colocalisés (ex. MIT, Princeton, San Francisco). Cliquez sur un marqueur pour consulter son dossier.",
+    "scrubberAria": "Filtrer les jalons jusqu’à l’année",
+    "svgAria": "Carte mondiale présentant les jalons de l’histoire de l’IA",
+    "clickToChoose": "cliquer pour choisir"
+  },
+  "media": {
+    "kinds": {
+      "portrait": "Portrait",
+      "manuscript": "Manuscrit",
+      "machine": "Machine",
+      "diagram": "Diagramme",
+      "software": "Logiciel",
+      "event": "Site historique",
+      "book": "Publication",
+      "artifact": "Artéfact"
+    },
+    "zoom": "⤢ Agrandir",
+    "zoomAria": "Inspecter l’image en plein écran",
+    "prevAria": "Image précédente",
+    "nextAria": "Image suivante",
+    "source": "Source ↗",
+    "closeEsc": "Fermer (ESC)",
+    "prevShort": "‹ Préc.",
+    "nextShort": "Suiv. ›",
+    "commons": "Commons ↗"
+  },
+  "yearFormat": {
+    "bce": "av. J.-C.",
+    "ce": "apr. J.-C.",
+    "bcCompact": "av. J.-C."
+  },
+  "regions": {
+    "Ionia / Greece": "Ionie / Grèce",
+    "Gandhāra (South Asia)": "Gandhāra (Asie du Sud)",
+    "China": "Chine",
+    "Athens, Greece": "Athènes, Grèce",
+    "Aegean / Greece": "Égée / Grèce",
+    "Alexandria, Egypt": "Alexandrie, Égypte",
+    "India": "Inde",
+    "Mesopotamia": "Mésopotamie",
+    "Baghdad (Bayt al-Ḥikma circle)": "Bagdad (cercle du Bayt al-Ḥikma)",
+    "Baghdad": "Bagdad",
+    "Diyarbakır (Artuqid)": "Diyarbakır (Artuqides)",
+    "Mallorca, Catalonia": "Majorque, Catalogne",
+    "Leiden / Paris": "Leyde / Paris",
+    "Rouen / Paris, France": "Rouen / Paris, France",
+    "London / Paris": "Londres / Paris",
+    "Leipzig / Hanover": "Leipzig / Hanovre",
+    "Vienna / Hanover": "Vienne / Hanovre",
+    "London, UK": "Londres, Royaume-Uni",
+    "Lyon, France": "Lyon, France",
+    "Cork, Ireland": "Cork, Irlande",
+    "Jena, Germany": "Iéna, Allemagne",
+    "Vienna, Austria": "Vienne, Autriche",
+    "Princeton, NJ, USA": "Princeton, NJ, États-Unis",
+    "Cambridge, UK": "Cambridge, Royaume-Uni",
+    "MIT, Cambridge, MA": "MIT, Cambridge, MA",
+    "Chicago, IL, USA": "Chicago, IL, États-Unis",
+    "Bell Labs, NJ, USA": "Bell Labs, NJ, États-Unis",
+    "Montreal, Canada": "Montréal, Canada",
+    "Manchester, UK": "Manchester, Royaume-Uni",
+    "Hanover, NH, USA": "Hanover, NH, États-Unis",
+    "Pittsburgh / Santa Monica": "Pittsburgh / Santa Monica",
+    "Ithaca / Buffalo, NY": "Ithaca / Buffalo, NY",
+    "Poughkeepsie, NY (IBM)": "Poughkeepsie, NY (IBM)",
+    "Stanford, CA, USA": "Stanford, CA, États-Unis",
+    "Menlo Park, CA (SRI)": "Menlo Park, CA (SRI)",
+    "Berkeley, CA, USA": "Berkeley, CA, États-Unis",
+    "Maynard, MA (DEC)": "Maynard, MA (DEC)",
+    "Pasadena, CA (Caltech)": "Pasadena, CA (Caltech)",
+    "San Diego / Toronto": "San Diego / Toronto",
+    "Bell Labs, Holmdel, NJ": "Bell Labs, Holmdel, NJ",
+    "New York, NY (IBM)": "New York, NY (IBM)",
+    "Munich, Germany": "Munich, Allemagne",
+    "Princeton / Stanford": "Princeton / Stanford",
+    "Toronto, Canada": "Toronto, Canada",
+    "Mountain View, CA": "Mountain View, CA",
+    "London, UK (DeepMind)": "Londres, Royaume-Uni (DeepMind)",
+    "San Francisco / Mountain View": "San Francisco / Mountain View",
+    "San Francisco, CA": "San Francisco, CA",
+    "Stockholm, Sweden": "Stockholm, Suède",
+    "Hangzhou, China": "Hangzhou, Chine",
+    "New York, NY (UN)": "New York, NY (ONU)",
+    "Stanford, CA (Global)": "Stanford, CA (Mondial)",
+    "Palo Alto, CA / London, UK": "Palo Alto, CA / Londres, Royaume-Uni",
+    "Geneva, Switzerland (UN)": "Genève, Suisse (ONU)",
+    "Brussels, Belgium (EU)": "Bruxelles, Belgique (UE)",
+    "San Francisco / Cambridge, UK": "San Francisco / Cambridge, Royaume-Uni",
+    "San Francisco, CA / Cambridge, MA": "San Francisco, CA / Cambridge, MA",
+    "Washington, D.C. (Global)": "Washington, D.C. (Mondial)",
+    "Global (U.S. · China · EU)": "Mondial (États-Unis · Chine · UE)"
+  }
+}

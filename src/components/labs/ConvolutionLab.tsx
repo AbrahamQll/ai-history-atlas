@@ -1,82 +1,68 @@
 import { useState } from 'react';
 import MathFormula from '../atlas/MathFormula';
+import type { AtlasSections } from '../atlas/constants';
 
 const SIZE = 7;
 
-const INPUT_PRESETS: Array<{ name: string; grid: number[][] }> = [
-  {
-    name: 'Vertical Line',
-    grid: [
-      [0, 0, 0, 1, 0, 0, 0],
-      [0, 0, 0, 1, 0, 0, 0],
-      [0, 0, 0, 1, 0, 0, 0],
-      [0, 0, 0, 1, 0, 0, 0],
-      [0, 0, 0, 1, 0, 0, 0],
-      [0, 0, 0, 1, 0, 0, 0],
-      [0, 0, 0, 1, 0, 0, 0],
-    ],
-  },
-  {
-    name: 'Horizontal Line',
-    grid: [
-      [0, 0, 0, 0, 0, 0, 0],
-      [0, 0, 0, 0, 0, 0, 0],
-      [0, 0, 0, 0, 0, 0, 0],
-      [1, 1, 1, 1, 1, 1, 1],
-      [0, 0, 0, 0, 0, 0, 0],
-      [0, 0, 0, 0, 0, 0, 0],
-      [0, 0, 0, 0, 0, 0, 0],
-    ],
-  },
-  {
-    name: 'Corner (L)',
-    grid: [
-      [0, 1, 0, 0, 0, 0, 0],
-      [0, 1, 0, 0, 0, 0, 0],
-      [0, 1, 0, 0, 0, 0, 0],
-      [0, 1, 0, 0, 0, 0, 0],
-      [0, 1, 0, 0, 0, 0, 0],
-      [0, 1, 1, 1, 1, 1, 0],
-      [0, 0, 0, 0, 0, 0, 0],
-    ],
-  },
-  {
-    name: 'Cross (+)',
-    grid: [
-      [0, 0, 0, 1, 0, 0, 0],
-      [0, 0, 0, 1, 0, 0, 0],
-      [0, 0, 0, 1, 0, 0, 0],
-      [1, 1, 1, 1, 1, 1, 1],
-      [0, 0, 0, 1, 0, 0, 0],
-      [0, 0, 0, 1, 0, 0, 0],
-      [0, 0, 0, 1, 0, 0, 0],
-    ],
-  },
-  {
-    name: 'Diagonal (/)',
-    grid: [
-      [0, 0, 0, 0, 0, 0, 1],
-      [0, 0, 0, 0, 0, 1, 0],
-      [0, 0, 0, 0, 1, 0, 0],
-      [0, 0, 0, 1, 0, 0, 0],
-      [0, 0, 1, 0, 0, 0, 0],
-      [0, 1, 0, 0, 0, 0, 0],
-      [1, 0, 0, 0, 0, 0, 0],
-    ],
-  },
+const INPUT_PRESETS: number[][][] = [
+  [
+    [0, 0, 0, 1, 0, 0, 0],
+    [0, 0, 0, 1, 0, 0, 0],
+    [0, 0, 0, 1, 0, 0, 0],
+    [0, 0, 0, 1, 0, 0, 0],
+    [0, 0, 0, 1, 0, 0, 0],
+    [0, 0, 0, 1, 0, 0, 0],
+    [0, 0, 0, 1, 0, 0, 0],
+  ],
+  [
+    [0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0],
+    [1, 1, 1, 1, 1, 1, 1],
+    [0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0],
+  ],
+  [
+    [0, 1, 0, 0, 0, 0, 0],
+    [0, 1, 0, 0, 0, 0, 0],
+    [0, 1, 0, 0, 0, 0, 0],
+    [0, 1, 0, 0, 0, 0, 0],
+    [0, 1, 0, 0, 0, 0, 0],
+    [0, 1, 1, 1, 1, 1, 0],
+    [0, 0, 0, 0, 0, 0, 0],
+  ],
+  [
+    [0, 0, 0, 1, 0, 0, 0],
+    [0, 0, 0, 1, 0, 0, 0],
+    [0, 0, 0, 1, 0, 0, 0],
+    [1, 1, 1, 1, 1, 1, 1],
+    [0, 0, 0, 1, 0, 0, 0],
+    [0, 0, 0, 1, 0, 0, 0],
+    [0, 0, 0, 1, 0, 0, 0],
+  ],
+  [
+    [0, 0, 0, 0, 0, 0, 1],
+    [0, 0, 0, 0, 0, 1, 0],
+    [0, 0, 0, 0, 1, 0, 0],
+    [0, 0, 0, 1, 0, 0, 0],
+    [0, 0, 1, 0, 0, 0, 0],
+    [0, 1, 0, 0, 0, 0, 0],
+    [1, 0, 0, 0, 0, 0, 0],
+  ],
 ];
 
-const KERNEL_PRESETS: Array<{ name: string; k: number[][] }> = [
-  { name: 'Vertical Edge', k: [[-1, 0, 1], [-2, 0, 2], [-1, 0, 1]] },
-  { name: 'Horizontal Edge', k: [[-1, -2, -1], [0, 0, 0], [1, 2, 1]] },
-  { name: 'Laplacian', k: [[0, -1, 0], [-1, 4, -1], [0, -1, 0]] },
-  { name: 'Sharpen', k: [[0, -1, 0], [-1, 5, -1], [0, -1, 0]] },
-  { name: 'Box Sum', k: [[1, 1, 1], [1, 1, 1], [1, 1, 1]] },
+const KERNEL_PRESETS: number[][][] = [
+  [[-1, 0, 1], [-2, 0, 2], [-1, 0, 1]],
+  [[-1, -2, -1], [0, 0, 0], [1, 2, 1]],
+  [[0, -1, 0], [-1, 4, -1], [0, -1, 0]],
+  [[0, -1, 0], [-1, 5, -1], [0, -1, 0]],
+  [[1, 1, 1], [1, 1, 1], [1, 1, 1]],
 ];
 
-export default function ConvolutionLab() {
-  const [grid, setGrid] = useState<number[][]>(() => INPUT_PRESETS[2].grid.map((r) => [...r]));
-  const [kernel, setKernel] = useState<number[][]>(() => KERNEL_PRESETS[0].k.map((r) => [...r]));
+export default function ConvolutionLab({ copy }: { copy: AtlasSections['labs']['cnn'] }) {
+  const [grid, setGrid] = useState<number[][]>(() => INPUT_PRESETS[2].map((r) => [...r]));
+  const [kernel, setKernel] = useState<number[][]>(() => KERNEL_PRESETS[0].map((r) => [...r]));
   const [useRelu, setUseRelu] = useState(true);
   const [hoverOut, setHoverOut] = useState<[number, number]>([2, 1]);
 
@@ -92,7 +78,6 @@ export default function ConvolutionLab() {
     );
   };
 
-  // Valid 3x3 cross-correlation/convolution output: (7-3+1) x (7-3+1) = 5x5
   const outSize = SIZE - 2;
   const featureMap: number[][] = Array.from({ length: outSize }, (_, r) =>
     Array.from({ length: outSize }, (_, c) => {
@@ -106,7 +91,6 @@ export default function ConvolutionLab() {
     })
   );
 
-  // 2x2 Max Pooling (stride 2) on 5x5 -> 2x2
   const pooled: number[][] = [0, 2].map((r) =>
     [0, 2].map((c) => Math.max(featureMap[r][c], featureMap[r][c + 1], featureMap[r + 1][c], featureMap[r + 1][c + 1]))
   );
@@ -130,10 +114,10 @@ export default function ConvolutionLab() {
       <div className="flex flex-wrap items-start justify-between gap-3 border-b pb-4" style={{ borderColor: 'var(--border)' }}>
         <div>
           <span className="font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent)' }}>
-            LeCun CNN (1989) &rarr; AlexNet (2012) &middot; Feature Extraction Without Hand-Coded Rules
+            {copy.eyebrow}
           </span>
           <h3 className="font-editorial text-2xl font-semibold" style={{ color: 'var(--ink)' }}>
-            2D Convolution, ReLU &amp; Max-Pooling Lab
+            {copy.title}
           </h3>
         </div>
         <button
@@ -142,28 +126,28 @@ export default function ConvolutionLab() {
           className="atlas-btn px-3 py-1.5 font-mono-archival text-xs font-semibold"
           style={useRelu ? { borderColor: 'var(--accent-3)', backgroundColor: 'var(--accent-3-soft)', color: 'var(--accent-3)' } : undefined}
         >
-          ReLU: {useRelu ? 'ON (max(0,z))' : 'OFF (raw)'}
+          {useRelu ? copy.reluOn : copy.reluOff}
         </button>
       </div>
 
       {/* Presets */}
       <div className="flex flex-wrap justify-between gap-3 text-xs">
         <div className="flex flex-wrap items-center gap-1.5">
-          <span className="font-mono-archival text-[10px] uppercase" style={{ color: 'var(--ink-muted)' }}>Image:</span>
-          {INPUT_PRESETS.map((p) => (
-            <button key={p.name} type="button" onClick={() => setGrid(p.grid.map((r) => [...r]))} className="atlas-btn px-2 py-1 text-[11px]">
-              {p.name}
+          <span className="font-mono-archival text-[10px] uppercase" style={{ color: 'var(--ink-muted)' }}>{copy.imageLabel}</span>
+          {INPUT_PRESETS.map((preset, i) => (
+            <button key={i} type="button" onClick={() => setGrid(preset.map((r) => [...r]))} className="atlas-btn px-2 py-1 text-[11px]">
+              {copy.inputPresets[i]}
             </button>
           ))}
           <button type="button" onClick={() => setGrid(Array.from({ length: SIZE }, () => Array(SIZE).fill(0)))} className="atlas-btn px-2 py-1 text-[11px]">
-            Clear
+            {copy.clear}
           </button>
         </div>
         <div className="flex flex-wrap items-center gap-1.5">
-          <span className="font-mono-archival text-[10px] uppercase" style={{ color: 'var(--ink-muted)' }}>Kernel:</span>
-          {KERNEL_PRESETS.map((p) => (
-            <button key={p.name} type="button" onClick={() => setKernel(p.k.map((r) => [...r]))} className="atlas-btn px-2 py-1 text-[11px]">
-              {p.name}
+          <span className="font-mono-archival text-[10px] uppercase" style={{ color: 'var(--ink-muted)' }}>{copy.kernelLabel}</span>
+          {KERNEL_PRESETS.map((kPreset, i) => (
+            <button key={i} type="button" onClick={() => setKernel(kPreset.map((r) => [...r]))} className="atlas-btn px-2 py-1 text-[11px]">
+              {copy.kernelPresets[i]}
             </button>
           ))}
         </div>
@@ -174,9 +158,9 @@ export default function ConvolutionLab() {
         {/* Input 7x7 */}
         <div className="space-y-2">
           <div className="font-mono-archival text-[10px] uppercase tracking-[0.14em]" style={{ color: 'var(--ink-muted)' }}>
-            1. Input (7&times;7, click to draw)
+            {copy.step1}
           </div>
-          <div className="inline-grid grid-cols-7 gap-1 border p-2" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
+          <div dir="ltr" className="inline-grid grid-cols-7 gap-1 border p-2" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
             {grid.map((row, r) =>
               row.map((val, c) => {
                 const inWindow = r >= hr && r < hr + 3 && c >= hc && c < hc + 3;
@@ -204,9 +188,9 @@ export default function ConvolutionLab() {
         {/* Kernel 3x3 */}
         <div className="space-y-2">
           <div className="font-mono-archival text-[10px] uppercase tracking-[0.14em]" style={{ color: 'var(--ink-muted)' }}>
-            2. Kernel (3&times;3, click to edit)
+            {copy.step2}
           </div>
-          <div className="inline-grid grid-cols-3 gap-1 border p-2" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
+          <div dir="ltr" className="inline-grid grid-cols-3 gap-1 border p-2" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
             {kernel.map((row, r) =>
               row.map((val, c) => (
                 <button
@@ -230,9 +214,9 @@ export default function ConvolutionLab() {
         {/* Feature Map 5x5 */}
         <div className="space-y-2">
           <div className="font-mono-archival text-[10px] uppercase tracking-[0.14em]" style={{ color: 'var(--ink-muted)' }}>
-            3. Feature Map (5&times;5, hover/click)
+            {copy.step3}
           </div>
-          <div className="inline-grid grid-cols-5 gap-1 border p-2" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
+          <div dir="ltr" className="inline-grid grid-cols-5 gap-1 border p-2" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
             {featureMap.map((row, r) =>
               row.map((val, c) => {
                 const isSel = r === hr && c === hc;
@@ -267,9 +251,9 @@ export default function ConvolutionLab() {
         {/* 2x2 Max Pool */}
         <div className="space-y-2">
           <div className="font-mono-archival text-[10px] uppercase tracking-[0.14em]" style={{ color: 'var(--ink-muted)' }}>
-            4. MaxPool (2&times;2)
+            {copy.step4}
           </div>
-          <div className="inline-grid grid-cols-2 gap-1.5 border p-2.5" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
+          <div dir="ltr" className="inline-grid grid-cols-2 gap-1.5 border p-2.5" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
             {pooled.map((row, r) =>
               row.map((val, c) => (
                 <div
@@ -287,8 +271,8 @@ export default function ConvolutionLab() {
 
       {/* Exact readout */}
       <div className="atlas-card space-y-2 p-3.5 text-xs" style={{ backgroundColor: 'var(--surface-alt)' }}>
-        <div className="font-mono-archival" style={{ color: 'var(--ink)' }}>
-          Output[{hr}, {hc}] = {rawTerms.length ? rawTerms.join(' + ') : '0'} = <strong>{rawSum}</strong>
+        <div className="citation-ltr font-mono-archival" style={{ color: 'var(--ink)' }}>
+          {copy.outputPrefix}[{hr}, {hc}] = {rawTerms.length ? rawTerms.join(' + ') : '0'} = <strong>{rawSum}</strong>
           {useRelu && (
             <> &rarr; ReLU({rawSum}) = <strong style={{ color: 'var(--accent-3)' }}>{activeVal}</strong></>
           )}

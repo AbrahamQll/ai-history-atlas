@@ -9,7 +9,9 @@ import {
   LINEAGES,
   LINEAGE_COLOR,
   formatYear,
+  localizeRegion,
   type AtlasEvent,
+  type AtlasSections,
   type AtlasUI,
   type EventTextItem,
 } from './constants';
@@ -18,23 +20,23 @@ const WorldMap = lazy(() => import('./WorldMap'));
 const InteractiveLabs = lazy(() => import('./InteractiveLabs'));
 type LabId = import('./InteractiveLabs').LabId;
 
-const EVENT_TO_LAB: Record<string, { lab: LabId; label: string }> = {
-  'ramon-llull-1308': { lab: 'llull', label: 'Spin Llull Volvelle (Plate I)' },
-  'aristotle-prior-analytics': { lab: 'logic', label: 'Try Syllogism Checker (Plate III)' },
-  'boole-1854': { lab: 'logic', label: 'Try Boolean Relay Gates (Plate III)' },
-  'shannon-1937': { lab: 'logic', label: 'Try Switching Circuit Lab (Plate III)' },
-  'turing-1936': { lab: 'turing', label: 'Run Turing Machine Simulator (Plate IV)' },
-  'church-1936': { lab: 'turing', label: 'Explore Computability in Turing Lab (Plate IV)' },
-  'mcculloch-pitts-1943': { lab: 'neuron', label: 'Compare 1943 vs. 1958 Neuron (Plate II)' },
-  'rosenblatt-1958': { lab: 'neuron', label: 'Train 1958 Perceptron (Plate II)' },
-  'minsky-papert-1969': { lab: 'backprop', label: 'Solve XOR with 2-Layer Backprop (Plate VI)' },
-  'backprop-1986': { lab: 'backprop', label: 'Train Live Backprop MLP (Plate VI)' },
-  'lecun-cnn-1989': { lab: 'cnn', label: 'Explore 2D Convolution Lab (Plate VII)' },
-  'alexnet-2012': { lab: 'cnn', label: 'Explore CNN Feature Maps (Plate VII)' },
-  'shannon-1948': { lab: 'entropy', label: 'Measure Shannon Entropy (Plate VIII)' },
-  'bayes-1763': { lab: 'bayes', label: 'Run Bayes Belief Updater (Plate IX)' },
-  'gpt3-2020': { lab: 'bayes', label: 'Try Softmax Temperature Sampler (Plate IX)' },
-  'transformer-2017': { lab: 'attention', label: 'Inspect Self-Attention Weights (Plate X)' },
+const EVENT_TO_LAB_ID: Record<string, LabId> = {
+  'ramon-llull-1308': 'llull',
+  'aristotle-prior-analytics': 'logic',
+  'boole-1854': 'logic',
+  'shannon-1937': 'logic',
+  'turing-1936': 'turing',
+  'church-1936': 'turing',
+  'mcculloch-pitts-1943': 'neuron',
+  'rosenblatt-1958': 'neuron',
+  'minsky-papert-1969': 'backprop',
+  'backprop-1986': 'backprop',
+  'lecun-cnn-1989': 'cnn',
+  'alexnet-2012': 'cnn',
+  'shannon-1948': 'entropy',
+  'bayes-1763': 'bayes',
+  'gpt3-2020': 'bayes',
+  'transformer-2017': 'attention',
 };
 
 const VALID_LABS: LabId[] = [
@@ -47,6 +49,7 @@ interface Props {
   locale: string;
   base: string;
   ui: AtlasUI;
+  sections: AtlasSections;
   isTranslated: boolean;
   events: AtlasEvent[];
   eventsText: Record<string, EventTextItem>;
@@ -55,39 +58,11 @@ interface Props {
   totalCount: number;
 }
 
-const HISTORICAL_LAYERS = [
-  {
-    id: 'myth',
-    roman: 'I',
-    title: 'Myth & Imagined Agency',
-    period: 'c. 8th–4th c. BCE',
-    thesis: 'Humanity imagined manufactured beings endowed with mind (noos), modular functional organs, and self-acting labor millennia before electronics.',
-    anchors: ['homer-iliad', 'liezi-yan-shi', 'aristotle-politics'],
-  },
-  {
-    id: 'formal',
-    roman: 'II',
-    title: 'Formal Systems & Rules',
-    period: 'c. 6th c. BCE – 1308 CE',
-    thesis: 'Language, logic, calculation, and combinatorics were abstracted into explicit, repeatable rules decoupled from human intuition.',
-    anchors: ['panini-ashtadhyayi', 'aristotle-prior-analytics', 'al-khwarizmi', 'ramon-llull-1308'],
-  },
-  {
-    id: 'compute',
-    roman: 'III',
-    title: 'Computation, Probability & Neurons',
-    period: '1637 – 1950 CE',
-    thesis: 'Programmable machines, Boolean relays, universal computability, binary logical neurons, entropy, and Bayesian inference united into modern theory.',
-    anchors: ['lovelace-1843', 'turing-1936', 'mcculloch-pitts-1943', 'shannon-1948'],
-  },
-  {
-    id: 'discipline',
-    roman: 'IV',
-    title: 'Named Scientific Discipline',
-    period: 'Aug 31, 1955 / Summer 1956',
-    thesis: 'McCarthy, Minsky, Rochester, and Shannon coined “artificial intelligence” and launched a coordinated research agenda that survives to 2026.',
-    anchors: ['dartmouth-1955', 'logic-theorist-1956', 'rosenblatt-1958', 'deepseek-r1-2025'],
-  },
+const HISTORICAL_LAYER_META = [
+  { id: 'myth' as const, anchors: ['homer-iliad', 'liezi-yan-shi', 'aristotle-politics'] },
+  { id: 'formal' as const, anchors: ['panini-ashtadhyayi', 'aristotle-prior-analytics', 'al-khwarizmi', 'ramon-llull-1308'] },
+  { id: 'compute' as const, anchors: ['lovelace-1843', 'turing-1936', 'mcculloch-pitts-1943', 'shannon-1948'] },
+  { id: 'discipline' as const, anchors: ['dartmouth-1955', 'logic-theorist-1956', 'rosenblatt-1958', 'deepseek-r1-2025'] },
 ];
 
 function LoadingPlate({ label }: { label: string }) {
@@ -106,6 +81,7 @@ export default function AtlasShell({
   locale,
   base,
   ui,
+  sections,
   isTranslated,
   events,
   eventsText,
@@ -120,6 +96,8 @@ export default function AtlasShell({
     return src.startsWith('http') ? src : `${base}${src}`;
   };
   const getAlbumCount = (id: string) => media[id]?.length ?? 0;
+  const getRegion = (r: string) => localizeRegion(r, ui.regions);
+
   const totalImages = useMemo(
     () => Object.values(media).reduce((acc, list) => acc + list.length, 0),
     [media]
@@ -140,7 +118,6 @@ export default function AtlasShell({
   const [cmdOpen, setCmdOpen] = useState(false);
   const [cmdQuery, setCmdQuery] = useState('');
 
-  // Load persisted reading progress
   useEffect(() => {
     try {
       const raw = localStorage.getItem('ai-atlas-explored');
@@ -151,7 +128,6 @@ export default function AtlasShell({
     } catch {}
   }, []);
 
-  // Mark event as explored whenever opened
   useEffect(() => {
     if (!selectedId) return;
     setCopiedKind(null);
@@ -170,7 +146,6 @@ export default function AtlasShell({
     [events]
   );
 
-  // Sync URL hash on mount
   useEffect(() => {
     const hash = window.location.hash.replace(/^#/, '');
     if (!hash) return;
@@ -189,7 +164,6 @@ export default function AtlasShell({
     }
   }, [events]);
 
-  // Write hash when tab, lab, or selected event changes
   useEffect(() => {
     const params = new URLSearchParams();
     params.set('tab', tab);
@@ -201,7 +175,6 @@ export default function AtlasShell({
     }
   }, [tab, activeLab, selectedId]);
 
-  // Keyboard shortcuts: Ctrl/Cmd+K, Escape, Arrow keys inside drawer
   useEffect(() => {
     const triggerBtn = document.getElementById('atlas-cmd-trigger');
     const openCmd = () => {
@@ -226,7 +199,9 @@ export default function AtlasShell({
         if (goNext && idx < sortedEvents.length - 1) setSelectedId(sortedEvents[idx + 1].id);
         if (goPrev && idx > 0) setSelectedId(sortedEvents[idx - 1].id);
       } else if (!cmdOpen && e.key.toLowerCase() === 'r' && !['INPUT', 'TEXTAREA', 'SELECT'].includes((e.target as HTMLElement)?.tagName || '')) {
-        const pick = sortedEvents[Math.floor(Math.random() * sortedEvents.length)];
+        const unread = sortedEvents.filter((ev) => !explored.includes(ev.id));
+        const pool = unread.length > 0 ? unread : sortedEvents;
+        const pick = pool[Math.floor(Math.random() * pool.length)];
         if (pick) setSelectedId(pick.id);
       }
     };
@@ -235,9 +210,8 @@ export default function AtlasShell({
       triggerBtn?.removeEventListener('click', openCmd);
       window.removeEventListener('keydown', onKey);
     };
-  }, [cmdOpen, selectedId, sortedEvents]);
+  }, [cmdOpen, selectedId, sortedEvents, explored]);
 
-  // Lock background scroll when drawer or modal open
   useEffect(() => {
     if (selectedId || cmdOpen) {
       const prev = document.body.style.overflow;
@@ -267,6 +241,7 @@ export default function AtlasShell({
         const t = eventsText[e.id];
         return (
           e.region.toLowerCase().includes(q) ||
+          getRegion(e.region).toLowerCase().includes(q) ||
           (e.figure || '').toLowerCase().includes(q) ||
           (e.citation || '').toLowerCase().includes(q) ||
           (t?.title || '').toLowerCase().includes(q) ||
@@ -274,7 +249,7 @@ export default function AtlasShell({
           (t?.displayDate || '').toLowerCase().includes(q)
         );
       });
-  }, [sortedEvents, eventsText, era, lineage, onlyQuotes, onlyFormulas, readFilter, explored, query]);
+  }, [sortedEvents, eventsText, era, lineage, onlyQuotes, onlyFormulas, readFilter, explored, query, ui.regions]);
 
   const cmdMatches = useMemo(() => {
     const q = cmdQuery.trim().toLowerCase();
@@ -286,12 +261,13 @@ export default function AtlasShell({
           (t?.title || '').toLowerCase().includes(q) ||
           (e.figure || '').toLowerCase().includes(q) ||
           e.region.toLowerCase().includes(q) ||
+          getRegion(e.region).toLowerCase().includes(q) ||
           (t?.displayDate || '').toLowerCase().includes(q) ||
           (e.citation || '').toLowerCase().includes(q)
         );
       })
       .slice(0, 12);
-  }, [sortedEvents, eventsText, cmdQuery]);
+  }, [sortedEvents, eventsText, cmdQuery, ui.regions]);
 
   const selIdx = selectedId ? sortedEvents.findIndex((e) => e.id === selectedId) : -1;
   const selEv = selIdx >= 0 ? sortedEvents[selIdx] : null;
@@ -346,7 +322,11 @@ export default function AtlasShell({
   };
 
   const exploredPct = Math.round((explored.length / Math.max(1, events.length)) * 100);
-  const activeBirth = HISTORICAL_LAYERS[birthIdx];
+  const activeLayerMeta = HISTORICAL_LAYER_META[birthIdx];
+  const activeLayer = ui.historicalLayers[activeLayerMeta.id];
+
+  const selLabId = selEv ? EVENT_TO_LAB_ID[selEv.id] : undefined;
+  const selLabLabel = selEv ? (ui.eventToLab as Record<string, string>)[selEv.id] : undefined;
 
   return (
     <div className="space-y-8">
@@ -364,11 +344,11 @@ export default function AtlasShell({
 
         {/* Key Stats Strip */}
         <div className="mx-auto mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-mono-archival text-[11px] uppercase tracking-[0.14em]" style={{ color: 'var(--ink-muted)' }}>
-          <span><strong style={{ color: 'var(--ink)' }}>{events.length}</strong> Milestones</span>
-          <span><strong style={{ color: 'var(--ink)' }}>{totalImages}</strong> Archival Images</span>
-          <span><strong style={{ color: 'var(--ink)' }}>{LINEAGES.length}</strong> Lineages</span>
-          <span><strong style={{ color: 'var(--ink)' }}>10</strong> Interactive Labs</span>
-          <span><strong style={{ color: 'var(--ink)' }}>5</strong> Themes</span>
+          <span><strong style={{ color: 'var(--ink)' }}>{events.length}</strong> {ui.stats.milestones}</span>
+          <span><strong style={{ color: 'var(--ink)' }}>{totalImages}</strong> {ui.stats.archivalImages}</span>
+          <span><strong style={{ color: 'var(--ink)' }}>{LINEAGES.length}</strong> {ui.stats.lineages}</span>
+          <span><strong style={{ color: 'var(--ink)' }}>10</strong> {ui.stats.interactiveLabs}</span>
+          <span><strong style={{ color: 'var(--ink)' }}>5</strong> {ui.stats.themes}</span>
           <span>
             <strong style={{ color: isTranslated ? 'var(--accent-3)' : 'var(--accent)' }}>
               {locale.toUpperCase()}
@@ -381,7 +361,7 @@ export default function AtlasShell({
         <div className="mx-auto mt-5 flex max-w-xl flex-wrap items-center justify-center gap-3">
           <div className="flex min-w-[200px] flex-1 items-center gap-2.5 text-start">
             <span className="font-mono-archival shrink-0 text-[10px] uppercase tracking-[0.12em]" style={{ color: 'var(--ink-muted)' }}>
-              Explored {explored.length}/{events.length}
+              {ui.progress.explored} {explored.length}/{events.length}
             </span>
             <div className="h-1.5 flex-1 overflow-hidden rounded-full" style={{ backgroundColor: 'var(--border)' }}>
               <div className="h-full transition-all" style={{ width: `${exploredPct}%`, backgroundColor: 'var(--accent-3)' }} />
@@ -393,9 +373,9 @@ export default function AtlasShell({
             onClick={openRandom}
             className="atlas-btn px-3 py-1 font-mono-archival text-[10px] font-semibold uppercase tracking-[0.12em]"
             style={{ borderColor: 'var(--accent)', color: 'var(--accent)' }}
-            title="Shortcut: press R"
+            title={ui.progress.surpriseShortcut}
           >
-            Surprise Me (R)
+            {ui.progress.surpriseMe}
           </button>
         </div>
       </header>
@@ -419,7 +399,7 @@ export default function AtlasShell({
       {/* Primary Interactive View Switcher */}
       <nav
         role="tablist"
-        aria-label="Atlas sections"
+        aria-label={ui.brandTitle}
         className="flex items-center gap-1.5 overflow-x-auto border-b pb-2 no-scrollbar"
         style={{ borderColor: 'var(--border)' }}
       >
@@ -468,14 +448,15 @@ export default function AtlasShell({
             <div className="grid lg:grid-cols-[310px_1fr]">
               <div className="border-b p-5 lg:border-b-0 lg:border-e" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)' }}>
                 <div className="mb-3 font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent)' }}>
-                  Exhibition Thesis &middot; Four Historical Layers
+                  {ui.exhibition.thesisEyebrow}
                 </div>
                 <div className="space-y-2">
-                  {HISTORICAL_LAYERS.map((b, i) => {
+                  {HISTORICAL_LAYER_META.map((meta, i) => {
+                    const b = ui.historicalLayers[meta.id];
                     const active = i === birthIdx;
                     return (
                       <button
-                        key={b.id}
+                        key={meta.id}
                         type="button"
                         onClick={() => setBirthIdx(i)}
                         className="atlas-btn flex w-full items-start gap-3 p-3 text-start"
@@ -497,7 +478,7 @@ export default function AtlasShell({
                         </span>
                         <span>
                           <span className="block text-xs font-semibold" style={{ color: 'var(--ink)' }}>{b.title}</span>
-                          <span className="citation-ltr font-mono-archival text-[10px]" style={{ color: 'var(--ink-muted)' }}>{b.period}</span>
+                          <span className="font-mono-archival text-[10px]" style={{ color: 'var(--ink-muted)' }}>{b.period}</span>
                         </span>
                       </button>
                     );
@@ -507,19 +488,19 @@ export default function AtlasShell({
 
               <div className="flex flex-col justify-between gap-6 p-6 sm:p-8">
                 <div>
-                  <span className="citation-ltr font-mono-archival text-[11px] uppercase tracking-[0.18em]" style={{ color: 'var(--accent)' }}>
-                    Layer {activeBirth.roman} &middot; {activeBirth.period}
+                  <span className="font-mono-archival text-[11px] uppercase tracking-[0.18em]" style={{ color: 'var(--accent)' }}>
+                    {ui.exhibition.layerPrefix} {activeLayer.roman} &middot; {activeLayer.period}
                   </span>
                   <h2 className="font-editorial mt-2 text-2xl font-semibold sm:text-3xl" style={{ color: 'var(--ink)' }}>
-                    {activeBirth.title}
+                    {activeLayer.title}
                   </h2>
                   <p className="mt-3 max-w-2xl text-sm leading-relaxed sm:text-[15px]" style={{ color: 'var(--ink-secondary)' }}>
-                    {activeBirth.thesis}
+                    {activeLayer.thesis}
                   </p>
                 </div>
 
                 <div className="grid gap-3 sm:grid-cols-2">
-                  {activeBirth.anchors.map((id) => {
+                  {activeLayerMeta.anchors.map((id) => {
                     const ev = events.find((e) => e.id === id);
                     const t = eventsText[id];
                     if (!ev || !t) return null;
@@ -538,15 +519,16 @@ export default function AtlasShell({
                           size="sm"
                           imageUrl={getCover(ev.id)}
                           albumCount={getAlbumCount(ev.id)}
+                          yearFormat={ui.yearFormat}
                         />
                         <div className="min-w-0">
-                          <div className="citation-ltr font-mono-archival text-[10px]" style={{ color: 'var(--accent)' }}>
+                          <div className="font-mono-archival text-[10px]" style={{ color: 'var(--accent)' }}>
                             {t.displayDate}
                           </div>
                           <div className="font-editorial truncate text-sm font-semibold" style={{ color: 'var(--ink)' }}>
                             {t.title}
                           </div>
-                          <div className="truncate text-[11px]" style={{ color: 'var(--ink-muted)' }}>{ev.region}</div>
+                          <div className="truncate text-[11px]" style={{ color: 'var(--ink-muted)' }}>{getRegion(ev.region)}</div>
                         </div>
                       </button>
                     );
@@ -561,10 +543,10 @@ export default function AtlasShell({
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <div>
                 <p className="font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent)' }}>
-                  Explore by Thread
+                  {ui.exhibition.exploreByThread}
                 </p>
                 <h2 className="font-editorial text-2xl font-semibold sm:text-3xl" style={{ color: 'var(--ink)' }}>
-                  Seven Converging Intellectual Lineages
+                  {ui.exhibition.sevenLineagesHeading}
                 </h2>
               </div>
               <button
@@ -573,13 +555,14 @@ export default function AtlasShell({
                 className="atlas-btn px-3 py-1.5 text-xs font-medium"
                 style={{ color: 'var(--accent-2)', borderColor: 'var(--accent-2)' }}
               >
-                Trace on World Map &rarr;
+                {ui.exhibition.traceOnWorldMap} <span className="icon-directional">&rarr;</span>
               </button>
             </div>
 
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {LINEAGES.map((l) => {
                 const count = events.filter((e) => e.lineages.includes(l.id)).length;
+                const loc = ui.lineages[l.id];
                 return (
                   <button
                     key={l.id}
@@ -589,10 +572,14 @@ export default function AtlasShell({
                     style={{ borderTop: `3px solid ${l.color}` }}
                   >
                     <div className="flex w-full items-center justify-between">
-                      <span className="font-editorial text-lg font-semibold" style={{ color: 'var(--ink)' }}>{l.label}</span>
+                      <span className="font-editorial text-lg font-semibold" style={{ color: 'var(--ink)' }}>
+                        {loc?.label ?? l.label}
+                      </span>
                       <span className="font-mono-archival text-xs font-semibold" style={{ color: l.color }}>{count}</span>
                     </div>
-                    <p className="text-xs leading-relaxed" style={{ color: 'var(--ink-muted)' }}>{l.desc}</p>
+                    <p className="text-xs leading-relaxed" style={{ color: 'var(--ink-muted)' }}>
+                      {loc?.desc ?? l.desc}
+                    </p>
                   </button>
                 );
               })}
@@ -606,14 +593,14 @@ export default function AtlasShell({
               >
                 <div>
                   <span className="font-mono-archival text-[10px] uppercase tracking-[0.16em]" style={{ color: 'var(--accent)' }}>
-                    Hands-On Studio
+                    {ui.exhibition.handsOnStudio}
                   </span>
                   <div className="font-editorial mt-1 text-lg font-semibold" style={{ color: 'var(--ink)' }}>
-                    Open 10 Interactive Labs
+                    {ui.exhibition.openTenLabs}
                   </div>
                 </div>
                 <span className="text-xs font-medium" style={{ color: 'var(--accent)' }}>
-                  Turing Machine, Backprop XOR, CNN, Bayes, Attention &rarr;
+                  {ui.exhibition.labsPreviewList} <span className="icon-directional">&rarr;</span>
                 </span>
               </button>
             </div>
@@ -622,11 +609,12 @@ export default function AtlasShell({
           {/* Era Journey Strip */}
           <section className="space-y-4">
             <p className="font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent)' }}>
-              Walk Through Time
+              {ui.exhibition.walkThroughTime}
             </p>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {ERAS.filter((e) => e.id !== 'all').map((er) => {
                 const count = events.filter((ev) => ev.era === er.id).length;
+                const loc = ui.eras[er.id];
                 return (
                   <button
                     key={er.id}
@@ -634,14 +622,14 @@ export default function AtlasShell({
                     onClick={() => jumpToCatalogue({ era: er.id })}
                     className="atlas-card-interactive flex cursor-pointer flex-col items-start p-4 text-start"
                   >
-                    <span className="citation-ltr font-mono-archival text-[10px]" style={{ color: 'var(--accent)' }}>
-                      {er.range}
+                    <span className="font-mono-archival text-[10px]" style={{ color: 'var(--accent)' }}>
+                      {loc?.range ?? er.range}
                     </span>
                     <span className="font-editorial mt-1 text-lg font-semibold" style={{ color: 'var(--ink)' }}>
-                      {er.label}
+                      {loc?.label ?? er.label}
                     </span>
                     <span className="mt-2 font-mono-archival text-[11px]" style={{ color: 'var(--ink-muted)' }}>
-                      {count} catalogued entries &rarr;
+                      {count} {ui.exhibition.cataloguedEntries} <span className="icon-directional">&rarr;</span>
                     </span>
                   </button>
                 );
@@ -654,15 +642,15 @@ export default function AtlasShell({
       {/* ================================================================
           VIEW 2: MONOGRAPH ESSAY
          ================================================================ */}
-      {tab === 'essay' && <MonographEssay onOpenEvent={setSelectedId} />}
+      {tab === 'essay' && <MonographEssay copy={sections.monograph} onOpenEvent={setSelectedId} />}
 
       {/* ================================================================
           VIEW 3: TIMELINE & CLUSTERED WORLD MAP
          ================================================================ */}
       {tab === 'atlas' && (
         <div className="space-y-8">
-          <Suspense fallback={<LoadingPlate label="Loading Cartographic Atlas..." />}>
-            <WorldMap events={events} eventsText={eventsText} onSelect={setSelectedId} />
+          <Suspense fallback={<LoadingPlate label={ui.timeline.loadingMap} />}>
+            <WorldMap events={events} eventsText={eventsText} ui={ui} onSelect={setSelectedId} />
           </Suspense>
 
           {/* Horizontal Scrollable Visual Timeline */}
@@ -670,14 +658,14 @@ export default function AtlasShell({
             <div className="mb-4 flex items-baseline justify-between border-b pb-3" style={{ borderColor: 'var(--border)' }}>
               <div>
                 <span className="font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent)' }}>
-                  Chronological Ribbon &middot; Horizontal Scroll
+                  {ui.timeline.ribbonEyebrow}
                 </span>
                 <h3 className="font-editorial text-2xl font-semibold" style={{ color: 'var(--ink)' }}>
-                  Every Milestone ({sortedEvents.length})
+                  {ui.timeline.everyMilestone} ({sortedEvents.length})
                 </h3>
               </div>
               <span className="font-mono-archival text-[11px]" style={{ color: 'var(--ink-muted)' }}>
-                750 BCE &rarr; 2026 CE
+                {ui.timeline.spanLabel}
               </span>
             </div>
 
@@ -702,13 +690,14 @@ export default function AtlasShell({
                         size="sm"
                         imageUrl={getCover(ev.id)}
                         albumCount={getAlbumCount(ev.id)}
+                        yearFormat={ui.yearFormat}
                       />
                       <div className="min-w-0">
-                        <span className="citation-ltr font-mono-archival block text-[10px] font-semibold" style={{ color }}>
-                          {formatYear(ev.yearStart)}
+                        <span className="font-mono-archival block text-[10px] font-semibold" style={{ color }}>
+                          {formatYear(ev.yearStart, false, ui.yearFormat)}
                         </span>
                         <span className="block truncate text-[11px]" style={{ color: 'var(--ink-muted)' }}>
-                          {ev.region}
+                          {getRegion(ev.region)}
                         </span>
                       </div>
                     </div>
@@ -743,7 +732,7 @@ export default function AtlasShell({
                 className="atlas-btn px-3 py-2 text-xs font-medium"
                 style={onlyQuotes ? { borderColor: 'var(--accent)', backgroundColor: 'var(--accent-soft)', color: 'var(--accent)' } : undefined}
               >
-                Primary Quotes
+                {ui.catalogue.primaryQuotes}
               </button>
               <button
                 type="button"
@@ -751,7 +740,7 @@ export default function AtlasShell({
                 className="atlas-btn px-3 py-2 text-xs font-medium"
                 style={onlyFormulas ? { borderColor: 'var(--accent-2)', backgroundColor: 'var(--accent-2-soft)', color: 'var(--accent-2)' } : undefined}
               >
-                Equations
+                {ui.catalogue.equations}
               </button>
               <button
                 type="button"
@@ -759,7 +748,7 @@ export default function AtlasShell({
                 className="atlas-btn px-3 py-2 text-xs font-medium"
                 style={readFilter !== 'all' ? { borderColor: 'var(--accent-3)', backgroundColor: 'var(--accent-3-soft)', color: 'var(--accent-3)' } : undefined}
               >
-                {readFilter === 'all' ? 'Read: All' : readFilter === 'unread' ? 'Unread Only' : 'Explored Only'}
+                {readFilter === 'all' ? ui.catalogue.readAll : readFilter === 'unread' ? ui.catalogue.unreadOnly : ui.catalogue.exploredOnly}
               </button>
               {hasActiveFilter && (
                 <button
@@ -768,7 +757,7 @@ export default function AtlasShell({
                   className="atlas-btn px-3 py-2 text-xs font-medium"
                   style={{ color: 'var(--accent)' }}
                 >
-                  Reset
+                  {ui.catalogue.reset}
                 </button>
               )}
               <div className="flex">
@@ -778,7 +767,7 @@ export default function AtlasShell({
                   className="atlas-btn px-3 py-2 text-xs font-medium"
                   style={viewMode === 'grid' ? { backgroundColor: 'var(--surface-alt)', borderColor: 'var(--border-strong)' } : undefined}
                 >
-                  Grid
+                  {ui.catalogue.grid}
                 </button>
                 <button
                   type="button"
@@ -786,7 +775,7 @@ export default function AtlasShell({
                   className="atlas-btn ms-1 px-3 py-2 text-xs font-medium"
                   style={viewMode === 'list' ? { backgroundColor: 'var(--surface-alt)', borderColor: 'var(--border-strong)' } : undefined}
                 >
-                  List
+                  {ui.catalogue.list}
                 </button>
               </div>
             </div>
@@ -804,7 +793,7 @@ export default function AtlasShell({
                       : undefined
                   }
                 >
-                  {e.id === 'all' ? `${ui.allEras} (${events.length})` : e.label}
+                  {e.id === 'all' ? `${ui.allEras} (${events.length})` : (ui.eras[e.id]?.label ?? e.label)}
                 </button>
               ))}
             </div>
@@ -827,11 +816,11 @@ export default function AtlasShell({
                   style={lineage === l.id ? { borderColor: l.color, backgroundColor: 'var(--surface-alt)', fontWeight: 600 } : undefined}
                 >
                   <span className="h-2 w-2 rounded-full" style={{ backgroundColor: l.color }} />
-                  {l.label}
+                  {ui.lineages[l.id]?.label ?? l.label}
                 </button>
               ))}
               <span className="ms-auto font-mono-archival text-[11px]" style={{ color: 'var(--ink-muted)' }}>
-                Showing {filtered.length} / {events.length}
+                {ui.catalogue.showing} {filtered.length} / {events.length}
               </span>
             </div>
           </div>
@@ -848,7 +837,6 @@ export default function AtlasShell({
                     onClick={() => setSelectedId(ev.id)}
                     className="atlas-card-interactive group flex h-full cursor-pointer flex-col overflow-hidden text-start"
                   >
-                    {/* Rich Cover Image Banner for each Catalogue Card */}
                     {getCover(ev.id) ? (
                       <div className="relative aspect-[16/9] w-full overflow-hidden border-b" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)' }}>
                         <img
@@ -871,11 +859,11 @@ export default function AtlasShell({
                               borderRadius: 'var(--radius-sm)',
                             }}
                           >
-                            Album &middot; {getAlbumCount(ev.id)}
+                            {ui.catalogue.albumBadge} &middot; {getAlbumCount(ev.id)}
                           </span>
                         )}
                         <span
-                          className="citation-ltr font-mono-archival absolute bottom-2 start-2 border px-1.5 py-0.5 text-[10px] font-semibold backdrop-blur-sm"
+                          className="font-mono-archival absolute bottom-2 start-2 border px-1.5 py-0.5 text-[10px] font-semibold backdrop-blur-sm"
                           style={{
                             backgroundColor: 'color-mix(in srgb, var(--surface) 88%, transparent)',
                             borderColor: 'var(--border)',
@@ -894,25 +882,26 @@ export default function AtlasShell({
                           yearStart={ev.yearStart}
                           lineage={ev.lineages[0]}
                           size="md"
+                          yearFormat={ui.yearFormat}
                         />
                         <div className="min-w-0 flex-1">
-                          <div className="citation-ltr font-mono-archival text-[11px] font-semibold" style={{ color: 'var(--accent)' }}>
+                          <div className="font-mono-archival text-[11px] font-semibold" style={{ color: 'var(--accent)' }}>
                             {t.displayDate}
                           </div>
-                          <div className="truncate text-[11px]" style={{ color: 'var(--ink-muted)' }}>{ev.region}</div>
+                          <div className="truncate text-[11px]" style={{ color: 'var(--ink-muted)' }}>{getRegion(ev.region)}</div>
                         </div>
                       </div>
                     )}
                     <div className="flex flex-1 flex-col gap-2 p-4">
                       <div className="flex items-center justify-between gap-2 text-[11px]" style={{ color: 'var(--ink-muted)' }}>
-                        <span className="truncate">{ev.region}</span>
+                        <span className="truncate">{getRegion(ev.region)}</span>
                         <span className="flex shrink-0 items-center gap-1">
                           {ev.lineages.slice(0, 2).map((lid) => (
                             <span
                               key={lid}
                               className="h-1.5 w-3.5 rounded-full"
                               style={{ backgroundColor: LINEAGE_COLOR[lid] || 'var(--accent)' }}
-                              title={lid}
+                              title={(ui.lineages as Record<string, { label: string }>)[lid]?.label ?? lid}
                             />
                           ))}
                           {ev.formula && (
@@ -957,15 +946,16 @@ export default function AtlasShell({
                       size="sm"
                       imageUrl={getCover(ev.id)}
                       albumCount={getAlbumCount(ev.id)}
+                      yearFormat={ui.yearFormat}
                     />
                     <div>
                       <div className="font-mono-archival text-[10px]" style={{ color: 'var(--ink-muted)' }}>
-                        NO. {String(idx + 1).padStart(2, '0')}
+                        {ui.catalogue.entryNoPrefix} {String(idx + 1).padStart(2, '0')}
                       </div>
-                      <div className="citation-ltr font-mono-archival text-xs font-semibold" style={{ color: 'var(--accent)' }}>
+                      <div className="font-mono-archival text-xs font-semibold" style={{ color: 'var(--accent)' }}>
                         {t.displayDate}
                       </div>
-                      <div className="text-[11px]" style={{ color: 'var(--ink-muted)' }}>{ev.region}</div>
+                      <div className="text-[11px]" style={{ color: 'var(--ink-muted)' }}>{getRegion(ev.region)}</div>
                     </div>
                     <div className="min-w-0">
                       <h3 className="font-editorial text-xl font-semibold" style={{ color: 'var(--ink)' }}>
@@ -985,8 +975,8 @@ export default function AtlasShell({
           VIEW 5: 10 INTERACTIVE LABS
          ================================================================ */}
       {tab === 'labs' && (
-        <Suspense fallback={<LoadingPlate label="Loading Interactive Labs..." />}>
-          <InteractiveLabs initialLab={activeLab} onLabChange={setActiveLab} />
+        <Suspense fallback={<LoadingPlate label={ui.dossier.loadingLabs} />}>
+          <InteractiveLabs initialLab={activeLab} onLabChange={setActiveLab} copy={sections.labs} />
         </Suspense>
       )}
 
@@ -994,7 +984,12 @@ export default function AtlasShell({
           VIEW 6: ERRATA, ATTRIBUTION & BIBLIOGRAPHY
          ================================================================ */}
       {tab === 'sources' && (
-        <ErrataSourcesView events={events} eventsText={eventsText} onSelect={setSelectedId} />
+        <ErrataSourcesView
+          events={events}
+          eventsText={eventsText}
+          copy={sections.errataSources}
+          onSelect={setSelectedId}
+        />
       )}
 
       {/* ================================================================
@@ -1008,7 +1003,7 @@ export default function AtlasShell({
           <div
             role="dialog"
             aria-modal="true"
-            aria-label="Quick search"
+            aria-label={ui.command.dialogLabel}
             className="atlas-card w-full max-w-xl overflow-hidden shadow-2xl"
             style={{ backgroundColor: 'var(--surface-elevated)', borderColor: 'var(--border-strong)' }}
             onClick={(e) => e.stopPropagation()}
@@ -1019,7 +1014,7 @@ export default function AtlasShell({
                 autoFocus
                 value={cmdQuery}
                 onChange={(e) => setCmdQuery(e.target.value)}
-                placeholder="Jump to any thinker, year, treatise, or DOI..."
+                placeholder={ui.command.placeholder}
                 className="w-full bg-transparent text-sm focus:outline-none"
                 style={{ color: 'var(--ink)' }}
               />
@@ -1029,7 +1024,7 @@ export default function AtlasShell({
             </div>
             <div className="max-h-96 divide-y overflow-y-auto thin-scroll" style={{ borderColor: 'var(--border)' }}>
               {cmdMatches.length === 0 ? (
-                <div className="p-6 text-center text-sm" style={{ color: 'var(--ink-muted)' }}>No matching milestones.</div>
+                <div className="p-6 text-center text-sm" style={{ color: 'var(--ink-muted)' }}>{ui.command.noMatches}</div>
               ) : (
                 cmdMatches.map((ev) => {
                   const t = eventsText[ev.id];
@@ -1043,13 +1038,21 @@ export default function AtlasShell({
                       }}
                       className="flex w-full cursor-pointer items-center gap-3 px-4 py-3 text-start transition hover:bg-[var(--surface-alt)]"
                     >
-                      <PortraitPlate initials={ev.initials || 'AI'} figure={ev.figure || ev.id} yearStart={ev.yearStart} lineage={ev.lineages[0]} size="sm" imageUrl={getCover(ev.id)} />
+                      <PortraitPlate
+                        initials={ev.initials || 'AI'}
+                        figure={ev.figure || ev.id}
+                        yearStart={ev.yearStart}
+                        lineage={ev.lineages[0]}
+                        size="sm"
+                        imageUrl={getCover(ev.id)}
+                        yearFormat={ui.yearFormat}
+                      />
                       <div className="min-w-0 flex-1">
                         <div className="font-editorial truncate text-sm font-semibold" style={{ color: 'var(--ink)' }}>
                           {t?.title || ev.id}
                         </div>
-                        <div className="citation-ltr font-mono-archival text-[10px]" style={{ color: 'var(--ink-muted)' }}>
-                          {t?.displayDate} &middot; {ev.region}
+                        <div className="font-mono-archival text-[10px]" style={{ color: 'var(--ink-muted)' }}>
+                          {t?.displayDate} &middot; {getRegion(ev.region)}
                         </div>
                       </div>
                     </button>
@@ -1087,11 +1090,12 @@ export default function AtlasShell({
                     yearStart={selEv.yearStart}
                     lineage={selEv.lineages[0]}
                     size="lg"
+                    yearFormat={ui.yearFormat}
                   />
                 )}
                 <div className="min-w-0 flex-1">
-                  <div className="citation-ltr font-mono-archival text-xs font-semibold uppercase tracking-[0.14em]" style={{ color: 'var(--accent)' }}>
-                    {selText.displayDate} &middot; {selEv.region}
+                  <div className="font-mono-archival text-xs font-semibold uppercase tracking-[0.14em]" style={{ color: 'var(--accent)' }}>
+                    {selText.displayDate} &middot; {getRegion(selEv.region)}
                   </div>
                   <h2 className="font-editorial mt-1.5 text-2xl font-semibold leading-tight sm:text-3xl" style={{ color: 'var(--ink)' }}>
                     {selText.title}
@@ -1119,13 +1123,13 @@ export default function AtlasShell({
 
             {/* Body */}
             <div className="flex-1 space-y-5 py-6">
-              {/* Interactive Photo & Achievement Album */}
               {media[selEv.id] && media[selEv.id].length > 0 && (
-                <MediaAlbum items={media[selEv.id]} base={base} title={selText.title} />
+                <MediaAlbum items={media[selEv.id]} base={base} title={selText.title} mediaUI={ui.media} />
               )}
               <div className="flex flex-wrap gap-1.5">
                 {selEv.lineages.map((lid) => {
                   const meta = LINEAGES.find((l) => l.id === lid);
+                  const locLabel = (ui.lineages as Record<string, { label: string }>)[lid]?.label;
                   return (
                     <span
                       key={lid}
@@ -1133,7 +1137,7 @@ export default function AtlasShell({
                       style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface)', borderRadius: 'var(--radius-sm)', color: 'var(--ink-secondary)' }}
                     >
                       <span className="h-2 w-2 rounded-full" style={{ backgroundColor: meta?.color || 'var(--accent)' }} />
-                      {meta?.label || lid}
+                      {locLabel || meta?.label || lid}
                     </span>
                   );
                 })}
@@ -1146,7 +1150,7 @@ export default function AtlasShell({
               {selEv.formula && (
                 <div className="atlas-card p-4" style={{ backgroundColor: 'var(--surface-alt)' }}>
                   <div className="mb-1 font-mono-archival text-[10px] uppercase tracking-[0.16em]" style={{ color: 'var(--ink-muted)' }}>
-                    Key Mathematical Formulation
+                    {ui.dossier.keyFormula}
                   </div>
                   <MathFormula display tex={selEv.formula} />
                 </div>
@@ -1154,7 +1158,7 @@ export default function AtlasShell({
 
               {selText.quote && (
                 <blockquote
-                  className="citation-ltr border-s-4 px-5 py-3.5 font-editorial italic"
+                  className="border-s-4 px-5 py-3.5 font-editorial italic"
                   style={{ borderColor: 'var(--accent)', backgroundColor: 'var(--surface)', color: 'var(--ink)' }}
                 >
                   &ldquo;{selText.quote}&rdquo;
@@ -1182,28 +1186,26 @@ export default function AtlasShell({
 
               {selEv.citation && (
                 <div className="citation-ltr font-mono-archival text-[11px]" style={{ color: 'var(--ink-muted)' }}>
-                  Citation: {selEv.citation}
+                  {ui.dossier.citationPrefix} {selEv.citation}
                 </div>
               )}
 
-              {/* Companion Interactive Lab CTA */}
-              {EVENT_TO_LAB[selEv.id] && (
+              {selLabId && selLabLabel && (
                 <button
                   type="button"
-                  onClick={() => openLab(EVENT_TO_LAB[selEv.id].lab)}
+                  onClick={() => openLab(selLabId)}
                   className="atlas-btn flex w-full items-center justify-between px-4 py-2.5 text-xs font-semibold"
                   style={{ borderColor: 'var(--accent-2)', backgroundColor: 'var(--accent-2-soft)', color: 'var(--accent-2)' }}
                 >
-                  <span>Hands-On Companion Lab: {EVENT_TO_LAB[selEv.id].label}</span>
-                  <span aria-hidden="true">&rarr;</span>
+                  <span>{ui.dossier.companionLabPrefix} {selLabLabel}</span>
+                  <span className="icon-directional" aria-hidden="true">&rarr;</span>
                 </button>
               )}
 
-              {/* Secondary Primary-Source PDFs & Archives (previously unrendered!) */}
               {selEv.secondaryLinks && selEv.secondaryLinks.length > 0 && (
                 <div className="atlas-card space-y-2 p-4" style={{ backgroundColor: 'var(--surface-alt)' }}>
                   <div className="font-mono-archival text-[10px] uppercase tracking-[0.16em]" style={{ color: 'var(--ink-muted)' }}>
-                    Additional Primary &amp; Archival Links
+                    {ui.dossier.additionalLinks}
                   </div>
                   <div className="flex flex-col gap-1.5">
                     {selEv.secondaryLinks.map((lnk) => (
@@ -1229,25 +1231,26 @@ export default function AtlasShell({
                   onClick={() => copyText('plain', `${selEv.figure || selText.title} (${selText.displayDate}). ${selEv.citation || selText.title}. ${selEv.primarySourceUrl}`)}
                   className="atlas-btn px-2.5 py-1 font-mono-archival text-[10px]"
                 >
-                  {copiedKind === 'plain' ? '✓ Citation Copied' : 'Copy Citation'}
+                  {copiedKind === 'plain' ? ui.dossier.citationCopied : ui.dossier.copyCitation}
                 </button>
                 <button
                   type="button"
                   onClick={() => {
                     const key = selEv.id.replace(/[^a-z0-9]/gi, '_');
-                    const bib = `@misc{${key},\n  author = {${selEv.figure || 'Unknown'}},\n  title = {${selText.title}},\n  year = {${Math.abs(selEv.yearStart)}},\n  note = {${selEv.citation || selText.displayDate}},\n  url = {${selEv.primarySourceUrl}}\n}`;
+                    const yearStr = selEv.yearStart < 0 ? `${Math.abs(selEv.yearStart)} BCE` : String(selEv.yearStart);
+                    const bib = `@misc{${key},\n  author = {${selEv.figure || 'Unknown'}},\n  title = {${selText.title}},\n  year = {${yearStr}},\n  note = {${selEv.citation || selText.displayDate}},\n  url = {${selEv.primarySourceUrl}}\n}`;
                     copyText('bibtex', bib);
                   }}
                   className="atlas-btn px-2.5 py-1 font-mono-archival text-[10px]"
                 >
-                  {copiedKind === 'bibtex' ? '✓ BibTeX Copied' : 'Copy BibTeX'}
+                  {copiedKind === 'bibtex' ? ui.dossier.bibtexCopied : ui.dossier.copyBibtex}
                 </button>
                 <button
                   type="button"
                   onClick={() => copyText('link', `${window.location.origin}${window.location.pathname}#tab=${tab}&event=${selEv.id}`)}
                   className="atlas-btn px-2.5 py-1 font-mono-archival text-[10px]"
                 >
-                  {copiedKind === 'link' ? '✓ Link Copied' : 'Copy Share Link'}
+                  {copiedKind === 'link' ? ui.dossier.linkCopied : ui.dossier.copyShareLink}
                 </button>
               </div>
             </div>
@@ -1258,7 +1261,7 @@ export default function AtlasShell({
                 href={selEv.primarySourceUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="atlas-btn-primary citation-ltr inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold uppercase tracking-[0.1em] no-underline"
+                className="atlas-btn-primary inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold uppercase tracking-[0.1em] no-underline"
               >
                 {ui.primarySource} <span className="icon-directional">&rarr;</span>
               </a>
@@ -1270,7 +1273,7 @@ export default function AtlasShell({
                   onClick={() => selIdx > 0 && setSelectedId(sortedEvents[selIdx - 1].id)}
                   className="atlas-btn px-3 py-1.5 text-xs disabled:opacity-40"
                 >
-                  &larr; {ui.prevLabel}
+                  <span className="icon-directional">&larr;</span> {ui.prevLabel}
                 </button>
                 <span className="font-mono-archival text-[11px]" style={{ color: 'var(--ink-muted)' }}>
                   {selIdx + 1}/{sortedEvents.length}
@@ -1281,7 +1284,7 @@ export default function AtlasShell({
                   onClick={() => selIdx < sortedEvents.length - 1 && setSelectedId(sortedEvents[selIdx + 1].id)}
                   className="atlas-btn px-3 py-1.5 text-xs disabled:opacity-40"
                 >
-                  {ui.nextLabel} &rarr;
+                  {ui.nextLabel} <span className="icon-directional">&rarr;</span>
                 </button>
               </div>
             </div>

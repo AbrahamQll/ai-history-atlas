@@ -1,13 +1,14 @@
 import { useEffect, useState } from 'react';
 import MathFormula from '../atlas/MathFormula';
+import type { AtlasSections } from '../atlas/constants';
 
 type Gate = 'XOR' | 'AND' | 'OR' | 'NAND';
 type Act = 'tanh' | 'sigmoid';
 
 interface Weights {
-  w11: number; w12: number; b1: number; // hidden 1
-  w21: number; w22: number; b2: number; // hidden 2
-  v1: number; v2: number; bo: number;   // output
+  w11: number; w12: number; b1: number;
+  w21: number; w22: number; b2: number;
+  v1: number; v2: number; bo: number;
 }
 
 const DATA: Record<Gate, Array<{ x1: number; x2: number; t: number }>> = {
@@ -60,12 +61,10 @@ function forward(x1: number, x2: number, w: Weights, act: Act) {
   const z2 = w.w21 * x1 + w.w22 * x2 + w.b2;
   const h2 = actFn(z2, act);
   const zo = w.v1 * h1 + w.v2 * h2 + w.bo;
-  const y = sigmoid(zo); // probability in (0, 1) for binary classification
+  const y = sigmoid(zo);
   return { h1, h2, y };
 }
 
-// Exact reverse-mode backpropagation with Binary Cross-Entropy loss:
-// dL/dzo = y - t (clean exact simplification!)
 function trainEpochs(initial: Weights, gate: Gate, act: Act, lr: number, epochs: number): { w: Weights; loss: number } {
   const samples = DATA[gate];
   let w = { ...initial };
@@ -82,7 +81,7 @@ function trainEpochs(initial: Weights, gate: Gate, act: Act, lr: number, epochs:
       const eps = 1e-7;
       lossSum += -(s.t * Math.log(Math.max(eps, y)) + (1 - s.t) * Math.log(Math.max(eps, 1 - y)));
 
-      const dzo = y - s.t; // ∂L/∂zo
+      const dzo = y - s.t;
       dv1 += dzo * h1;
       dv2 += dzo * h2;
       dbo += dzo;
@@ -131,7 +130,7 @@ const FIXED_START: Weights = {
   v1: 0.85, v2: -0.95, bo: 0.05,
 };
 
-export default function XorBackpropLab() {
+export default function XorBackpropLab({ copy }: { copy: AtlasSections['labs']['backprop'] }) {
   const [gate, setGate] = useState<Gate>('XOR');
   const [act, setAct] = useState<Act>('tanh');
   const [lr, setLr] = useState(0.8);
@@ -167,7 +166,6 @@ export default function XorBackpropLab() {
   const preds = DATA[gate].map((row) => ({ ...row, y: forward(row.x1, row.x2, weights, act).y }));
   const accuracy = preds.filter((p) => (p.y >= 0.5 ? 1 : 0) === p.t).length;
 
-  // Heatmap 18x18 decision boundary
   const gridN = 18;
   const cellSize = 11;
 
@@ -179,10 +177,10 @@ export default function XorBackpropLab() {
       <div className="flex flex-wrap items-start justify-between gap-3 border-b pb-4" style={{ borderColor: 'var(--border)' }}>
         <div>
           <span className="font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent)' }}>
-            Rumelhart, Hinton &amp; Williams (1986) &middot; Solving Minsky &amp; Papert&rsquo;s 1969 XOR Limit
+            {copy.eyebrow}
           </span>
           <h3 className="font-editorial text-2xl font-semibold" style={{ color: 'var(--ink)' }}>
-            Live Backpropagation Multi-Layer Network (2 → 2 → 1)
+            {copy.title}
           </h3>
         </div>
         <div className="flex flex-wrap gap-1.5">
@@ -207,7 +205,7 @@ export default function XorBackpropLab() {
         {/* 1. Decision Boundary Heatmap */}
         <div className="space-y-2">
           <div className="font-mono-archival text-[10px] uppercase tracking-[0.14em]" style={{ color: 'var(--ink-muted)' }}>
-            2D Decision Boundary (Output Probability)
+            {copy.boundaryLabel}
           </div>
           <div className="border p-2.5" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
             <svg viewBox={`0 0 ${gridN * cellSize} ${gridN * cellSize}`} className="mx-auto block h-auto w-full max-w-[240px]">
@@ -251,34 +249,30 @@ export default function XorBackpropLab() {
             </svg>
           </div>
           <div className="flex justify-between font-mono-archival text-[10px]" style={{ color: 'var(--ink-muted)' }}>
-            <span>x₁ → (0 to 1)</span>
-            <span>Accuracy: <strong style={{ color: accuracy === 4 ? 'var(--accent-3)' : 'var(--accent)' }}>{accuracy}/4</strong></span>
+            <span className="citation-ltr">x₁ → (0..1)</span>
+            <span>{copy.accuracyLabel} <strong style={{ color: accuracy === 4 ? 'var(--accent-3)' : 'var(--accent)' }}>{accuracy}/4</strong></span>
           </div>
         </div>
 
         {/* 2. Live Network Weight Graph */}
         <div className="space-y-2">
           <div className="font-mono-archival text-[10px] uppercase tracking-[0.14em]" style={{ color: 'var(--ink-muted)' }}>
-            Live Weights (teal = +, brass = −)
+            {copy.weightsLabel}
           </div>
           <div className="border p-2.5" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
             <svg viewBox="0 0 260 200" className="block h-auto w-full">
-              {/* Input -> Hidden edges */}
               <line x1="38" y1="56" x2="130" y2="56" stroke={weightColor(weights.w11)} strokeWidth={weightWidth(weights.w11)} />
               <line x1="38" y1="56" x2="130" y2="144" stroke={weightColor(weights.w21)} strokeWidth={weightWidth(weights.w21)} />
               <line x1="38" y1="144" x2="130" y2="56" stroke={weightColor(weights.w12)} strokeWidth={weightWidth(weights.w12)} />
               <line x1="38" y1="144" x2="130" y2="144" stroke={weightColor(weights.w22)} strokeWidth={weightWidth(weights.w22)} />
-              {/* Hidden -> Output edges */}
               <line x1="130" y1="56" x2="222" y2="100" stroke={weightColor(weights.v1)} strokeWidth={weightWidth(weights.v1)} />
               <line x1="130" y1="144" x2="222" y2="100" stroke={weightColor(weights.v2)} strokeWidth={weightWidth(weights.v2)} />
 
-              {/* Weight labels */}
               <text x="84" y="47" fontSize="9" textAnchor="middle" fill="var(--ink-muted)" fontFamily="var(--font-mono)">{weights.w11.toFixed(1)}</text>
               <text x="84" y="160" fontSize="9" textAnchor="middle" fill="var(--ink-muted)" fontFamily="var(--font-mono)">{weights.w22.toFixed(1)}</text>
               <text x="178" y="68" fontSize="9" textAnchor="middle" fill="var(--ink-muted)" fontFamily="var(--font-mono)">{weights.v1.toFixed(1)}</text>
               <text x="178" y="138" fontSize="9" textAnchor="middle" fill="var(--ink-muted)" fontFamily="var(--font-mono)">{weights.v2.toFixed(1)}</text>
 
-              {/* Nodes */}
               {[{ x: 38, y: 56, l: 'x₁' }, { x: 38, y: 144, l: 'x₂' }].map((n) => (
                 <g key={n.l}>
                   <circle cx={n.x} cy={n.y} r="18" fill="var(--surface)" stroke="var(--border-strong)" strokeWidth="1.6" />
@@ -296,15 +290,15 @@ export default function XorBackpropLab() {
             </svg>
           </div>
           <div className="flex items-center justify-between text-[10px] font-mono-archival" style={{ color: 'var(--ink-muted)' }}>
-            <span>Hidden: {act} &rarr; Output: &sigma;</span>
-            <span>b₁={weights.b1.toFixed(1)}, b₂={weights.b2.toFixed(1)}</span>
+            <span>{copy.hiddenLabel} {act} &rarr; {copy.outputLabel} &sigma;</span>
+            <span className="citation-ltr">b₁={weights.b1.toFixed(1)}, b₂={weights.b2.toFixed(1)}</span>
           </div>
         </div>
 
         {/* 3. Loss Curve & Truth Table */}
         <div className="space-y-2">
           <div className="font-mono-archival text-[10px] uppercase tracking-[0.14em]" style={{ color: 'var(--ink-muted)' }}>
-            Binary Cross-Entropy Loss &middot; Epoch {epoch}
+            {copy.lossHeader} {epoch}
           </div>
           <div className="border p-2.5" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
             <svg viewBox="0 0 240 86" className="block h-auto w-full">
@@ -325,20 +319,20 @@ export default function XorBackpropLab() {
               )}
             </svg>
             <div className="mt-1 flex justify-between font-mono-archival text-[10px]">
-              <span style={{ color: 'var(--ink-muted)' }}>Loss:</span>
+              <span style={{ color: 'var(--ink-muted)' }}>{copy.lossLabel}</span>
               <strong style={{ color: currLoss < 0.1 ? 'var(--accent-3)' : 'var(--accent)' }}>{currLoss.toFixed(4)}</strong>
             </div>
           </div>
 
           <div className="overflow-x-auto border" style={{ borderColor: 'var(--border)', borderRadius: 'var(--radius-sm)' }}>
             <table className="archival-table text-[11px]">
-              <thead><tr><th>x₁, x₂</th><th>Target</th><th>ŷ prob</th></tr></thead>
+              <thead><tr><th>x₁, x₂</th><th>{copy.colTarget}</th><th>{copy.colProb}</th></tr></thead>
               <tbody>
                 {preds.map((p) => {
                   const ok = (p.y >= 0.5 ? 1 : 0) === p.t;
                   return (
                     <tr key={`${p.x1}-${p.x2}`} className="font-mono-archival">
-                      <td>({p.x1}, {p.x2})</td>
+                      <td className="citation-ltr">({p.x1}, {p.x2})</td>
                       <td>{p.t}</td>
                       <td style={{ color: ok ? 'var(--accent-3)' : 'var(--accent)', fontWeight: 600 }}>
                         {p.y.toFixed(3)} {ok ? '✓' : '✕'}
@@ -355,11 +349,11 @@ export default function XorBackpropLab() {
       {/* Controls & Chain-Rule Formula */}
       <div className="flex flex-wrap items-center gap-2 border-t pt-4" style={{ borderColor: 'var(--border)' }}>
         <button type="button" onClick={() => setRunning((r) => !r)} className="atlas-btn-primary px-4 py-1.5 text-xs font-semibold">
-          {running ? 'Pause Training' : 'Auto-Train'}
+          {running ? copy.pauseTraining : copy.autoTrain}
         </button>
-        <button type="button" onClick={() => stepTrain(1)} className="atlas-btn px-3 py-1.5 text-xs">+1 Epoch</button>
-        <button type="button" onClick={() => stepTrain(100)} className="atlas-btn px-3 py-1.5 text-xs">+100 Epochs</button>
-        <button type="button" onClick={() => reset(true)} className="atlas-btn px-3 py-1.5 text-xs">Random Init</button>
+        <button type="button" onClick={() => stepTrain(1)} className="atlas-btn px-3 py-1.5 text-xs">{copy.plus1Epoch}</button>
+        <button type="button" onClick={() => stepTrain(100)} className="atlas-btn px-3 py-1.5 text-xs">{copy.plus100Epochs}</button>
+        <button type="button" onClick={() => reset(true)} className="atlas-btn px-3 py-1.5 text-xs">{copy.randomInit}</button>
         <button
           type="button"
           onClick={() => {
@@ -369,10 +363,10 @@ export default function XorBackpropLab() {
           }}
           className="atlas-btn px-3 py-1.5 font-mono-archival text-xs"
         >
-          Act: {act}
+          {copy.actLabel} {act}
         </button>
         <label className="ms-auto flex items-center gap-2 text-xs" style={{ color: 'var(--ink-muted)' }}>
-          <span className="font-mono-archival">η = {lr.toFixed(2)}</span>
+          <span className="citation-ltr font-mono-archival">η = {lr.toFixed(2)}</span>
           <input type="range" min={0.1} max={2.5} step={0.1} value={lr} onChange={(e) => setLr(Number(e.target.value))} className="atlas-range w-24" />
         </label>
       </div>

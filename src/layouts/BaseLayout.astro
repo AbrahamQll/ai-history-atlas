@@ -124,8 +124,8 @@ const extraSerif =
             id="theme-quick-toggle"
             type="button"
             class="atlas-btn flex items-center justify-center px-2 py-1.5 text-xs"
-            aria-label="Toggle dark or light theme"
-            title="Toggle Observatory (dark) / Archival Folio (light)"
+            aria-label={ui.quickThemeToggleAria}
+            title={ui.quickThemeToggleTitle}
           >
             <span id="theme-quick-icon" aria-hidden="true">☀</span>
           </button>
@@ -158,10 +158,12 @@ const extraSerif =
                 class="px-2 pb-1.5 pt-1 font-mono-archival text-[10px] uppercase tracking-[0.18em]"
                 style="color: var(--ink-muted); border-bottom: 1px solid var(--border);"
               >
-                5 Editorial Themes
+                {ui.themesMenuHeading}
               </div>
               <div class="mt-1.5 space-y-1">
-                {THEMES.map((t) => (
+                {THEMES.map((t) => {
+                  const localizedTheme = ui.themes[t.id];
+                  return (
                   <button
                     type="button"
                     role="menuitemradio"
@@ -176,11 +178,12 @@ const extraSerif =
                       <span class="h-4 w-2.5 rounded-sm" style={`background:${t.swatches[2]};`}></span>
                     </span>
                     <span class="min-w-0 flex-1">
-                      <span class="block font-semibold">{t.name}</span>
-                      <span class="block truncate text-[10px]" style="color: var(--ink-muted);">{t.tagline}</span>
+                      <span class="block font-semibold">{localizedTheme?.name ?? t.name}</span>
+                      <span class="block truncate text-[10px]" style="color: var(--ink-muted);">{localizedTheme?.tagline ?? t.tagline}</span>
                     </span>
                   </button>
-                ))}
+                  );
+                })}
               </div>
             </div>
           </div>

@@ -2,11 +2,20 @@ import { useEffect, useMemo, useState } from 'react';
 import { geoNaturalEarth1, geoPath } from 'd3';
 import { feature } from 'topojson-client';
 import worldData from 'world-atlas/countries-110m.json';
-import { LINEAGES, LINEAGE_COLOR, formatYear, type AtlasEvent, type EventTextItem } from './constants';
+import {
+  LINEAGES,
+  LINEAGE_COLOR,
+  formatYear,
+  localizeRegion,
+  type AtlasEvent,
+  type AtlasUI,
+  type EventTextItem,
+} from './constants';
 
 interface Props {
   events: AtlasEvent[];
   eventsText: Record<string, EventTextItem>;
+  ui: AtlasUI;
   onSelect: (id: string) => void;
 }
 
@@ -25,14 +34,14 @@ interface Cluster {
   primaryColor: string;
 }
 
-export default function WorldMap({ events, eventsText, onSelect }: Props) {
+export default function WorldMap({ events, eventsText, ui, onSelect }: Props) {
   const [maxYear, setMaxYear] = useState(2026);
   const [playing, setPlaying] = useState(false);
   const [activeLineage, setActiveLineage] = useState<string>('all');
   const [arcMode, setArcMode] = useState<'lineage' | 'chronological' | 'none'>('lineage');
   const [openClusterKey, setOpenClusterKey] = useState<string | null>(null);
+  const mapUI = ui.worldMap;
 
-  // Clean playback loop without side-effects inside state updater
   useEffect(() => {
     if (!playing) return;
     const timer = setInterval(() => {
@@ -76,7 +85,6 @@ export default function WorldMap({ events, eventsText, onSelect }: Props) {
       .sort((a, b) => a.yearStart - b.yearStart);
   }, [events, maxYear, activeLineage]);
 
-  // Cluster overlapping coordinates so every co-located milestone is clickable!
   const clusters = useMemo<Cluster[]>(() => {
     const buckets = new Map<string, AtlasEvent[]>();
     for (const ev of visible) {
@@ -98,13 +106,13 @@ export default function WorldMap({ events, eventsText, onSelect }: Props) {
         key,
         x: pt[0],
         y: pt[1],
-        region: sample.region,
+        region: localizeRegion(sample.region, ui.regions),
         items,
         primaryColor: color,
       });
     }
     return result;
-  }, [visible, projection, activeLineage]);
+  }, [visible, projection, activeLineage, ui.regions]);
 
   const arcs = useMemo(() => {
     if (arcMode === 'none') return [];
@@ -128,7 +136,6 @@ export default function WorldMap({ events, eventsText, onSelect }: Props) {
       return lines;
     }
 
-    // Lineage transmission arcs: connect milestones sharing the same lineage
     const targetLineages =
       activeLineage === 'all' ? ['formal-logic', 'computation', 'neural'] : [activeLineage];
     for (const lid of targetLineages) {
@@ -165,10 +172,10 @@ export default function WorldMap({ events, eventsText, onSelect }: Props) {
             className="font-mono-archival text-[10px] uppercase tracking-[0.22em]"
             style={{ color: 'var(--accent)' }}
           >
-            Cartography of Ideas &middot; Clustered Markers
+            {mapUI.eyebrow}
           </span>
           <h3 className="font-editorial mt-1 text-2xl font-semibold" style={{ color: 'var(--ink)' }}>
-            Global Diffusion ({visible.length} of {events.length} milestones)
+            {mapUI.headingPrefix} ({visible.length} {mapUI.ofConnector} {events.length} {mapUI.milestonesSuffix})
           </h3>
         </div>
 
@@ -181,7 +188,7 @@ export default function WorldMap({ events, eventsText, onSelect }: Props) {
             }}
             className="atlas-btn-primary px-3.5 py-1.5 text-xs font-medium uppercase tracking-[0.1em]"
           >
-            {playing ? 'Pause' : 'Play History'}
+            {playing ? mapUI.pause : mapUI.playHistory}
           </button>
           <span
             className="citation-ltr font-mono-archival px-3 py-1.5 text-xs font-semibold"
@@ -192,7 +199,7 @@ export default function WorldMap({ events, eventsText, onSelect }: Props) {
               color: 'var(--ink)',
             }}
           >
-            {formatYear(maxYear)}
+            {formatYear(maxYear, false, ui.yearFormat)}
           </span>
         </div>
       </div>
@@ -208,15 +215,15 @@ export default function WorldMap({ events, eventsText, onSelect }: Props) {
             setPlaying(false);
             setMaxYear(Number(e.target.value));
           }}
-          aria-label="Filter milestones up to year"
+          aria-label={mapUI.scrubberAria}
           className="atlas-range w-full"
         />
         <div
           className="flex justify-between font-mono-archival text-[10px]"
           style={{ color: 'var(--ink-muted)' }}
         >
-          <span>750 BCE</span>
-          <span>500 CE</span>
+          <span>{formatYear(-750, false, ui.yearFormat)}</span>
+          <span>{formatYear(500, false, ui.yearFormat)}</span>
           <span>1308</span>
           <span>1843</span>
           <span>1950</span>
@@ -241,7 +248,7 @@ export default function WorldMap({ events, eventsText, onSelect }: Props) {
                 : undefined
             }
           >
-            All Lineages
+            {mapUI.allLineages}
           </button>
           {LINEAGES.map((l) => (
             <button
@@ -259,26 +266,26 @@ export default function WorldMap({ events, eventsText, onSelect }: Props) {
               }
             >
               <span className="h-2 w-2 rounded-full" style={{ backgroundColor: l.color }} />
-              {l.label}
+              {ui.lineages[l.id]?.label ?? l.label}
             </button>
           ))}
         </div>
 
         <div className="flex items-center gap-1.5 text-[11px]">
-          <span className="font-mono-archival uppercase" style={{ color: 'var(--ink-muted)' }}>Arcs:</span>
+          <span className="font-mono-archival uppercase" style={{ color: 'var(--ink-muted)' }}>{mapUI.arcsLabel}</span>
           {(['lineage', 'chronological', 'none'] as const).map((m) => (
             <button
               key={m}
               type="button"
               onClick={() => setArcMode(m)}
-              className="atlas-btn px-2 py-1 capitalize"
+              className="atlas-btn px-2 py-1"
               style={
                 arcMode === m
                   ? { borderColor: 'var(--border-strong)', backgroundColor: 'var(--surface-alt)', fontWeight: 600 }
                   : undefined
               }
             >
-              {m}
+              {mapUI.arcModes[m]}
             </button>
           ))}
         </div>
@@ -293,7 +300,7 @@ export default function WorldMap({ events, eventsText, onSelect }: Props) {
           borderRadius: 'var(--radius-sm)',
         }}
       >
-        <svg viewBox={`0 0 ${width} ${height}`} className="block h-auto w-full" role="img" aria-label="World map showing AI history milestones">
+        <svg viewBox={`0 0 ${width} ${height}`} className="block h-auto w-full" role="img" aria-label={mapUI.svgAria}>
           <g>
             {countryPaths.map((c) => (
               <path
@@ -347,7 +354,7 @@ export default function WorldMap({ events, eventsText, onSelect }: Props) {
                   role="button"
                   aria-label={
                     isMulti
-                      ? `${count} milestones in ${cluster.region}`
+                      ? `${count} ${mapUI.milestonesSuffix} — ${cluster.region}`
                       : `${eventsText[cluster.items[0].id]?.title || cluster.items[0].id}`
                   }
                   className="cursor-pointer focus:outline-none"
@@ -375,7 +382,7 @@ export default function WorldMap({ events, eventsText, onSelect }: Props) {
                   )}
                   <title>
                     {isMulti
-                      ? `${cluster.region}: ${count} milestones (click to choose)`
+                      ? `${cluster.region}: ${count} ${mapUI.milestonesSuffix} (${mapUI.clickToChoose})`
                       : `${eventsText[cluster.items[0].id]?.displayDate} — ${eventsText[cluster.items[0].id]?.title}`}
                   </title>
                 </g>
@@ -393,7 +400,7 @@ export default function WorldMap({ events, eventsText, onSelect }: Props) {
             <div className="mb-2 flex items-center justify-between border-b pb-1.5" style={{ borderColor: 'var(--border)' }}>
               <div>
                 <div className="font-mono-archival text-[10px] uppercase tracking-[0.15em]" style={{ color: 'var(--accent)' }}>
-                  {openCluster.items.length} Co-located Milestones
+                  {openCluster.items.length} {mapUI.colocatedLabel}
                 </div>
                 <div className="text-xs font-semibold" style={{ color: 'var(--ink)' }}>{openCluster.region}</div>
               </div>
@@ -416,7 +423,7 @@ export default function WorldMap({ events, eventsText, onSelect }: Props) {
                     className="atlas-btn flex w-full flex-col items-start px-2.5 py-2 text-start"
                   >
                     <span className="citation-ltr font-mono-archival text-[10px]" style={{ color: 'var(--accent)' }}>
-                      {t?.displayDate || formatYear(item.yearStart)}
+                      {t?.displayDate || formatYear(item.yearStart, false, ui.yearFormat)}
                     </span>
                     <span className="font-editorial text-sm font-semibold leading-snug" style={{ color: 'var(--ink)' }}>
                       {t?.title || item.id}
@@ -431,10 +438,10 @@ export default function WorldMap({ events, eventsText, onSelect }: Props) {
 
       <figcaption className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs" style={{ color: 'var(--ink-muted)' }}>
         <span className="font-editorial italic">
-          Numbered markers group co-located hubs (e.g., MIT, Princeton, San Francisco). Click any marker to inspect its dossier.
+          {mapUI.caption}
         </span>
         <span className="font-mono-archival text-[10px] uppercase">
-          {clusters.length} unique locations
+          {clusters.length} {mapUI.uniqueLocations}
         </span>
       </figcaption>
     </figure>

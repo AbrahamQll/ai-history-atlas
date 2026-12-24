@@ -1,0 +1,492 @@
+{
+  "errataSources": {
+    "tabs": {
+      "errata": "Mythe vs. Source primaire",
+      "matrix": "Qui a réellement inventé l’IA ?",
+      "bib": "Bibliographie",
+      "archives": "Archives sélectionnées"
+    },
+    "errata": {
+      "mythLabel": "Mythe / Erreur fréquente",
+      "factLabel": "État vérifié des sources primaires",
+      "openDossier": "Ouvrir le dossier",
+      "items": [
+        {
+          "id": "dartmouth-1955",
+          "myth": "L’IA a été inventée au Dartmouth College en 1956.",
+          "fact": "1956 fut l’atelier qui nomma la discipline académique ; la proposition elle-même est datée du 31 août 1955, et les mathématiques, la logique, la grammaire et les automates sous-jacents s’étendent sur près de 2 800 ans."
+        },
+        {
+          "id": "mcculloch-pitts-1943",
+          "myth": "McCulloch & Pitts (1943) utilisaient des sommes pondérées y = 1 si Σ wᵢxᵢ ≥ θ.",
+          "fact": "Anachronisme ! Cette règle de somme pondérée appartient au Perceptron de Rosenblatt (1958). Comme l’a montré Piccinini (2004), le modèle de 1943 utilisait des impulsions excitatrices égales non pondérées, un veto inhibiteur absolu et aucune règle d’apprentissage."
+        },
+        {
+          "id": "al-jazari-1206",
+          "myth": "Ismāʿīl al-Jazarī (1136–1206) a construit plus de 100 dispositifs mécaniques.",
+          "fact": "Deux erreurs confondues : les sources primaires n’établissent PAS l’année de naissance d’al-Jazarī (« 1136 » n’est pas attesté), et le chiffre d’environ 100 dispositifs appartient aux frères Banū Mūsā du IXe siècle ; le traité d’al-Jazarī (1206) couvre 50 dispositifs."
+        },
+        {
+          "id": "backprop-1986",
+          "myth": "Rumelhart, Hinton & Williams ont inventé la rétropropagation en 1986.",
+          "fact": "Ils l’ont popularisée pour l’apprentissage de représentations cachées dans Nature 323 — en s’appuyant sur la différentiation automatique en mode inverse de Seppo Linnainmaa (1970) et sur la rétropropagation neuronale dans Beyond Regression de Paul Werbos (1974)."
+        },
+        {
+          "id": "liezi-yan-shi",
+          "myth": "Le récit de l’automate du Liezi prouve l’existence de robots humanoïdes dans la Chine du IVe siècle av. J.-C.",
+          "fact": "Les philologues modernes (notamment A. C. Graham) datent le texte transmis du Liezi, édité par Zhang Zhan, vers le IVe siècle apr. J.-C., et interprètent l’artiste de Yan Shi comme une allégorie littéraire fonctionnaliste."
+        },
+        {
+          "id": "hero-alexandria",
+          "myth": "Héron d’Alexandrie a vécu aux IIIe–IIe siècles av. J.-C.",
+          "fact": "Le consensus moderne (éclairé par Otto Neugebauer et ancré dans la mention par Héron d’une éclipse lunaire alexandrine de 62 apr. J.-C.) situe Héron au Ier siècle apr. J.-C."
+        }
+      ]
+    },
+    "matrix": {
+      "colQuestion": "Question historique",
+      "colFigures": "Figure(s) fondatrice(s) et date",
+      "colDossier": "Dossier",
+      "inspect": "Examiner",
+      "rows": [
+        { "id": "homer-iliad", "q": "Plus ancien mythe littéraire d’êtres artificiels intelligents", "fig": "Homère (Iliade 18, v. VIIIe s. av. J.-C.)" },
+        { "id": "panini-ashtadhyayi", "q": "Grammaire générative formelle, récursivité et métarègles (parallèles rétrospectifs)", "fig": "Pāṇini (Aṣṭādhyāyī, v. VIe–IVe s. av. J.-C.)" },
+        { "id": "aristotle-prior-analytics", "q": "Logique syllogistique déductive classique", "fig": "Aristote (Premiers Analytiques, v. 350 av. J.-C.)" },
+        { "id": "nyaya-sutras", "q": "Traditions non occidentales de logique formelle et de débat", "fig": "Mohisme (Chine) & Nyāya Sūtras (Inde)" },
+        { "id": "al-khwarizmi", "q": "Étymologie d’« algorithme » (les procédures sont bien plus anciennes)", "fig": "al-Khwārizmī (v. 820 apr. J.-C.)" },
+        { "id": "al-jazari-1206", "q": "Séquençage hydraulique programmable et soupapes mécaniques à rétroaction", "fig": "Banū Mūsā (v. 850) & al-Jazarī (1206)" },
+        { "id": "ramon-llull-1308", "q": "Dispositif combinatoire à roues pour la disputation théologique", "fig": "Raymond Lulle (1305–1308)" },
+        { "id": "leibniz-mill-1714", "q": "Calcul universel et critique du moulin sur la conscience", "fig": "G. W. Leibniz (1666 / 1714)" },
+        { "id": "bayes-1763", "q": "Probabilité inverse (inférence bayésienne)", "fig": "Thomas Bayes (1763) & Judea Pearl (réseaux bayésiens)" },
+        { "id": "lovelace-1843", "q": "Machine programmable et intuition symbolique", "fig": "Charles Babbage & Ada Lovelace (années 1830 / 1843)" },
+        { "id": "shannon-1937", "q": "Algèbre binaire et commutation par relais électriques", "fig": "George Boole (1854) & Claude Shannon (1937)" },
+        { "id": "turing-1936", "q": "Calculabilité formelle et systèmes de production", "fig": "Kurt Gödel, Alonzo Church, Emil Post & Alan Turing" },
+        { "id": "turing-1950", "q": "Calculabilité universelle et Jeu de l’imitation", "fig": "Alan M. Turing (1936/37 & oct. 1950)" },
+        { "id": "mcculloch-pitts-1943", "q": "Premier neurone binaire mathématique (non pondéré + veto)", "fig": "Warren McCulloch & Walter Pitts (1943)" },
+        { "id": "shannon-1948", "q": "Entropie de l’information et cybernétique", "fig": "Claude Shannon & Norbert Wiener (1948)" },
+        { "id": "dartmouth-1955", "q": "Dénomination de l’IA et structuration du domaine", "fig": "McCarthy, Minsky, Rochester & Shannon (1955–56)" },
+        { "id": "rosenblatt-1958", "q": "Poids entraînables et « Machine Learning »", "fig": "Frank Rosenblatt (1958) & Arthur Samuel (1959)" },
+        { "id": "backprop-1986", "q": "Rétropropagation, machines de Boltzmann et renouveau du deep learning", "fig": "Linnainmaa / Werbos ; Rumelhart, Hinton, Sejnowski, LeCun & Yoshua Bengio" },
+        { "id": "transformer-2017", "q": "Architecture d’auto-attention parallèle (les 8 co-auteurs)", "fig": "Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser & Polosukhin (2017)" },
+        { "id": "deepseek-r1-2025", "q": "Raisonnement RLVR à poids ouverts (R1-Zero RL pur ; R1 multi-étapes)", "fig": "DeepSeek-AI / corr. Wenfeng Liang (janv. / sept. 2025)" }
+      ]
+    },
+    "bib": {
+      "placeholder": "Filtrer la bibliographie par auteur, revue, année, DOI ou identifiant arXiv...",
+      "colYear": "Année",
+      "colFigure": "Figure / Auteur",
+      "colCitation": "Référence",
+      "colSource": "Lien source",
+      "open": "Ouvrir"
+    },
+    "archives": {
+      "openArchive": "Ouvrir l’archive",
+      "items": [
+        { "url": "https://turingarchive.kings.cam.ac.uk/computing-machinery-and-intelligence", "org": "King’s College, Cambridge", "title": "Turing Digital Archive — Computing Machinery & Intelligence", "note": "Numérisations d’archives et manuscrits originaux de l’article d’Alan Turing (1950)." },
+        { "url": "https://cs.stanford.edu/people/trevisan/cs172-07/turing36.pdf", "org": "Stanford CS / Virginia CS", "title": "Turing (1936) — On Computable Numbers (miroirs PDF)", "note": "PDF directement lisible de l’article de Turing publié aux LMS en 1936/1937." },
+        { "url": "https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf", "org": "University of Virginia", "title": "Turing (1936) — Copie PDF de Virginia CS", "note": "Miroir direct alternatif de l’article fondateur de Turing sur la calculabilité." },
+        { "url": "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf", "org": "OpenAI (Radford et al., 2018)", "title": "Improving Language Understanding by Generative Pre-Training (GPT-1)", "note": "Article de recherche original GPT-1 introduisant préentraînement génératif + ajustement fin." },
+        { "url": "https://openai.com/index/chatgpt/", "org": "OpenAI", "title": "Présentation de ChatGPT (30 novembre 2022)", "note": "Annonce originale de la mise en ligne publique." },
+        { "url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf", "org": "Actes NeurIPS (Vol. 30)", "title": "Attention Is All You Need — PDF officiel NeurIPS 2017", "note": "PDF officiel de la conférence aux côtés de doi:10.48550/arXiv.1706.03762." },
+        { "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/06/artificial-intelligence-in-society_c0054fa1/eedfee77-en.pdf", "org": "OCDE (PDF)", "title": "OCDE — Artificial Intelligence in Society (2019)", "note": "Panorama des politiques publiques et de l’évolution technique." },
+        { "url": "https://aige.cs.tsinghua.edu.cn/redbook/en/index.html", "org": "Université Tsinghua", "title": "Tsinghua AI General Education Redbook", "note": "Ouvrage universitaire de référence sur les fondements et l’histoire de l’IA." },
+        { "url": "https://archive.org/search?query=title:%22The+Mathematical+Analysis+of+Logic%22+AND+creator:Boole", "org": "Internet Archive", "title": "George Boole — Éditions anciennes numérisées (1847 / 1854)", "note": "Numérisations originales de The Mathematical Analysis of Logic." },
+        { "url": "https://archive.org/search?query=title:Cybernetics+AND+creator:Norbert+Wiener", "org": "Internet Archive", "title": "Norbert Wiener — Éditions de Cybernetics (1948)", "note": "Éditions historiques numérisées de Cybernetics." },
+        { "url": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai", "org": "Université Stanford", "title": "Stanford AI100 — Annexe I : A Short History of AI", "note": "Synthèse académique sur les systèmes symboliques, les hivers et l’IA moderne." },
+        { "url": "https://plato.stanford.edu/entries/artificial-intelligence/", "org": "Stanford SEP", "title": "Stanford Encyclopedia of Philosophy — Artificial Intelligence", "note": "Analyse philosophique et historique des fondements de l’IA." },
+        { "url": "https://doi.org/10.1023/B:SYNT.0000043018.52445.3e", "org": "Synthese 141(2), pp. 175–215 (DOI)", "title": "Piccinini (2004) — First Computational Theory of Mind & Brain", "note": "Lecture critique de référence démontrant que McCulloch–Pitts (1943) ne comportait pas de poids entraînables." },
+        { "url": "https://arxiv.org/abs/1810.04805", "org": "Devlin et al. (2018) · arXiv:1810.04805", "title": "BERT — Pre-training of Deep Bidirectional Transformers", "note": "Modélisation de langage masqué bidirectionnelle, pendant de GPT-1." },
+        { "url": "https://arxiv.org/abs/2203.02155", "org": "Ouyang et al. (2022) · arXiv:2203.02155", "title": "InstructGPT — Training LMs with Human Feedback (RLHF)", "note": "Méthode d’alignement RLHF à l’origine des assistants conversationnels modernes." },
+        { "url": "https://www.nobelprize.org/prizes/chemistry/2024/summary/", "org": "NobelPrize.org", "title": "Prix Nobel de chimie 2024 — AlphaFold et conception de protéines", "note": "Demis Hassabis & John Jumper (une moitié) avec David Baker (l’autre moitié)." },
+        { "url": "https://openai.com/index/learning-to-reason-with-llms/", "org": "OpenAI (12 sept. 2024)", "title": "OpenAI o1 — Learning to Reason with LLMs", "note": "Présentation technique du raisonnement interne en chaîne de pensée entraîné par RL." },
+        { "url": "https://arxiv.org/abs/2606.15708", "org": "Stanford HAI · arXiv:2606.15708", "title": "Stanford HAI 2026 AI Index Report (PDF intégral)", "note": "Jeu de données complet et chapitres téléchargeables de la 9e édition de l’AI Index." }
+      ]
+    }
+  },
+  "labs": {
+    "plates": {
+      "llull": { "plate": "Planche I", "title": "Volvelle de Lulle", "year": "1308" },
+      "neuron": { "plate": "Planche II", "title": "Neurone 1943 vs. 1958", "year": "1943 / 1958" },
+      "logic": { "plate": "Planche III", "title": "Syllogisme & Relais", "year": "350 av. J.-C. / 1937" },
+      "turing": { "plate": "Planche IV", "title": "Machine de Turing", "year": "1936" },
+      "gradient": { "plate": "Planche V", "title": "Descente de gradient", "year": "1986" },
+      "backprop": { "plate": "Planche VI", "title": "MLP rétropropagé XOR", "year": "1986" },
+      "cnn": { "plate": "Planche VII", "title": "Convolution 2D CNN", "year": "1989 / 2012" },
+      "entropy": { "plate": "Planche VIII", "title": "Entropie de Shannon", "year": "1948" },
+      "bayes": { "plate": "Planche IX", "title": "Bayes & Softmax", "year": "1763 / années 2020" },
+      "attention": { "plate": "Planche X", "title": "Auto-attention", "year": "2017" }
+    },
+    "llull": {
+      "eyebrow": "Reconstitution d’une machine combinatoire · 1308",
+      "titlePrefix": "La volvelle de l’",
+      "titleEm": "Ars Magna",
+      "titleSuffix": "de Raymond Lulle",
+      "desc": "Faites pivoter les anneaux de parchemin concentriques pour aligner les termes symboliques primitifs — recréant la plus ancienne roue mécanique de logique combinatoire d’Europe, qui inspira directement Leibniz.",
+      "turnOuter": "Tourner l’anneau ext.",
+      "turnMiddle": "Tourner l’anneau méd.",
+      "turnInner": "Tourner l’anneau int.",
+      "spinAll": "Tout faire tourner",
+      "alignedLabel": "Proposition alignée",
+      "totalCombos": "6 × 6 × 6 = 216 combinaisons formelles",
+      "ringA": ["Bonté", "Grandeur", "Durée", "Puissance", "Sagesse", "Volonté"],
+      "ringB": ["Différence", "Concordance", "Contrariété", "Principe", "Milieu", "Fin"],
+      "ringC": ["Dieu", "Humain", "Ciel", "Nature", "Raison", "Machine"]
+    },
+    "neuron": {
+      "eyebrow": "Corriger un anachronisme classique des manuels",
+      "title": "McCulloch–Pitts (1943) vs. Perceptron de Rosenblatt (1958)",
+      "mode1943": "1943 · Non pondéré + Veto",
+      "mode1958": "1958 · Poids entraînables",
+      "inhibitoryVeto": "Veto inhibiteur",
+      "thresholdLabel": "Seuil θ =",
+      "thresholdNote": "(aucun poids, règle de déclenchement fixe !)",
+      "rule1943Hint": "Activez **Veto inhibiteur = 1** : même lorsque les deux entrées excitatrices s’activent, une seule synapse inhibitrice bloque inconditionnellement la sortie — il n’y a aucune soustraction pondérée.",
+      "biasLabel": "biais b =",
+      "trainTarget": "Cible d’entraînement :",
+      "trainOneEpoch": "Entraîner 1 époque",
+      "outputLabel": "Sortie du neurone",
+      "fires": "Déclenche (1)",
+      "silent": "Silencieux (0)",
+      "colTarget": "Cible",
+      "colPredicted": "Prédit",
+      "colStatus": "État",
+      "match": "Exact",
+      "error": "Erreur",
+      "scoreLabel": "Score :",
+      "xorNote": "Minsky & Papert (1969) ont prouvé qu’un perceptron monocouche ne peut jamais atteindre 4/4 sur XOR !",
+      "linearNote": "Cliquez sur « Entraîner 1 époque » pour observer la convergence linéaire du perceptron."
+    },
+    "logic": {
+      "sylEyebrow": "Aristote (v. 350 av. J.-C.) · Validité structurelle",
+      "sylTitle": "Vérificateur d’inférence syllogistique",
+      "premise1": "Prémisse 1 :",
+      "premise2": "Prémisse 2 :",
+      "validLabel": "✓ Structurellement valide",
+      "invalidLabel": "✕ Forme invalide",
+      "syllogisms": [
+        {
+          "name": "Barbara (AAA-1)",
+          "p1": "Tous les humains sont mortels.",
+          "p2": "Socrate est humain.",
+          "c": "Donc, Socrate est mortel.",
+          "valid": true,
+          "note": "Forme déductive valide : le moyen terme (humain) se distribue rigoureusement entre la majeure et la mineure."
+        },
+        {
+          "name": "Celarent (EAE-1)",
+          "p1": "Aucune pierre n’est consciente.",
+          "p2": "Tout silex est une pierre.",
+          "c": "Donc, aucun silex n’est conscient.",
+          "valid": true,
+          "note": "Déduction universelle négative valide : l’exclusion structurelle vaut indépendamment du contenu."
+        },
+        {
+          "name": "Moyen terme non distribué (Sophisme)",
+          "p1": "Tous les réseaux de neurones utilisent les mathématiques.",
+          "p2": "Une calculatrice de poche utilise les mathématiques.",
+          "c": "Donc, une calculatrice est un réseau de neurones.",
+          "valid": false,
+          "note": "Invalide ! Les deux partagent un prédicat (utiliser les mathématiques), ce qui n’établit aucune inclusion d’ensembles."
+        }
+      ],
+      "relayEyebrow": "Boole (1854) → Shannon (1937) · Relais",
+      "relayTitle": "Circuit de commutation booléen",
+      "switchA": "Interrupteur A :",
+      "switchB": "Interrupteur B :",
+      "closed": "FERMÉ (1)",
+      "open": "OUVERT (0)",
+      "onLabel": "ACTIF (1)",
+      "offLabel": "INACTIF (0)"
+    },
+    "turing": {
+      "eyebrow": "Alan M. Turing (1936/1937) · Calcul universel",
+      "title": "Machine de Turing interactive à ruban unique",
+      "tabIncrement": "Binaire +1",
+      "tabPalindrome": "Palindrome",
+      "tabBb3": "Castor affairé BB(3)",
+      "presetsLabel": "Préréglages :",
+      "stateLabel": "État :",
+      "stepsLabel": "Étapes :",
+      "onesLabel": "1s :",
+      "accepted": "ACCEPTÉ",
+      "rejected": "REJETÉ",
+      "halted": "ARRÊTÉ",
+      "cellTooltip": "cliquer pour changer le symbole",
+      "stepPlus1": "Étape +1",
+      "restart": "Recommencer",
+      "pause": "Pause",
+      "runMachine": "Lancer la machine",
+      "reset": "Réinitialiser",
+      "stepDelay": "Délai par étape :",
+      "colState": "État q",
+      "readCol": "Lu",
+      "nextLabel": "Suivant :",
+      "traceEmpty": "Appuyez sur Étape +1 ou Lancer la machine pour inspecter la trace d’exécution.",
+      "programs": {
+        "increment": {
+          "name": "Incrémenteur binaire (n → n + 1)",
+          "subtitle": "Parcourt vers la droite, propage la retenue vers la gauche, s’arrête au bit de poids fort.",
+          "explain": "Cliquez sur n’importe quelle case du ruban avant le lancement pour modifier les bits 0/1. Observez comment une machine à 3 états gère une retenue binaire de longueur arbitraire sans taille de mot fixe.",
+          "presets": ["1011 (11 → 12)", "111 (7 → 8)", "10101 (21 → 22)", "0 (0 → 1)"]
+        },
+        "palindrome": {
+          "name": "Reconnaisseur de palindromes binaires",
+          "subtitle": "Apparie et efface les symboles extrêmes jusqu’à l’acceptation ou le rejet.",
+          "explain": "Un langage non régulier d’école : un automate fini ne peut décider des palindromes arbitraires, alors qu’une machine de Turing y parvient en effectuant des allers-retours sur son ruban.",
+          "presets": ["1001 (Accepter)", "101 (Accepter)", "0110 (Accepter)", "110 (Rejeter)", "10110 (Rejeter)"]
+        },
+        "bb3": {
+          "name": "Castor affairé BB(3) — Radó (1962)",
+          "subtitle": "Machine canonique à 3 états et 2 symboles : écrit 6 uns et s’arrête en 14 étapes.",
+          "explain": "Vérifié d’après Lin & Rado (1965) : partant d’un ruban vierge rempli de zéros, aucune machine de Turing binaire à 3 états qui s’arrête n’écrit plus de 6 uns. BB(n) croît plus vite que toute fonction calculable !",
+          "presets": ["Ruban vierge tout à zéro"]
+        }
+      }
+    },
+    "gradient": {
+      "eyebrow": "Rumelhart, Hinton & Williams (1986)",
+      "title": "Bac à sable de descente de gradient",
+      "lrLabel": "Taux d’apprentissage η =",
+      "stepLabel": "Étape",
+      "lossLabel": "Perte",
+      "stepPlus1": "Étape +1",
+      "pause": "Pause",
+      "autoTrain": "Auto-entraîner",
+      "reset": "Réinitialiser",
+      "hint": "Essayez η = 0,15 (minimum local lisse), η = 0,45 (franchit la bosse), ou η = 1,15 (dépassement chaotique !)."
+    },
+    "backprop": {
+      "eyebrow": "Rumelhart, Hinton & Williams (1986) · Résoudre la limite XOR de Minsky & Papert (1969)",
+      "title": "Réseau multicouche en rétropropagation directe (2 → 2 → 1)",
+      "boundaryLabel": "Frontière de décision 2D (probabilité de sortie)",
+      "accuracyLabel": "Précision :",
+      "weightsLabel": "Poids en direct (sarcelle = +, laiton = −)",
+      "hiddenLabel": "Cachée :",
+      "outputLabel": "Sortie :",
+      "lossHeader": "Perte d’entropie croisée binaire · Époque",
+      "lossLabel": "Perte :",
+      "colTarget": "Cible",
+      "colProb": "prob ŷ",
+      "pauseTraining": "Mettre en pause",
+      "autoTrain": "Auto-entraîner",
+      "plus1Epoch": "+1 époque",
+      "plus100Epochs": "+100 époques",
+      "randomInit": "Init. aléatoire",
+      "actLabel": "Act. :"
+    },
+    "cnn": {
+      "eyebrow": "CNN de LeCun (1989) → AlexNet (2012) · Extraction de caractéristiques sans règles manuelles",
+      "title": "Laboratoire de convolution 2D, ReLU et Max-Pooling",
+      "reluOn": "ReLU : ACTIF (max(0,z))",
+      "reluOff": "ReLU : INACTIF (brut)",
+      "imageLabel": "Image :",
+      "clear": "Effacer",
+      "kernelLabel": "Noyau :",
+      "step1": "1. Entrée (7×7, cliquer pour dessiner)",
+      "step2": "2. Noyau (3×3, cliquer pour éditer)",
+      "step3": "3. Carte de caractéristiques (5×5, survol/clic)",
+      "step4": "4. MaxPool (2×2)",
+      "outputPrefix": "Sortie",
+      "inputPresets": ["Ligne verticale", "Ligne horizontale", "Coin (L)", "Croix (+)", "Diagonale (/)"],
+      "kernelPresets": ["Bord vertical", "Bord horizontal", "Laplacien", "Netteté", "Somme boîte"]
+    },
+    "entropy": {
+      "eyebrow": "Claude Shannon (1948) → Perte d’entraînement des LLM",
+      "title": "Entropie et incertitude du jeton suivant",
+      "descPrefix": "Ajustez les poids non normalisés du mot suivant complétant",
+      "descPrompt": "« Le chat s’est assis sur le ___ »",
+      "confident": "Confiant",
+      "uniformMax": "Uniforme (Max)",
+      "reset": "Réinitialiser",
+      "currentLabel": "Entropie de Shannon actuelle",
+      "bits": "bits",
+      "maxPossible": "Maximum possible :",
+      "certainty": "Certitude :",
+      "tokens": ["tapis", "fauteuil", "sol", "toit", "clavier"]
+    },
+    "bayes": {
+      "bayesEyebrow": "Thomas Bayes (1763) · Probabilité inverse",
+      "bayesTitle": "Mise à jour des croyances par le théorème de Bayes",
+      "presetRare": "Maladie rare (1 %)",
+      "presetSpam": "Filtre anti-spam (30 %)",
+      "presetBalanced": "Équilibré (50 %)",
+      "priorLabel": "A priori P(H) =",
+      "sensLabel": "Sensibilité P(D | H) =",
+      "fprLabel": "Taux de faux positifs P(D | ¬H) =",
+      "posteriorLabel": "A posteriori P(H | D) après un indice positif",
+      "casesSummary": "Sur 1 000 cas : {pos} sont testés positifs, mais seuls {tp} sont de vrais positifs.",
+      "softmaxEyebrow": "Décodage moderne des LLM · Softmax, Température & Top-k",
+      "softmaxTitle": "Échantillonneur du jeton suivant",
+      "promptPrefix": "Amorce :",
+      "promptText": "« Le scientifique a testé ___ »",
+      "promptSuffix": "— observez comment la température remodèle la netteté des probabilités et l’entropie :",
+      "tempLabel": "Température T =",
+      "topKLabel": "Top-k =",
+      "sample1": "Tirer ×1",
+      "sample50": "Tirer ×50",
+      "clear": "Effacer",
+      "lastDrawPrefix": "Dernier tirage : « Le scientifique a testé",
+      "totalSamplesSuffix": "tirages au total",
+      "bits": "bits",
+      "vocab": ["l’hypothèse", "l’algorithme", "le modèle", "la fusée", "la banane"]
+    },
+    "attention": {
+      "eyebrow": "Vaswani et al. (2017) · Jetons multilingues",
+      "title": "Poids d’auto-attention simulés",
+      "hint": "Cliquez sur n’importe quel jeton pour observer la répartition de l’auto-attention sur les mots (poids illustratifs sur écritures gauche-droite et droite-gauche)."
+    }
+  },
+  "monograph": {
+    "navHeading": "Chapitres de la monographie",
+    "readFull": "Lire la monographie complète",
+    "chapters": [
+      { "id": "thesis", "label": "0. Strates & Ambitions" },
+      { "id": "antiquity", "label": "I. Antiquité" },
+      { "id": "medieval", "label": "II. Passerelles médiévales" },
+      { "id": "early-modern", "label": "III. Mécaniser l’esprit" },
+      { "id": "foundations", "label": "IV. Fondements formels" },
+      { "id": "classical", "label": "V. Schisme & Hivers" },
+      { "id": "modern", "label": "VI. Changement d’échelle jusqu’en 2026" },
+      { "id": "coda", "label": "VII. Pionniers & Coda" }
+    ],
+    "thesis": {
+      "eyebrow": "Thèse directrice · Quatre strates historiques · Édition intégrale",
+      "heading": "L’intelligence artificielle n’a ni inventeur unique, ni date de naissance unique.",
+      "intro": "L’histoire de l’IA ne commence ni avec ChatGPT, ni avec Alan Turing, ni avec les ordinateurs, ni même avec les circuits électroniques. Faire de l’été 1956 au Dartmouth College son origine revient à confondre la *dénomination institutionnelle d’une discipline académique* avec la naissance de l’idée, des mathématiques ou de la machinerie. Ses racines émergent de **six ambitions humaines indépendantes mais finalement convergentes** :",
+      "ambitions": [
+        "**1. L’ambition philosophique :** Comprendre ce que sont réellement l’intelligence, le raisonnement, la connaissance et la pensée.",
+        "**2. L’ambition mathématique :** Exprimer le raisonnement et l’inférence logique au moyen de systèmes formels.",
+        "**3. L’ambition mécanique :** Construire des machines exécutant des opérations associées à l’intelligence humaine.",
+        "**4. L’ambition computationnelle :** Établir si une machine peut exécuter des procédures générales de résolution de problèmes.",
+        "**5. L’ambition neurologique :** Vérifier si la cognition émerge de réseaux d’unités simples.",
+        "**6. L’ambition scientifique :** Concevoir des systèmes artificiels capables d’apprendre, de raisonner, de percevoir, de communiquer et d’agir de façon autonome."
+      ],
+      "layersTableHeaders": ["Strate originelle", "Période", "Saut conceptuel central", "Ancrages historiques primaires"],
+      "layersTableRows": [
+        ["**I. Mythe & Imagination**", "v. VIIIe–IVe s. av. J.-C.", "Imaginer des êtres fabriqués dotés d’esprit (*noos*), d’organes modulaires et d’un travail autonome", "[[event:homer-iliad|Homère, Iliade 18]] ; [[event:liezi-yan-shi|Liezi ch. 5]] ; [[event:aristotle-politics|Aristote, Politique]]"],
+        ["**II. Systèmes formels**", "v. VIe s. av. J.-C.–1308", "Séparer la syntaxe et les règles du sens afin que langage, logique et combinatoire opèrent explicitement", "[[event:panini-ashtadhyayi|Pāṇini]] ; [[event:mohism-logic|Mohisme]] ; [[event:nyaya-sutras|Nyāya]] ; [[event:aristotle-prior-analytics|Premiers Analytiques]]"],
+        ["**III. Calcul & Neurones**", "1637–1950", "Machines programmables, relais booléens, machines universelles, neurones binaires, probabilités et entropie", "[[event:bayes-1763|Bayes]] ; [[event:lovelace-1843|Lovelace]] ; [[event:boole-1854|Boole]] ; [[event:turing-1936|Turing]] ; [[event:mcculloch-pitts-1943|McCulloch–Pitts]]"],
+        ["**IV. Discipline nommée**", "Août 1955 / 1956", "Forger « intelligence artificielle » comme programme scientifique coordonné", "[[event:dartmouth-1955|Proposition de Dartmouth (31 août 1955)]]"]
+      ],
+      "automationLabel": "Automatisation",
+      "automationText": "Un **automate** exécute des séquences mécaniques prédéterminées sans choisir ses réponses à partir d’un modèle interne.",
+      "intelligenceLabel": "Intelligence",
+      "intelligenceText": "Un **système intelligent** observe son environnement, maintient des représentations internes, sélectionne des actions, raisonne, s’adapte ou apprend.",
+      "lineagesHeading": "Sept lignées intellectuelles convergentes",
+      "lineagesList": [
+        "**Automates et ingénierie incarnée :** Homère → *Liezi* → Héron → Banū Mūsā → al-Jazarī → Jacquard → Shakey → robotique moderne.",
+        "**Linguistique formelle et syntaxe générative :** Pāṇini → *Sanhédrin 65b* → test du langage de Descartes → Turing (1950) → Lisp → ELIZA → Word2Vec → Transformers & LLM.",
+        "**Logique formelle et raisonnement symbolique :** Aristote → *Nyāya* & Mohisme → Lulle → Leibniz → Boole → Frege → Gödel → Logic Theorist → DENDRAL / XCON → raisonnement vérifiable.",
+        "**Algorithmes, mécanisation et calcul universel :** al-Khwārizmī → Pascal → Babbage & Lovelace → Church & Turing → Shannon (1937) → ordinateurs à programme enregistré → grappes de GPU.",
+        "**Contrôle, rétroaction et cybernétique :** siphons d’Héron → soupapes des Banū Mūsā & d’al-Jazarī → Wiener (1948) → RL → AlphaGo → agents RLHF & RLVR.",
+        "**Probabilités et théorie de l’information :** Bayes (1763) → Shannon (entropie de 1948) → apprentissage statistique (années 1990) → préentraînement des LLM par entropie croisée.",
+        "**Neurosciences et connexionnisme :** McCulloch & Pitts (1943) → Hebb (1949) → SNARC (1951) → Rosenblatt (1958) → Hopfield (1982) → rétropropagation (1970/74/86) → CNN (1989) → LSTM (1997) → AlexNet (2012) → modèles de raisonnement."
+      ],
+      "fiveFoundations": "**Vision équivalente en cinq fondements :** (1) Logique formelle et raisonnement symbolique · (2) Mécanisation et calcul général · (3) Neurosciences et connexionnisme · (4) Information, probabilités et apprentissage · (5) Contrôle, rétroaction et comportement autonome."
+    },
+    "antiquity": {
+      "eyebrow": "Section I · v. 800 av. J.-C. – 200 apr. J.-C.",
+      "heading": "Antiquité : agentivité imaginée, grammaire formelle, logique et premiers calculateurs analogiques",
+      "p1": "Sur le registre mythologique, le [[event:homer-iliad|chant 18 de l’Iliade d’Homère]] (v. 750–700 av. J.-C.) montre Héphaïstos forgeant des trépieds de bronze automoteurs et des servantes d’or dotées d’esprit (*noos/nous*), de voix (*audē*) et de force (*sthenos*) — aux côtés de **Talos**, le géant de bronze patrouillant en Crète, animé par un fluide divin (*ichor*) scellé à la cheville. L’historienne de l’Antiquité **Adrienne Mayor** (*Gods and Robots*, Princeton Univ. Press, 2018) décrit ces mythes comme des explorations antiques de la *biotechne* (« la vie par l’artisanat »), révélant que l’humanité imagina des artéfacts intelligents fabriqués — et non nés — des millénaires avant l’électronique.",
+      "p2": "En Chine, le traité taoïste du [[event:liezi-yan-shi|Liezi (ch. 5, Tang Wen)]] raconte comment Yan Shi présenta au roi Mu de Zhou (règne trad. **1023–957 av. J.-C.**) un artiste humanoïde dont les organes internes modulaires gouvernaient la parole, la vue et le mouvement. Les sinologues modernes (notamment **A. C. Graham**) montrent que le texte transmis, commenté sous les Jin orientaux par **Zhang Zhan**, résulte largement d’une **compilation de la période Wei–Jin (v. IVe s. apr. J.-C.)** marquée par les courants néo-taoïstes et bouddhistes — ce qui en fait une saisissante allégorie littéraire du fonctionnalisme plutôt qu’une preuve d’ingénierie physique.",
+      "p3": "Parallèlement, la [[event:aristotle-politics|Politique I.4 (1253b33–1254a1) d’Aristote]] formula la première expérience de pensée économique sur l’automatisation :",
+      "quote": "« Si, en effet, chaque instrument pouvait accomplir son œuvre propre sur un ordre ou même en pressentant ce qu’il doit faire, comme les statues de Dédale selon le récit, ou les trépieds d’Héphaïstos dont le poète dit qu’ils “entraient d’eux-mêmes dans l’assemblée divine”, si les navettes tissaient d’elles-mêmes et si les plectres jouaient de la cithare d’eux-mêmes, les maîtres-artisans n’auraient nul besoin d’aides ni les maîtres d’esclaves. »",
+      "p4": "L’Antiquité produisit aussi du matériel réel. La [[event:antikythera-mechanism|machine d’Anticythère (v. IIe s. av. J.-C.)]] calculait les éclipses et les cycles astronomiques au moyen d’engrenages épicycloïdaux en bronze (décodés dans *Nature*, nov. 2006), tandis que [[event:hero-alexandria|Héron d’Alexandrie]] — situé par le consensus moderne (éclairé par **Otto Neugebauer**) au **Ier siècle apr. J.-C.** grâce à sa mention d’une éclipse lunaire de **62 apr. J.-C.** — documenta des automates en boucle ouverte mus par vapeur, contrepoids et siphons dans les *Pneumatiques* et les *Automates*.",
+      "p5": "Pourtant, l’ADN mathématique le plus profond de l’IA provint de la **formalisation du langage et de l’inférence**. Au Gandhāra, l’[[event:panini-ashtadhyayi|Aṣṭādhyāyī de Pāṇini]] encoda le sanskrit en environ 3 959–3 996 sūtras génératifs (8 chapitres, 32 *pādas*) au moyen des *Śiva Sūtras* (*Akṣarasamāmnāya*), de marqueurs diacritiques auxiliaires (*anubandhas*), d’héritage de règles (*anuvṛtti*), de récursivité et de métarègles de résolution de conflits — un système grammatical formel offrant de frappants parallèles rétrospectifs avec la théorie moderne des langages formels. En 1967, **P. Z. Ingerman** ([[ext:https://doi.org/10.1145/363162.363165|CACM 10(3), p. 137]]) proposa de renommer la forme de Backus-Naur d’**ALGOL 60** en *forme de Panini-Backus* (**PBF**). Indépendamment, le [[event:mohism-logic|mohisme]] (*Mozi*, canons mohistes tardifs) analysa l’argumentation en Chine, et les [[event:nyaya-sutras|Nyāya Sūtras]] d’Akṣapāda Gautama (datation incertaine ; généralement placés v. IIe s. av. J.-C.–IIe s. apr. J.-C.) codifièrent l’épistémologie des *pramāṇa* et un syllogisme déductif-inductif en cinq membres (*pañcāvayava* : proposition, raison, exemple avec concomitance universelle, application, conclusion).",
+      "p6": "À Athènes, les [[event:aristotle-prior-analytics|Premiers Analytiques d’Aristote]] remplacèrent les noms concrets par des lettres schématiques (*A, B, C*), prouvant que la validité déductive relève de la seule forme structurelle (par ex. *Tous les humains sont mortels ; Socrate est humain ; donc Socrate est mortel*). Cette continuité intellectuelle survit dans les systèmes experts modernes à base de règles :"
+    },
+    "medieval": {
+      "eyebrow": "Section II · v. 400 – 1308 apr. J.-C.",
+      "heading": "Passerelles médiévales : tests de langage, algorithmes, contrôle et combinatoire",
+      "p1": "Dans le [[event:talmud-sanhedrin|Talmud de Babylone (Sanhédrin 65b)]], compilé vers les IVe–VIe s. apr. J.-C. et antérieur d’un millénaire aux légendes médiévales du Golem de Prague, Rava crée un homme artificiel (araméen *gavra*, גברא) et l’envoie à Rabbi Zeira. Lorsque Rabbi Zeira lui parle, il ne répond pas — et s’entend dire : **« Retourne à ta poussière. »** Dans une lecture rétrospective moderne, ce récit fait écho à l’intuition du test de Turing en faisant du langage conversationnel la frontière entre un artéfact animé et un esprit vivant.",
+      "p2": "Dans la Bagdad abbasside, le mathématicien persan **Muḥammad ibn Mūsā** [[event:al-khwarizmi|al-Khwārizmī (v. 820 apr. J.-C.)]] — associé au cercle savant souvent appelé la Maison de la Sagesse (*Bayt al-Ḥikma*, dont les historiens débattent de la nature institutionnelle exacte) — rédigea le *Kitāb al-mukhtaṣar fī ḥisāb al-jabr wa-l-muqābala*, traduit en latin à **Ségovie (v. 1145)** par **Robert de Chester** et à **Tolède** par **Gérard de Crémone**, ainsi qu’un traité d’arithmétique débutant par *Dixit Algorizmi* (*Algoritmi de numero Indorum*), qui donna le mot moderne **algorithme** (bien que des procédures algorithmiques systématiques aient existé bien plus tôt dans les mathématiques babyloniennes, égyptiennes, grecques et indiennes).",
+      "p3": "Peu après, les [[event:banu-musa|frères Banū Mūsā (v. 830–850 apr. J.-C.)]] — **Muḥammad, Aḥmad et al-Ḥasan ibn Mūsā** — documentèrent près de **100** dispositifs pneumatiques, hydrauliques et autorégulés (trad. **Donald R. Hill, 1979**), dont des soupapes de rétroaction à deux positions et un joueur de flûte automatique à cylindre à picots. En 1206, dans la Diyarbakır artuqide, **Badīʿ al-Zamān Abū al-ʿIzz ibn Ismāʿīl ibn al-Razzāz** [[event:al-jazari-1206|al-Jazarī]] décrivit **50** dispositifs répartis en six catégories (trad. **Donald R. Hill, 1974**) — incluant arbres à cames, **vilebrequins**, **serviteurs automates pour le lavage des mains**, barques musicales automates, soupapes mécaniques de régulation de débit en boucle fermée (contrôle d’ingénierie, et non intelligence adaptative) et l’Horloge à l’éléphant (folio **57.51.23** du Metropolitan Museum).",
+      "erratum": "**Erratum critique des sources :** Les synthèses grand public indiquent souvent à tort « 1136 » comme année de naissance d’al-Jazarī (non attestée dans les sources primaires) et attribuent à al-Jazarī le chiffre d’**environ 100 dispositifs** des Banū Mūsā (alors que son traité décrit **50 dispositifs**).",
+      "p4": "À Majorque, en Catalogne, le tertiaire franciscain [[event:ramon-llull-1308|Raymond Lulle (v. 1232–1316)]] affina ses premiers essais (v. 1274) dans l’*Ars generalis ultima* (1305–1308) et l’*Ars brevis* (1308) : des disques de papier rotatifs concentriques (volvelles) combinant des catégories codées par lettres à des fins d’apologétique théologique (sans règles de preuve déductive formelle ni calcul général) — étudiés plus tard par Leibniz dans sa vision d’une logique mécanisée."
+    },
+    "earlyModern": {
+      "eyebrow": "Section III · 1637 – 1879 apr. J.-C.",
+      "heading": "Mécaniser l’esprit, les probabilités et la Machine analytique",
+      "p1": "Dans le *Discours de la méthode*, cinquième partie (1637 ; **AT VI 56–60 ; CSM I 139–140**), [[event:descartes-1637|René Descartes]] considéra les animaux comme des automates purement physiques (*bête-machine*), tout en formulant « deux moyens très-certains » : (1) **un langage créatif et ouvert**, et (2) **la raison comme instrument universel** adaptable à toutes les contingences (alors que les automates mécaniques exigent une disposition physique distincte pour chaque action particulière) :",
+      "qDescartes": "« Jamais elles ne pourraient user de paroles, ni d’autres signes en les composant, comme nous faisons pour déclarer aux autres nos pensées… » — *Discours de la méthode* (1637) ; trad. angl. John Veitch (1901), [[ext:https://www.gutenberg.org/ebooks/59|Project Gutenberg #59]]",
+      "p2": "[[event:pascaline-1642|Blaise Pascal (1642)]] délégua l’arithmétique à des engrenages en laiton grâce à la Pascaline. [[event:hobbes-1651|Thomas Hobbes (1651)]] alla plus loin dans le *Léviathan*, ch. 5 :",
+      "qHobbes": "« Lorsqu’un homme raisonne, il ne fait rien d’autre que concevoir une somme totale à partir de l’addition de parcelles, ou concevoir un reste à partir de la soustraction d’une somme d’une autre… »",
+      "p3": "[[event:leibniz-1666|Gottfried Wilhelm Leibniz (1666)]] fusionna la combinatoire de Lulle avec l’algèbre, construisit la **machine à calculer à cylindres cannelés**, développa l’**arithmétique binaire** et proposa une langue universelle (*characteristica universalis*) ainsi qu’un calcul du raisonnement (*calculus ratiocinator*) :",
+      "qLeibniz": "« S’il surgissait des controverses, il n’y aurait pas plus besoin de disputation entre deux philosophes qu’entre deux comptables. Il leur suffirait en effet de prendre leur plume en main… et de dire : “Calculemus !” [Calculons !] »",
+      "p4": "Pourtant, dans la [[event:leibniz-mill-1714|Monadologie §17 (1714)]], Leibniz rédigea la critique classique sur la conscience : *« En feignant qu’il y ait une machine, dont la structure fasse penser, sentir, avoir perception… on ne trouverait en la visitant que des pièces qui se poussent les unes les autres, et jamais de quoi expliquer une perception. »*",
+      "p5": "Au XVIIIe siècle, les calculateurs mécaniques mûrirent parallèlement au calcul des probabilités. Communiqué à titre posthume par **Richard Price** dans les *Philosophical Transactions*, [[event:bayes-1763|Thomas Bayes (1763)]] fonda la probabilité inverse (généralisée ensuite par **Laplace**, aux côtés des **moindres carrés** et des **chaînes de Markov**) :",
+      "p6": "En 1804, [[event:jacquard-loom-1804|Joseph Marie Jacquard]] dissocia la machine des cartes perforées interchangeables. Dans les années 1830, [[event:babbage-analytical|Charles Babbage]] dépassa la **Machine à différences** spécialisée pour concevoir la **Machine analytique** à usage général :",
+      "babbageHeaders": ["Composant de la Machine analytique", "Architecture informatique moderne"],
+      "babbageRows": [
+        ["**Le Magasin (*Store*)**", "Mémoire principale / RAM"],
+        ["**Le Moulin (*Mill*)**", "Processeur / Unité arithmétique et logique (ALU)"],
+        ["**Cartes d’opérations**", "Instructions du programme / Opcodes"],
+        ["**Cartes de variables**", "Références de données / Opérandes"],
+        ["**Opérations conditionnelles**", "Branchement (`if / else`)"],
+        ["**Répétition**", "Itération et boucles (`for / while`)"]
+      ],
+      "p7": "En traduisant le mémoire de **Luigi Menabrea** dans les *Taylor’s Scientific Memoirs* (vol. 3, pp. **666–731**, 1843), [[event:lovelace-1843|Ada Lovelace]] publia l’algorithme à boucles des nombres de Bernoulli dans la **Note G** et l’intuition symbolique universelle de la **Note A** — *« tisse des motifs algébriques tout comme le métier Jacquard tisse des fleurs et des feuilles »* — tout en formulant l’« objection de Lady Lovelace ». [[event:boole-1854|George Boole (1847 / 1854)]] algébrisa la logique binaire (ET, OU, NON), et [[event:frege-1879|Gottlob Frege (1879)]] inventa la logique des prédicats du premier ordre quantifiée :"
+    },
+    "foundations": {
+      "eyebrow": "Section IV · 1931 – 1950",
+      "heading": "Fondements formels : calculabilité, commutation, neurones, rétroaction et entropie",
+      "p1": "En réponse à l’*Entscheidungsproblem* de David Hilbert, [[event:godel-1931|Kurt Gödel (1931)]] démontra l’incomplétude (*Monatshefte für Mathematik und Physik*), [[event:church-1936|Alonzo Church (1936)]] créa le lambda-calcul (*American Journal of Mathematics*), **Emil Post** développa indépendamment les systèmes formels de production, et [[event:turing-1936|Alan Turing (reçu le 28 mai 1936 ; publ. le 1er janv. 1937)]] définit la machine de Turing universelle (*Proc. LMS* s2-42(1), pp. **230–265** ; [[ext:https://doi.org/10.1112/plms/s2-42.1.230|DOI]]).",
+      "p2": "Dans son mémoire de maîtrise au MIT en 1937 (condensé dans *Trans. AIEE* vol. 57, pp. **713–723**, 1938), [[event:shannon-1937|Claude Shannon]] relia l’algèbre de Boole aux relais physiques de commutation (avant d’ouvrir aussi les premières recherches sur les machines jouant aux échecs).",
+      "p3": "En 1943, [[event:mcculloch-pitts-1943|McCulloch & Pitts]] (*Bull. Math. Biophysics* 5, pp. **115–133**) modélisèrent des neurones idéalisés comme unités logiques binaires à seuil. Comme l’a démontré **Gualtiero Piccinini (2004)** dans *Synthese* 141(2), pp. 175–215 ([[ext:https://doi.org/10.1023/B:SYNT.0000043018.52445.3e|DOI]]), contrairement au Perceptron de Rosenblatt (1958), le modèle de 1943 recourait à des entrées excitatrices **non pondérées**, un **veto inhibiteur absolu** et **aucune règle d’apprentissage** :",
+      "p4": "En 1948, [[event:wiener-1948|Norbert Wiener]] fonda la *Cybernétique* autour de la rétroaction en boucle fermée — illustrée par une **boucle de thermostat en 5 étapes** : (1) mesurer la température → (2) comparer à la consigne → (3) activer/désactiver le chauffage → (4) remesurer → (5) ajuster le comportement. La même année, [[event:shannon-1948|Claude Shannon (juil. & oct. 1948)]] (*Bell System Tech. J.* 27, pp. **379–423 & 623–656**) quantifia les bits, la **compression de données** et l’entropie — les mathématiques qui sous-tendent la perte par entropie croisée des LLM :",
+      "p5": "L’apprentissage ancré dans la biologie apparut avec [[event:hebb-1949|Donald Hebb (1949)]] (*The Organization of Behavior*). En octobre 1950, [[event:turing-1950|Alan Turing]] (*Mind* LIX(236), pp. **433–460** ; [[ext:https://doi.org/10.1093/mind/LIX.236.433|DOI]]) remplaça la question « Les machines peuvent-elles penser ? » par le Jeu de l’imitation, réfuta **neuf objections** (dont celles de Lovelace, de Gödel et de la conscience) et proposa d’éduquer une **machine-enfant** par l’expérience, la **récompense/punition** et la recherche **génétique / évolutionnaire**.",
+      "traditionsHeaders": ["Tradition de recherche pré-1955", "Contribution fondamentale"],
+      "traditionsRows": [
+        ["**Logique mathématique**", "Représentations formelles et inférence"],
+        ["**Théorie de la calculabilité**", "Limites théoriques et universalité du calcul"],
+        ["**Informatique programmable**", "Machines exécutant des instructions générales enregistrées"],
+        ["**Neurosciences**", "Modèles de traitement neuronal de l’information"],
+        ["**Cybernétique**", "Rétroaction, contrôle et adaptation"],
+        ["**Théorie de l’information**", "Quantification de l’information, de la compression et de l’incertitude"],
+        ["**Psychologie**", "Apprentissage, perception, mémoire et résolution de problèmes"]
+      ]
+    },
+    "classical": {
+      "eyebrow": "Section V · 1951 – 1989",
+      "heading": "Dartmouth, le grand schisme, les deux hivers de l’IA et la rétropropagation",
+      "p1": "À la suite du solveur de labyrinthe à 40 tubes à vide [[event:snarc-1951|SNARC (1951)]] de Marvin Minsky et **Dean Edmonds**, quatre chercheurs rédigèrent la [[event:dartmouth-1955|Proposition de Dartmouth (31 août 1955)]] (réimprimée dans *AI Magazine* 27(4), hiver 2006) :",
+      "qDartmouth": "« Nous proposons qu’une étude de 2 mois réunissant 10 chercheurs sur l’intelligence artificielle soit menée durant l’été 1956 au Dartmouth College à Hanover, New Hampshire. L’étude reposera sur la conjecture selon laquelle chaque aspect de l’apprentissage ou toute autre caractéristique de l’intelligence peut en principe être décrit si précisément qu’une machine puisse être conçue pour le simuler. On tentera de découvrir comment amener les machines à utiliser le langage, former des abstractions et des concepts, résoudre des types de problèmes aujourd’hui réservés aux humains, et s’améliorer elles-mêmes. Nous pensons qu’une avancée significative peut être réalisée sur un ou plusieurs de ces problèmes si un groupe de scientifiques soigneusement choisis y travaille ensemble le temps d’un été. »",
+      "qDartmouthAuthor": "J. McCarthy (Dartmouth) · M. L. Minsky (Harvard) · N. Rochester (IBM) · C. E. Shannon (Bell Labs) — 31 août 1955",
+      "p2": "Parmi les participants et associés figuraient Allen Newell, Herbert Simon, Arthur Samuel, **Ray Solomonoff** et **Oliver Selfridge**. Aussitôt, l’IA se scinda en deux paradigmes :",
+      "p3": "**L’IA symbolique (« GOFAI ») :** [[event:logic-theorist-1956|Logic Theorist]] (Newell, Simon & **J. Cliff Shaw**, RAND **P-868**, 12 juil. 1956 ; démontra **38 des 52 premiers théorèmes** du ch. 2 des *Principia Mathematica*, suivi en 1959 du *General Problem Solver*) ; [[event:lisp-1958|Lisp]] (1958 / 1960 *CACM* 3(4), pp. **184–195** ; **S-expressions**, **`eval` universel**, ramasse-miettes) ; [[event:dendral-1965|DENDRAL]] (1965–années 1970) & **MYCIN** ; [[event:eliza-1966|ELIZA]] (1966 *CACM* 9(1), pp. **36–45**) ; et [[event:shakey-1966|Shakey le robot]] (1966–1972, `STRIPS`, `A*`).",
+      "p4": "**Connexionnisme et apprentissage :** le [[event:rosenblatt-1958|Perceptron de Frank Rosenblatt]] (nov. 1958, *Psych. Rev.* 65(6), pp. **386–408**) et le programme de dames d’[[event:samuel-1959|Arthur Samuel]] (1959, *IBM J. Res. Dev.* 3(3), pp. **210–229**) :",
+      "p5": "**Deux hivers de l’IA :** [[event:minsky-papert-1969|Perceptrons de Minsky & Papert (1969)]] démontra les limites du monocouche sur XOR, et le [[event:lighthill-1973|rapport de Sir James Lighthill (1973)]] diagnostiqua l’*explosion combinatoire* — déclenchant le **Premier hiver de l’IA (v. 1973–1980)**. En 1980, la [[event:searle-chinese-room-1980|Chambre chinoise de John Searle]] (*BBS* 3(3), pp. **417–457**) contesta l’assimilation de la syntaxe à la compréhension. Des systèmes experts commerciaux comme [[event:xcon-1980|DEC XCON/R1 (1980–1987)]] suscitèrent un essor aux côtés du **projet japonais de Cinquième Génération (1982)** et des **machines Lisp** dédiées — avant que **quatre limites structurelles** (coût élevé de l’acquisition des connaissances, fragilité, bases de règles difficiles à maintenir, faible généralisation) ne précipitent le **Second hiver de l’IA (v. 1987–1993)**. Les deux reflux reflétèrent cinq causes : limites de calcul, manque de données, faible généralisation, promesses excessives et fossé entre laboratoire et produit.",
+      "p6": "**La renaissance silencieuse :** les [[event:hopfield-1982|réseaux de Hopfield (1982)]] (*PNAS* 79(8), pp. **2554–2558**), les **machines de Boltzmann** de Hinton et **Terrence Sejnowski**, ainsi que la **rétropropagation** — dans le sillage de **Seppo Linnainmaa (1970)** et de *Beyond Regression* de **Paul Werbos (1974)** — culminèrent avec [[event:backprop-1986|Rumelhart, Hinton & Williams (9 oct. 1986)]] (*Nature* 323, pp. **533–536**). Chaque itération d’entraînement suit sept étapes : (1) fournir l’entrée → (2) calculer la prédiction → (3) comparer à la cible → (4) calculer l’erreur → (5) rétropropager les gradients → (6) ajuster les paramètres → (7) répéter. Peu après, [[event:lecun-cnn-1989|Yann LeCun et al. (1989)]] (*Neural Computation* 1(4), pp. **541–551**) entraînèrent des CNN sur des codes postaux manuscrits."
+    },
+    "modern": {
+      "eyebrow": "Section VI · 1997 – 2026",
+      "heading": "Apprentissage statistique, deep learning, auto-attention et raisonnement de frontière",
+      "p1": "Au cours des années 1990 et 2000, l’IA pivota vers l’**apprentissage automatique statistique** : **réseaux bayésiens** (portés par **Judea Pearl**), **modèles de Markov cachés (HMM)**, **machines à vecteurs de support (SVM)**, **arbres de décision**, **forêts aléatoires**, **apprentissage par ensemble**, **TAL statistique** et apprentissage par renforcement. Au lieu d’écrire à la main une règle anti-spam (`SI l’e-mail contient une phrase suspecte ET l’expéditeur est inconnu ALORS spam`), les modèles statistiques estiment directement les relations caractéristiques–classes à partir d’exemples étiquetés.",
+      "p2": "Le **11 mai 1997**, [[event:deep-blue-1997|IBM Deep Blue]] battit Garry Kasparov **3,5–2,5 (2 victoires, 1 défaite, 3 nulles)** (Campbell, Hoane & Hsu, *Artificial Intelligence* 134(1–2), pp. **57–83**, 2002), tandis que [[event:lstm-1997|LSTM (1997)]] (*Neural Computation* 9(8), pp. **1735–1780**) atténua considérablement la disparition des gradients et qu’[[event:imagenet-2009|ImageNet (2009)]] fournit des images étiquetées à l’échelle du Web.",
+      "p3": "Avant l’apprentissage profond, la vision exigeait une minutieuse **ingénierie manuelle des caractéristiques** (par ex. concevoir à la main des détecteurs de contours pour reconnaître un chat). [[event:alexnet-2012|AlexNet (2012)]] — **~60 M de paramètres, 650 000 neurones**, 5 couches convolutives + 3 couches entièrement connectées — fit chuter l’erreur top-5 sur ImageNet à **15,3 % contre 26,2 %**, prouvant que les réseaux de neurones apprennent directement leurs représentations à partir des données dès lors que mathématiques, données et GPU s’alignent. [[event:word2vec-2013|Word2Vec (2013)]] projeta les mots dans des vecteurs continus [[math:w \\in \\mathbb{R}^d]], et [[event:alphago-2016|AlphaGo (2016)]] vainquit le champion aux 18 titres **Lee Sedol**.",
+      "p4": "En juin 2017, **Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser et Illia Polosukhin** publièrent [[event:transformer-2017|Attention Is All You Need]] (*NeurIPS 30*, pp. **5998–6008** ; dans le prolongement de Bahdanau 2014 ; [[ext:https://doi.org/10.48550/arXiv.1706.03762|DOI]]) :",
+      "p5": "[[event:gpt1-bert-2018|GPT-1 (Radford et al. 2018) & BERT (Devlin et al. 2018)]] ([[ext:https://arxiv.org/abs/1810.04805|arXiv:1810.04805]]) établirent le **pipeline LLM en quatre étapes** : (1) *Préentraînement* → (2) *Ajustement fin* → (3) *Alignement sur instructions* → (4) *Optimisation des préférences*. Point crucial, les LLM génératifs modernes ne sont **pas une base de données de réponses préécrites** : au moment de l’inférence, ils échantillonnent des distributions sur les jetons suivants possibles à travers leurs paramètres appris — générant désormais *langage naturel, code informatique, images, audio, vidéo, données structurées, démonstrations mathématiques et sorties multimodales*.",
+      "p6": "[[event:gpt3-2020|GPT-3 (175 Md, mai 2020)]] démontra l’apprentissage en contexte à quelques exemples (traduire, écrire du code, résumer, répondre à des questions et reconnaître des motifs par simple amorce) ; [[event:alphafold-2021|AlphaFold 2 (juil. 2021)]] (*Nature* 596, pp. **583–589**) atteignit une précision proche de l’expérimental sur de nombreuses structures protéiques monomériques (sans toutefois remplacer la détermination expérimentale pour la dynamique, les ensembles conformationnels ou tous les complexes) ; et [[event:instructgpt-2022|InstructGPT/RLHF (mars 2022)]] ([[ext:https://arxiv.org/abs/2203.02155|arXiv:2203.02155]]) ainsi que [[ext:https://openai.com/index/chatgpt/|ChatGPT (30 nov. 2022)]] portèrent l’IA conversationnelle auprès du grand public mondial. En 2024, [[event:openai-o1-2024|OpenAI o1 (12 sept. 2024)]] ([[ext:https://openai.com/index/learning-to-reason-with-llms/|présentation technique]]) mit à l’échelle le raisonnement au temps d’inférence, tandis que les [[event:nobels-2024|prix Nobel 2024]] couronnaient Hopfield & Hinton ([[ext:https://www.nobelprize.org/prizes/physics/2024/summary/|Physique]]) ainsi que Hassabis, Jumper & **David Baker** ([[ext:https://www.nobelprize.org/prizes/chemistry/2024/summary/|Chimie]]). Le **18 septembre 2025**, DeepSeek-AI (corr. **Wenfeng Liang**) publia [[event:deepseek-r1-2025|DeepSeek-R1-Zero & R1]] dans *Nature* vol. 645, **n° 8081**, pp. **633–638** — distinguant R1-Zero (RL pur depuis le modèle de base sans SFT préalable) de R1 (SFT de démarrage à froid, RL de raisonnement, échantillonnage par rejet avec SFT et RL général final).",
+      "p7": "**Créé le 26 août 2025** en vertu de la [[event:un-ai-panel-2026|résolution de l’ONU A/RES/79/325]], le Panel scientifique international indépendant sur l’IA, fort de 40 membres, a été officiellement **nommé par l’Assemblée générale de l’ONU le 12 février 2026** (mandats de 3 ans à titre personnel, aux côtés du Dialogue mondial sur la gouvernance de l’IA ; coprésidents Yoshua Bengio et Maria Ressa élus le 3 mars 2026). Parallèlement, le [[event:frontier-2026|rapport AI Index 2026 de Stanford HAI (avril 2026)]] ([[ext:https://arxiv.org/abs/2606.15708|arXiv:2606.15708]]) documentait : **88 %** d’adoption organisationnelle, **~53 %** d’adoption de l’IA générative dans la population en trois ans (plus rapide que les courbes initiales du PC et d’Internet ; **4 étudiants universitaires sur 5** utilisent régulièrement l’IA générative), **>90 %** des modèles frontières notables issus de l’industrie (**~59 États-Unis contre ~35 Chine**), un écart de bancs d’essai États-Unis–Chine réduit à **2,7 %** en mars 2026 (avec **Anthropic, xAI, Google, OpenAI, Alibaba et DeepSeek** dans un mouchoir de poche), **285,9 Md $ aux États-Unis contre 12,4 Md $ en Chine** d’investissements privés en 2025 (**581,7 Md $ d’investissement privé mondial**), **69,7 %** de part chinoise dans les brevets d’IA, et une « frontière dentelée » où le codage sur **SWE-bench Verified** approche la saturation tandis que les modèles lisent encore mal les **horloges analogiques**."
+    },
+    "coda": {
+      "eyebrow": "Coda · Pionniers, progression et tensions récurrentes",
+      "heading": "Qui sont les « pères de l’IA » et du deep learning ?",
+      "pioneers": [
+        { "name": "John McCarthy", "desc": "A forgé « intelligence artificielle » (1955), dirigé Dartmouth (1956) et créé Lisp." },
+        { "name": "Alan Turing", "desc": "Fondateur théorique du calcul universel (1936) et de l’intelligence des machines (1950)." },
+        { "name": "Marvin Minsky", "desc": "Cofondateur de l’IA, de SNARC à la cognition symbolique et à la critique du Perceptron (1969)." },
+        { "name": "McCulloch & Pitts", "desc": "Pionniers du neurone logique binaire mathématique (1943)." },
+        { "name": "Geoffrey Hinton", "desc": "Rétropropagation (1986), machines de Boltzmann, AlexNet (2012), prix Nobel de physique 2024." },
+        { "name": "Yann LeCun & Yoshua Bengio", "desc": "CNN (1989) et apprentissage de représentations — piliers du renouveau moderne du deep learning." }
+      ],
+      "ladder": "Enquête philosophique → Mathématiques & logique formelles → Théorie de la calculabilité → Raisonnement symbolique → Apprentissage neuronal → **IA moderne (1956 · 2012 · 2017 · 2025–26)**",
+      "quote": "« L’IA classique a largement tenté de dire à la machine comment agir intelligemment ; l’apprentissage profond crée les conditions pour que la machine extraie elle-même des motifs intelligents à partir des données. »",
+      "tensions": [
+        "**Règles formelles vs. motifs appris :** La déduction (Pāṇini, Aristote, Lulle, GOFAI) a alterné avec l’association statistique (Bayes, Hebb, Rosenblatt, deep learning) — qui se rejoignent aujourd’hui dans le raisonnement à récompenses vérifiables.",
+        "**Simulation vs. esprit authentique :** Yan Shi, *Sanhédrin 65b*, Descartes, le moulin de Leibniz (1714), Lovelace (1843), Turing (1950), ELIZA (1966) et la Chambre chinoise de Searle (1980) ne cessent de reposer la même question.",
+        "**Les idées précèdent le matériel et les données :** Les systèmes grammaticaux formels existaient ~2 400 ans avant la théorie moderne des compilateurs ; l’algèbre booléenne a attendu 83 ans les relais ; la rétropropagation a attendu 26 ans ImageNet et les GPU. L’IA bondit lorsque *mathématiques, données, algorithmes, énergie et calcul* s’alignent."
+      ]
+    }
+  }
+}

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import MathFormula from '../atlas/MathFormula';
+import type { AtlasSections } from '../atlas/constants';
 
 type MoveDir = 'L' | 'R';
 
@@ -11,33 +12,28 @@ interface Transition {
 
 interface MachineProgram {
   id: 'increment' | 'palindrome' | 'bb3';
-  name: string;
-  subtitle: string;
   blank: string;
   alphabet: string[];
   states: string[];
   startState: string;
   haltStates: Record<string, 'halt' | 'accept' | 'reject'>;
-  presets: Array<{ label: string; tape: string; startHead?: number }>;
-  rules: Record<string, Transition>; // key: `${state},${read}`
-  explain: string;
+  presets: Array<{ tape: string; startHead?: number }>;
+  rules: Record<string, Transition>;
 }
 
 const PROGRAMS: MachineProgram[] = [
   {
     id: 'increment',
-    name: 'Binary Incrementer (n → n + 1)',
-    subtitle: 'Scans right, propagates carry left, halts at the MSB.',
     blank: '_',
     alphabet: ['0', '1', '_'],
     states: ['SCAN', 'ADD', 'BACK'],
     startState: 'SCAN',
     haltStates: { HALT: 'halt' },
     presets: [
-      { label: '1011 (11 → 12)', tape: '1011' },
-      { label: '111 (7 → 8)', tape: '111' },
-      { label: '10101 (21 → 22)', tape: '10101' },
-      { label: '0 (0 → 1)', tape: '0' },
+      { tape: '1011' },
+      { tape: '111' },
+      { tape: '10101' },
+      { tape: '0' },
     ],
     rules: {
       'SCAN,0': { write: '0', dir: 'R', next: 'SCAN' },
@@ -50,23 +46,20 @@ const PROGRAMS: MachineProgram[] = [
       'BACK,1': { write: '1', dir: 'L', next: 'BACK' },
       'BACK,_': { write: '_', dir: 'R', next: 'HALT' },
     },
-    explain: 'Click any tape cell before running to edit 0/1 bits. Notice how a 3-state machine carries arbitrary-length binary overflow with no fixed word size.',
   },
   {
     id: 'palindrome',
-    name: 'Binary Palindrome Recognizer',
-    subtitle: 'Matches and erases outermost symbols until Accept or Reject.',
     blank: '_',
     alphabet: ['0', '1', '_'],
     states: ['START', 'FIND0', 'FIND1', 'CHK0', 'CHK1', 'REW'],
     startState: 'START',
     haltStates: { ACCEPT: 'accept', REJECT: 'reject' },
     presets: [
-      { label: '1001 (Accept)', tape: '1001' },
-      { label: '101 (Accept)', tape: '101' },
-      { label: '0110 (Accept)', tape: '0110' },
-      { label: '110 (Reject)', tape: '110' },
-      { label: '10110 (Reject)', tape: '10110' },
+      { tape: '1001' },
+      { tape: '101' },
+      { tape: '0110' },
+      { tape: '110' },
+      { tape: '10110' },
     ],
     rules: {
       'START,0': { write: '_', dir: 'R', next: 'FIND0' },
@@ -88,18 +81,15 @@ const PROGRAMS: MachineProgram[] = [
       'REW,1': { write: '1', dir: 'L', next: 'REW' },
       'REW,_': { write: '_', dir: 'R', next: 'START' },
     },
-    explain: 'A textbook non-regular language: a finite automaton cannot decide arbitrary palindromes, while a Turing machine can by bouncing back and forth across its tape.',
   },
   {
     id: 'bb3',
-    name: 'Busy Beaver BB(3) — Radó (1962)',
-    subtitle: 'Canonical 3-state, 2-symbol machine: writes 6 ones & halts in 14 steps.',
     blank: '0',
     alphabet: ['0', '1'],
     states: ['A', 'B', 'C'],
     startState: 'A',
     haltStates: { H: 'halt' },
-    presets: [{ label: 'All-zero blank tape', tape: '0000000', startHead: 3 }],
+    presets: [{ tape: '0000000', startHead: 3 }],
     rules: {
       'A,0': { write: '1', dir: 'R', next: 'B' },
       'A,1': { write: '1', dir: 'R', next: 'H' },
@@ -108,21 +98,20 @@ const PROGRAMS: MachineProgram[] = [
       'C,0': { write: '1', dir: 'L', next: 'C' },
       'C,1': { write: '1', dir: 'L', next: 'A' },
     },
-    explain: 'Verified against Lin & Rado (1965): starting on a blank all-zero tape, no halting 3-state binary Turing machine writes more than 6 ones. BB(n) grows faster than any computable function!',
   },
 ];
 
 function buildTape(str: string, blank: string): Record<number, string> {
   const tape: Record<number, string> = {};
   for (let i = 0; i < str.length; i++) tape[i] = str[i];
-  // ensure blank is explicit conceptually via get()
   void blank;
   return tape;
 }
 
-export default function TuringMachineLab() {
+export default function TuringMachineLab({ copy }: { copy: AtlasSections['labs']['turing'] }) {
   const [progId, setProgId] = useState<MachineProgram['id']>('increment');
   const prog = PROGRAMS.find((p) => p.id === progId) || PROGRAMS[0];
+  const progCopy = copy.programs[prog.id];
 
   const [presetIdx, setPresetIdx] = useState(0);
   const [tape, setTape] = useState<Record<number, string>>(() => buildTape(prog.presets[0].tape, prog.blank));
@@ -181,7 +170,6 @@ export default function TuringMachineLab() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [running, state, head, tape, speedMs, haltKind]);
 
-  // Visible tape window around head
   const viewHalf = 7;
   const center = Math.max(-2, Math.min(12, head));
   const indices = Array.from({ length: viewHalf * 2 + 1 }, (_, i) => center - viewHalf + i);
@@ -200,10 +188,10 @@ export default function TuringMachineLab() {
       <div className="flex flex-wrap items-start justify-between gap-3 border-b pb-4" style={{ borderColor: 'var(--border)' }}>
         <div>
           <span className="font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent)' }}>
-            Alan M. Turing (1936/1937) &middot; Universal Computation
+            {copy.eyebrow}
           </span>
           <h3 className="font-editorial text-2xl font-semibold" style={{ color: 'var(--ink)' }}>
-            Interactive Single-Tape Turing Machine
+            {copy.title}
           </h3>
         </div>
         <div className="flex flex-wrap gap-1.5">
@@ -219,7 +207,7 @@ export default function TuringMachineLab() {
                   : undefined
               }
             >
-              {p.id === 'increment' ? 'Binary +1' : p.id === 'palindrome' ? 'Palindrome' : 'Busy Beaver BB(3)'}
+              {p.id === 'increment' ? copy.tabIncrement : p.id === 'palindrome' ? copy.tabPalindrome : copy.tabBb3}
             </button>
           ))}
         </div>
@@ -229,11 +217,11 @@ export default function TuringMachineLab() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap items-center gap-1.5 text-xs">
           <span className="font-mono-archival text-[10px] uppercase tracking-[0.14em]" style={{ color: 'var(--ink-muted)' }}>
-            Presets:
+            {copy.presetsLabel}
           </span>
-          {prog.presets.map((pr, i) => (
+          {prog.presets.map((_, i) => (
             <button
-              key={pr.label}
+              key={i}
               type="button"
               onClick={() => loadProgram(prog.id, i)}
               className="atlas-btn px-2.5 py-1 font-mono-archival text-[11px]"
@@ -243,20 +231,20 @@ export default function TuringMachineLab() {
                   : undefined
               }
             >
-              {pr.label}
+              {progCopy.presets[i]}
             </button>
           ))}
         </div>
 
         <div className="flex flex-wrap items-center gap-2 font-mono-archival text-xs">
           <span className="border px-2.5 py-1" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
-            State: <strong style={{ color: haltKind === 'accept' ? 'var(--accent-3)' : haltKind === 'reject' ? '#dc2626' : 'var(--accent)' }}>{state}</strong>
+            {copy.stateLabel} <strong style={{ color: haltKind === 'accept' ? 'var(--accent-3)' : haltKind === 'reject' ? '#dc2626' : 'var(--accent)' }}>{state}</strong>
           </span>
           <span className="border px-2.5 py-1" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
-            Steps: <strong>{steps}</strong>
+            {copy.stepsLabel} <strong>{steps}</strong>
           </span>
           <span className="border px-2.5 py-1" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
-            1s: <strong>{onesCount}</strong>
+            {copy.onesLabel} <strong>{onesCount}</strong>
           </span>
           {haltKind && (
             <span
@@ -268,14 +256,14 @@ export default function TuringMachineLab() {
                 border: `1px solid ${haltKind === 'reject' ? '#dc2626' : 'var(--accent-3)'}`,
               }}
             >
-              {haltKind === 'accept' ? 'ACCEPTED' : haltKind === 'reject' ? 'REJECTED' : 'HALTED'}
+              {haltKind === 'accept' ? copy.accepted : haltKind === 'reject' ? copy.rejected : copy.halted}
             </span>
           )}
         </div>
       </div>
 
       {/* Tape Viewport */}
-      <div className="overflow-x-auto border p-4" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
+      <div dir="ltr" className="overflow-x-auto border p-4" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
         <div className="mx-auto flex min-w-max items-center justify-center gap-1.5">
           {indices.map((idx) => {
             const val = tape[idx] ?? prog.blank;
@@ -288,7 +276,7 @@ export default function TuringMachineLab() {
                 <button
                   type="button"
                   onClick={() => cycleCell(idx)}
-                  title={`Cell ${idx} (click to cycle symbol)`}
+                  title={`#${idx} (${copy.cellTooltip})`}
                   className="flex h-12 w-10 cursor-pointer items-center justify-center border-2 font-mono-archival text-base font-bold transition"
                   style={{
                     borderRadius: 'var(--radius-sm)',
@@ -317,7 +305,7 @@ export default function TuringMachineLab() {
           disabled={Boolean(haltKind)}
           className="atlas-btn px-3.5 py-2 text-xs font-semibold disabled:opacity-40"
         >
-          Step +1
+          {copy.stepPlus1}
         </button>
         <button
           type="button"
@@ -327,18 +315,18 @@ export default function TuringMachineLab() {
           }}
           className="atlas-btn-primary px-4 py-2 text-xs font-semibold"
         >
-          {haltKind ? 'Restart' : running ? 'Pause' : 'Run Machine'}
+          {haltKind ? copy.restart : running ? copy.pause : copy.runMachine}
         </button>
         <button
           type="button"
           onClick={() => loadProgram(prog.id, presetIdx)}
           className="atlas-btn px-3.5 py-2 text-xs font-medium"
         >
-          Reset
+          {copy.reset}
         </button>
 
         <label className="ms-auto flex items-center gap-2 text-xs" style={{ color: 'var(--ink-muted)' }}>
-          <span className="font-mono-archival uppercase text-[10px]">Step Delay: {speedMs}ms</span>
+          <span className="font-mono-archival uppercase text-[10px]">{copy.stepDelay} {speedMs}ms</span>
           <input
             type="range"
             min={80}
@@ -357,9 +345,9 @@ export default function TuringMachineLab() {
           <table className="archival-table text-xs">
             <thead>
               <tr>
-                <th>State q</th>
+                <th>{copy.colState}</th>
                 {prog.alphabet.map((sym) => (
-                  <th key={sym} className="font-mono-archival">Read &lsquo;{sym}&rsquo;</th>
+                  <th key={sym} className="font-mono-archival">{copy.readCol} &lsquo;{sym}&rsquo;</th>
                 ))}
               </tr>
             </thead>
@@ -377,7 +365,7 @@ export default function TuringMachineLab() {
                     return (
                       <td
                         key={sym}
-                        className="font-mono-archival"
+                        className="citation-ltr font-mono-archival"
                         style={{
                           backgroundColor: isNext ? 'var(--accent-soft)' : wasLast ? 'var(--accent-2-soft)' : undefined,
                           color: isNext ? 'var(--accent)' : undefined,
@@ -397,12 +385,12 @@ export default function TuringMachineLab() {
         <div className="flex flex-col justify-between gap-3">
           <div className="atlas-card p-3.5 text-xs" style={{ backgroundColor: 'var(--surface-alt)' }}>
             <div className="font-mono-archival text-[10px] uppercase tracking-[0.14em]" style={{ color: 'var(--accent)' }}>
-              {prog.name}
+              {progCopy.name}
             </div>
-            <p className="mt-1 leading-relaxed" style={{ color: 'var(--ink-secondary)' }}>{prog.explain}</p>
+            <p className="mt-1 leading-relaxed" style={{ color: 'var(--ink-secondary)' }}>{progCopy.explain}</p>
             {activeRule && (
-              <div className="mt-2 border-t pt-2 font-mono-archival text-[11px]" style={{ borderColor: 'var(--border)', color: 'var(--ink)' }}>
-                Next: &delta;({state}, {currentSymbol}) = ({activeRule.write}, {activeRule.dir}, {activeRule.next})
+              <div className="citation-ltr mt-2 border-t pt-2 font-mono-archival text-[11px]" style={{ borderColor: 'var(--border)', color: 'var(--ink)' }}>
+                {copy.nextLabel} &delta;({state}, {currentSymbol}) = ({activeRule.write}, {activeRule.dir}, {activeRule.next})
               </div>
             )}
           </div>
@@ -411,9 +399,9 @@ export default function TuringMachineLab() {
             <MathFormula display tex="\delta : Q \times \Gamma \rightarrow Q \times \Gamma \times \{L, R\}" />
             <div className="mt-2 space-y-0.5 font-mono-archival text-[10px]" style={{ color: 'var(--ink-muted)' }}>
               {history.length === 0 ? (
-                <div>Press Step +1 or Run Machine to inspect execution trace.</div>
+                <div>{copy.traceEmpty}</div>
               ) : (
-                history.map((line, i) => <div key={i}>{line}</div>)
+                history.map((line, i) => <div key={i} className="citation-ltr">{line}</div>)
               )}
             </div>
           </div>

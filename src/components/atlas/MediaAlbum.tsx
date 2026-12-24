@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import type { AtlasUI } from './constants';
 
 export interface MediaItem {
   src: string;
@@ -12,24 +13,14 @@ export interface MediaItem {
   height?: number;
 }
 
-const KIND_LABELS: Record<MediaItem['kind'], string> = {
-  portrait: 'Portrait',
-  manuscript: 'Manuscript',
-  machine: 'Machine',
-  diagram: 'Diagram',
-  software: 'Software',
-  event: 'Historical Site',
-  book: 'Publication',
-  artifact: 'Artifact',
-};
-
 interface Props {
   items: MediaItem[];
   base: string;
   title: string;
+  mediaUI: AtlasUI['media'];
 }
 
-export default function MediaAlbum({ items, base, title }: Props) {
+export default function MediaAlbum({ items, base, title, mediaUI }: Props) {
   const [idx, setIdx] = useState(0);
   const [zoomed, setZoomed] = useState(false);
 
@@ -86,7 +77,7 @@ export default function MediaAlbum({ items, base, title }: Props) {
               borderRadius: 'var(--radius-sm)',
             }}
           >
-            {KIND_LABELS[active.kind] || active.kind}
+            {mediaUI.kinds[active.kind] || active.kind}
           </span>
 
           {/* Counter & Zoom button */}
@@ -107,11 +98,11 @@ export default function MediaAlbum({ items, base, title }: Props) {
             <button
               type="button"
               onClick={() => setZoomed(true)}
-              aria-label="Inspect image fullscreen"
+              aria-label={mediaUI.zoomAria}
               className="atlas-btn px-2 py-0.5 text-[10px] font-medium backdrop-blur-sm"
               style={{ backgroundColor: 'color-mix(in srgb, var(--surface) 90%, transparent)' }}
             >
-              ⤢ Zoom
+              {mediaUI.zoom}
             </button>
           </div>
 
@@ -124,7 +115,7 @@ export default function MediaAlbum({ items, base, title }: Props) {
                   e.stopPropagation();
                   setIdx((i) => (i - 1 + items.length) % items.length);
                 }}
-                aria-label="Previous image"
+                aria-label={mediaUI.prevAria}
                 className="absolute start-2.5 top-1/2 -translate-y-1/2 cursor-pointer border px-2.5 py-1.5 text-sm font-bold backdrop-blur-sm transition hover:scale-105"
                 style={{
                   backgroundColor: 'color-mix(in srgb, var(--surface) 88%, transparent)',
@@ -141,7 +132,7 @@ export default function MediaAlbum({ items, base, title }: Props) {
                   e.stopPropagation();
                   setIdx((i) => (i + 1) % items.length);
                 }}
-                aria-label="Next image"
+                aria-label={mediaUI.nextAria}
                 className="absolute end-2.5 top-1/2 -translate-y-1/2 cursor-pointer border px-2.5 py-1.5 text-sm font-bold backdrop-blur-sm transition hover:scale-105"
                 style={{
                   backgroundColor: 'color-mix(in srgb, var(--surface) 88%, transparent)',
@@ -175,7 +166,7 @@ export default function MediaAlbum({ items, base, title }: Props) {
             className="citation-ltr shrink-0 font-mono-archival text-[10px] underline"
             style={{ color: 'var(--accent-2)' }}
           >
-            Source ↗
+            {mediaUI.source}
           </a>
         </figcaption>
       </figure>
@@ -208,7 +199,7 @@ export default function MediaAlbum({ items, base, title }: Props) {
                   />
                 </div>
                 <div className="truncate px-1.5 py-1 font-mono-archival text-[9px] uppercase" style={{ color: isActive ? 'var(--accent)' : 'var(--ink-muted)' }}>
-                  {KIND_LABELS[item.kind] || item.kind}
+                  {mediaUI.kinds[item.kind] || item.kind}
                 </div>
               </button>
             );
@@ -233,7 +224,7 @@ export default function MediaAlbum({ items, base, title }: Props) {
             }}
             className="absolute end-4 top-4 cursor-pointer border border-white/30 bg-black/60 px-3 py-1.5 text-xs font-medium uppercase tracking-[0.12em] text-white hover:bg-white hover:text-black"
           >
-            Close (ESC)
+            {mediaUI.closeEsc}
           </button>
 
           <img
@@ -253,7 +244,7 @@ export default function MediaAlbum({ items, base, title }: Props) {
                 onClick={() => setIdx((i) => (i - 1 + items.length) % items.length)}
                 className="cursor-pointer border border-white/30 px-3 py-1 text-xs hover:bg-white hover:text-black"
               >
-                ‹ Prev
+                {mediaUI.prevShort}
               </button>
             )}
             <div>
@@ -261,7 +252,7 @@ export default function MediaAlbum({ items, base, title }: Props) {
               <div className="font-mono-archival text-[11px] text-white/70">
                 {active.credit} &middot; {active.license}{' '}
                 <a href={active.sourceUrl} target="_blank" rel="noopener noreferrer" className="ms-2 underline text-sky-300">
-                  Commons ↗
+                  {mediaUI.commons}
                 </a>
               </div>
             </div>
@@ -271,7 +262,7 @@ export default function MediaAlbum({ items, base, title }: Props) {
                 onClick={() => setIdx((i) => (i + 1) % items.length)}
                 className="cursor-pointer border border-white/30 px-3 py-1 text-xs hover:bg-white hover:text-black"
               >
-                Next ›
+                {mediaUI.nextShort}
               </button>
             )}
           </div>

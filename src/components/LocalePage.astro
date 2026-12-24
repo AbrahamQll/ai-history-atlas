@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import AtlasShell, { type AtlasEvent } from './atlas/AtlasShell';
+import AtlasShell from './atlas/AtlasShell';
+import type { AtlasEvent } from './atlas/constants';
 import type { MediaItem } from './atlas/MediaAlbum';
 import { type Locale } from '../i18n/config';
 import { loadLocaleData } from '../i18n/loader';
@@ -13,7 +14,7 @@ interface Props {
 
 const { locale } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const { ui, eventsText, translatedCount, totalCount, isTranslated } = loadLocaleData(locale);
+const { ui, sections, eventsText, translatedCount, totalCount, isTranslated } = loadLocaleData(locale);
 ---
 <BaseLayout locale={locale} title={ui.siteTitle} ui={ui}>
   <AtlasShell
@@ -21,6 +22,7 @@ const { ui, eventsText, translatedCount, totalCount, isTranslated } = loadLocale
     locale={locale}
     base={base}
     ui={ui}
+    sections={sections}
     isTranslated={isTranslated}
     events={events as AtlasEvent[]}
     eventsText={eventsText}

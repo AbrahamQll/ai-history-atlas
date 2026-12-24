@@ -27,5 +27,307 @@
   "fallbackBadge": "EN Source",
   "translationNotice": "This edition is currently partially translated and displays verified English source entries where translations are pending.",
   "footerLine": "An open, primary-source interactive monograph on the global origins of intelligent machines.",
-  "footerStats": "Milestones · 7 Lineages · 10 Labs · 5 Themes · 14 Languages"
+  "footerStats": "Milestones · 7 Lineages · 10 Labs · 5 Themes · 14 Languages",
+  "quickThemeToggleAria": "Toggle dark or light theme",
+  "quickThemeToggleTitle": "Toggle Observatory (dark) / Archival Folio (light)",
+  "themesMenuHeading": "5 Editorial Themes",
+  "themes": {
+    "obsidian": {
+      "name": "Observatory",
+      "tagline": "Deep graphite night, burnished brass & celadon teal"
+    },
+    "parchment": {
+      "name": "Archival Folio",
+      "tagline": "Warm cotton rag paper, vermilion rubric & Prussian blue"
+    },
+    "swiss": {
+      "name": "Bauhaus Grid",
+      "tagline": "Gallery white, stark hairline rules & signal red"
+    },
+    "botanical": {
+      "name": "Herbarium",
+      "tagline": "Sage linen paper, antique ochre & library pine"
+    },
+    "porcelain": {
+      "name": "Indigo Print",
+      "tagline": "Rice-paper alabaster, cobalt ink & cinnabar seal"
+    }
+  },
+  "stats": {
+    "milestones": "Milestones",
+    "archivalImages": "Archival Images",
+    "lineages": "Lineages",
+    "interactiveLabs": "Interactive Labs",
+    "themes": "Themes"
+  },
+  "progress": {
+    "explored": "Explored",
+    "surpriseMe": "Surprise Me (R)",
+    "surpriseShortcut": "Shortcut: press R"
+  },
+  "exhibition": {
+    "thesisEyebrow": "Exhibition Thesis · Four Historical Layers",
+    "layerPrefix": "Layer",
+    "exploreByThread": "Explore by Thread",
+    "sevenLineagesHeading": "Seven Converging Intellectual Lineages",
+    "traceOnWorldMap": "Trace on World Map",
+    "handsOnStudio": "Hands-On Studio",
+    "openTenLabs": "Open 10 Interactive Labs",
+    "labsPreviewList": "Turing Machine, Backprop XOR, CNN, Bayes, Attention",
+    "walkThroughTime": "Walk Through Time",
+    "cataloguedEntries": "catalogued entries"
+  },
+  "historicalLayers": {
+    "myth": {
+      "roman": "I",
+      "title": "Myth & Imagined Agency",
+      "period": "c. 8th–4th c. BCE",
+      "thesis": "Humanity imagined manufactured beings endowed with mind (noos), modular functional organs, and self-acting labor millennia before electronics."
+    },
+    "formal": {
+      "roman": "II",
+      "title": "Formal Systems & Rules",
+      "period": "c. 6th c. BCE – 1308 CE",
+      "thesis": "Language, logic, calculation, and combinatorics were abstracted into explicit, repeatable rules decoupled from human intuition."
+    },
+    "compute": {
+      "roman": "III",
+      "title": "Computation, Probability & Neurons",
+      "period": "1637 – 1950 CE",
+      "thesis": "Programmable machines, Boolean relays, universal computability, binary logical neurons, entropy, and Bayesian inference united into modern theory."
+    },
+    "discipline": {
+      "roman": "IV",
+      "title": "Named Scientific Discipline",
+      "period": "Aug 31, 1955 / Summer 1956",
+      "thesis": "McCarthy, Minsky, Rochester, and Shannon coined “artificial intelligence” and launched a coordinated research agenda that survives to 2026."
+    }
+  },
+  "lineages": {
+    "formal-logic": {
+      "label": "Formal Logic",
+      "desc": "Rules, syllogisms, predicate calculus & proof"
+    },
+    "linguistics": {
+      "label": "Linguistics",
+      "desc": "Generative grammar, semantics & language tests"
+    },
+    "automata": {
+      "label": "Automata",
+      "desc": "Mechanical bodies, robotics & self-acting tools"
+    },
+    "control": {
+      "label": "Control / RL",
+      "desc": "Feedback loops, cybernetics & reward optimization"
+    },
+    "computation": {
+      "label": "Computation",
+      "desc": "Algorithms, engines, relays & universality"
+    },
+    "info-theory": {
+      "label": "Info & Probability",
+      "desc": "Bayes, entropy, data & uncertainty modeling"
+    },
+    "neural": {
+      "label": "Neural Nets",
+      "desc": "Threshold neurons, backprop & deep learning"
+    }
+  },
+  "eras": {
+    "all": {
+      "label": "All Eras",
+      "range": "800 BCE–2026"
+    },
+    "antiquity": {
+      "label": "Antiquity",
+      "range": "c. 800 BCE–200 CE"
+    },
+    "medieval": {
+      "label": "Medieval",
+      "range": "500–1308 CE"
+    },
+    "early-modern": {
+      "label": "Early Modern & 19th c.",
+      "range": "1637–1879"
+    },
+    "foundations": {
+      "label": "Formal Foundations",
+      "range": "1931–1950"
+    },
+    "classical": {
+      "label": "Classical & Winters",
+      "range": "1951–1989"
+    },
+    "statistical": {
+      "label": "Statistical ML",
+      "range": "1997–2009"
+    },
+    "modern": {
+      "label": "Deep Learning & Frontier",
+      "range": "2012–2026"
+    }
+  },
+  "timeline": {
+    "loadingMap": "Loading Cartographic Atlas...",
+    "ribbonEyebrow": "Chronological Ribbon · Horizontal Scroll",
+    "everyMilestone": "Every Milestone",
+    "spanLabel": "750 BCE → 2026 CE"
+  },
+  "catalogue": {
+    "primaryQuotes": "Primary Quotes",
+    "equations": "Equations",
+    "readAll": "Read: All",
+    "unreadOnly": "Unread Only",
+    "exploredOnly": "Explored Only",
+    "reset": "Reset",
+    "grid": "Grid",
+    "list": "List",
+    "showing": "Showing",
+    "albumBadge": "Album",
+    "entryNoPrefix": "NO."
+  },
+  "command": {
+    "dialogLabel": "Quick search",
+    "placeholder": "Jump to any thinker, year, treatise, or DOI...",
+    "noMatches": "No matching milestones."
+  },
+  "dossier": {
+    "keyFormula": "Key Mathematical Formulation",
+    "citationPrefix": "Citation:",
+    "companionLabPrefix": "Hands-On Companion Lab:",
+    "additionalLinks": "Additional Primary & Archival Links",
+    "copyCitation": "Copy Citation",
+    "citationCopied": "✓ Citation Copied",
+    "copyBibtex": "Copy BibTeX",
+    "bibtexCopied": "✓ BibTeX Copied",
+    "copyShareLink": "Copy Share Link",
+    "linkCopied": "✓ Link Copied",
+    "loadingLabs": "Loading Interactive Labs..."
+  },
+  "eventToLab": {
+    "ramon-llull-1308": "Spin Llull Volvelle (Plate I)",
+    "aristotle-prior-analytics": "Try Syllogism Checker (Plate III)",
+    "boole-1854": "Try Boolean Relay Gates (Plate III)",
+    "shannon-1937": "Try Switching Circuit Lab (Plate III)",
+    "turing-1936": "Run Turing Machine Simulator (Plate IV)",
+    "church-1936": "Explore Computability in Turing Lab (Plate IV)",
+    "mcculloch-pitts-1943": "Compare 1943 vs. 1958 Neuron (Plate II)",
+    "rosenblatt-1958": "Train 1958 Perceptron (Plate II)",
+    "minsky-papert-1969": "Solve XOR with 2-Layer Backprop (Plate VI)",
+    "backprop-1986": "Train Live Backprop MLP (Plate VI)",
+    "lecun-cnn-1989": "Explore 2D Convolution Lab (Plate VII)",
+    "alexnet-2012": "Explore CNN Feature Maps (Plate VII)",
+    "shannon-1948": "Measure Shannon Entropy (Plate VIII)",
+    "bayes-1763": "Run Bayes Belief Updater (Plate IX)",
+    "gpt3-2020": "Try Softmax Temperature Sampler (Plate IX)",
+    "transformer-2017": "Inspect Self-Attention Weights (Plate X)"
+  },
+  "worldMap": {
+    "eyebrow": "Cartography of Ideas · Clustered Markers",
+    "headingPrefix": "Global Diffusion",
+    "ofConnector": "of",
+    "milestonesSuffix": "milestones",
+    "playHistory": "Play History",
+    "pause": "Pause",
+    "allLineages": "All Lineages",
+    "arcsLabel": "Arcs:",
+    "arcModes": {
+      "lineage": "Lineage",
+      "chronological": "Chronological",
+      "none": "None"
+    },
+    "colocatedLabel": "Co-located Milestones",
+    "uniqueLocations": "unique locations",
+    "caption": "Numbered markers group co-located hubs (e.g., MIT, Princeton, San Francisco). Click any marker to inspect its dossier.",
+    "scrubberAria": "Filter milestones up to year",
+    "svgAria": "World map showing AI history milestones",
+    "clickToChoose": "click to choose"
+  },
+  "media": {
+    "kinds": {
+      "portrait": "Portrait",
+      "manuscript": "Manuscript",
+      "machine": "Machine",
+      "diagram": "Diagram",
+      "software": "Software",
+      "event": "Historical Site",
+      "book": "Publication",
+      "artifact": "Artifact"
+    },
+    "zoom": "⤢ Zoom",
+    "zoomAria": "Inspect image fullscreen",
+    "prevAria": "Previous image",
+    "nextAria": "Next image",
+    "source": "Source ↗",
+    "closeEsc": "Close (ESC)",
+    "prevShort": "‹ Prev",
+    "nextShort": "Next ›",
+    "commons": "Commons ↗"
+  },
+  "yearFormat": {
+    "bce": "BCE",
+    "ce": "CE",
+    "bcCompact": "BC"
+  },
+  "regions": {
+    "Ionia / Greece": "Ionia / Greece",
+    "Gandhāra (South Asia)": "Gandhāra (South Asia)",
+    "China": "China",
+    "Athens, Greece": "Athens, Greece",
+    "Aegean / Greece": "Aegean / Greece",
+    "Alexandria, Egypt": "Alexandria, Egypt",
+    "India": "India",
+    "Mesopotamia": "Mesopotamia",
+    "Baghdad (Bayt al-Ḥikma circle)": "Baghdad (Bayt al-Ḥikma circle)",
+    "Baghdad": "Baghdad",
+    "Diyarbakır (Artuqid)": "Diyarbakır (Artuqid)",
+    "Mallorca, Catalonia": "Mallorca, Catalonia",
+    "Leiden / Paris": "Leiden / Paris",
+    "Rouen / Paris, France": "Rouen / Paris, France",
+    "London / Paris": "London / Paris",
+    "Leipzig / Hanover": "Leipzig / Hanover",
+    "Vienna / Hanover": "Vienna / Hanover",
+    "London, UK": "London, UK",
+    "Lyon, France": "Lyon, France",
+    "Cork, Ireland": "Cork, Ireland",
+    "Jena, Germany": "Jena, Germany",
+    "Vienna, Austria": "Vienna, Austria",
+    "Princeton, NJ, USA": "Princeton, NJ, USA",
+    "Cambridge, UK": "Cambridge, UK",
+    "MIT, Cambridge, MA": "MIT, Cambridge, MA",
+    "Chicago, IL, USA": "Chicago, IL, USA",
+    "Bell Labs, NJ, USA": "Bell Labs, NJ, USA",
+    "Montreal, Canada": "Montreal, Canada",
+    "Manchester, UK": "Manchester, UK",
+    "Hanover, NH, USA": "Hanover, NH, USA",
+    "Pittsburgh / Santa Monica": "Pittsburgh / Santa Monica",
+    "Ithaca / Buffalo, NY": "Ithaca / Buffalo, NY",
+    "Poughkeepsie, NY (IBM)": "Poughkeepsie, NY (IBM)",
+    "Stanford, CA, USA": "Stanford, CA, USA",
+    "Menlo Park, CA (SRI)": "Menlo Park, CA (SRI)",
+    "Berkeley, CA, USA": "Berkeley, CA, USA",
+    "Maynard, MA (DEC)": "Maynard, MA (DEC)",
+    "Pasadena, CA (Caltech)": "Pasadena, CA (Caltech)",
+    "San Diego / Toronto": "San Diego / Toronto",
+    "Bell Labs, Holmdel, NJ": "Bell Labs, Holmdel, NJ",
+    "New York, NY (IBM)": "New York, NY (IBM)",
+    "Munich, Germany": "Munich, Germany",
+    "Princeton / Stanford": "Princeton / Stanford",
+    "Toronto, Canada": "Toronto, Canada",
+    "Mountain View, CA": "Mountain View, CA",
+    "London, UK (DeepMind)": "London, UK (DeepMind)",
+    "San Francisco / Mountain View": "San Francisco / Mountain View",
+    "San Francisco, CA": "San Francisco, CA",
+    "Stockholm, Sweden": "Stockholm, Sweden",
+    "Hangzhou, China": "Hangzhou, China",
+    "New York, NY (UN)": "New York, NY (UN)",
+    "Stanford, CA (Global)": "Stanford, CA (Global)",
+    "Palo Alto, CA / London, UK": "Palo Alto, CA / London, UK",
+    "Geneva, Switzerland (UN)": "Geneva, Switzerland (UN)",
+    "Brussels, Belgium (EU)": "Brussels, Belgium (EU)",
+    "San Francisco / Cambridge, UK": "San Francisco / Cambridge, UK",
+    "San Francisco, CA / Cambridge, MA": "San Francisco, CA / Cambridge, MA",
+    "Washington, D.C. (Global)": "Washington, D.C. (Global)",
+    "Global (U.S. · China · EU)": "Global (U.S. · China · EU)"
+  }
 }

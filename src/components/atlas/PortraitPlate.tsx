@@ -1,4 +1,4 @@
-import { LINEAGE_COLOR, formatYear } from './constants';
+import { LINEAGE_COLOR, formatYear, type YearFormatLabels } from './constants';
 
 interface Props {
   initials: string;
@@ -8,6 +8,7 @@ interface Props {
   size?: 'sm' | 'md' | 'lg';
   imageUrl?: string;
   albumCount?: number;
+  yearFormat?: YearFormatLabels;
 }
 
 export default function PortraitPlate({
@@ -18,6 +19,7 @@ export default function PortraitPlate({
   size = 'md',
   imageUrl,
   albumCount,
+  yearFormat,
 }: Props) {
   const color = LINEAGE_COLOR[lineage] || 'var(--accent)';
   const dims =
@@ -95,7 +97,7 @@ export default function PortraitPlate({
           className="citation-ltr font-mono-archival mt-1 text-[8px] font-medium uppercase tracking-[0.06em]"
           style={{ color: 'var(--ink-muted)' }}
         >
-          {formatYear(yearStart, true)}
+          {formatYear(yearStart, true, yearFormat)}
         </span>
       )}
     </div>

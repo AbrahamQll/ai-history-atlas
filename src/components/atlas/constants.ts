@@ -1,3 +1,5 @@
+import type { UIStrings, SectionStrings } from '../../i18n/loader';
+
 export interface AtlasEvent {
   id: string;
   yearStart: number;
@@ -25,37 +27,8 @@ export interface EventTextItem {
   isFallback?: boolean;
 }
 
-export interface AtlasUI {
-  siteTitle: string;
-  brandEyebrow: string;
-  brandTitle: string;
-  heroBadge: string;
-  heroTitle: string;
-  heroSubtitle: string;
-  tabOverview: string;
-  tabEssay: string;
-  tabAtlas: string;
-  tabCatalogue: string;
-  tabLabs: string;
-  tabSources: string;
-  searchPlaceholder: string;
-  quickSearch: string;
-  themeLabel: string;
-  languageLabel: string;
-  allEras: string;
-  allLineages: string;
-  whyItMatters: string;
-  misconceptionCheck: string;
-  primarySource: string;
-  closeLabel: string;
-  prevLabel: string;
-  nextLabel: string;
-  localizedSuffix: string;
-  fallbackBadge: string;
-  translationNotice: string;
-  footerLine: string;
-  footerStats: string;
-}
+export type AtlasUI = UIStrings;
+export type AtlasSections = SectionStrings;
 
 export const LINEAGES = [
   { id: 'formal-logic', label: 'Formal Logic', color: '#9a2a2a', desc: 'Rules, syllogisms, predicate calculus & proof' },
@@ -66,6 +39,8 @@ export const LINEAGES = [
   { id: 'info-theory', label: 'Info & Probability', color: '#8a5a00', desc: 'Bayes, entropy, data & uncertainty modeling' },
   { id: 'neural', label: 'Neural Nets', color: '#4a5d23', desc: 'Threshold neurons, backprop & deep learning' },
 ] as const;
+
+export type LineageId = (typeof LINEAGES)[number]['id'];
 
 export const LINEAGE_COLOR: Record<string, string> = Object.fromEntries(
   LINEAGES.map((l) => [l.id, l.color])
@@ -82,9 +57,25 @@ export const ERAS = [
   { id: 'modern', label: 'Deep Learning & Frontier', range: '2012–2026' },
 ] as const;
 
-export function formatYear(year: number, compact = false): string {
+export type EraId = (typeof ERAS)[number]['id'];
+
+export interface YearFormatLabels {
+  bce: string;
+  ce: string;
+  bcCompact: string;
+}
+
+export function formatYear(year: number, compact = false, labels?: YearFormatLabels): string {
+  const bce = labels?.bce ?? 'BCE';
+  const ce = labels?.ce ?? 'CE';
+  const bcCompact = labels?.bcCompact ?? 'BC';
   if (year < 0) {
-    return compact ? `${Math.abs(year)}BC` : `${Math.abs(year)} BCE`;
+    return compact ? `${Math.abs(year)}${bcCompact}` : `${Math.abs(year)} ${bce}`;
   }
-  return compact ? `${year}` : `${year} CE`;
+  return compact ? `${year}` : `${year} ${ce}`;
+}
+
+export function localizeRegion(region: string, regionsMap?: Record<string, string>): string {
+  if (!regionsMap) return region;
+  return regionsMap[region] ?? region;
 }

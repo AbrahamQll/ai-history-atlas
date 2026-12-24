@@ -27,5 +27,307 @@
   "fallbackBadge": "EN-bron",
   "translationNotice": "Deze editie is momenteel gedeeltelijk vertaald en toont geverifieerde Engelstalige bronlemma's waar vertalingen nog in voorbereiding zijn.",
   "footerLine": "Een open, op primaire bronnen gebaseerde interactieve monografie over de mondiale oorsprong van intelligente machines.",
-  "footerStats": "Mijlpalen · 7 tradities · 10 labs · 5 thema's · 14 talen"
+  "footerStats": "Mijlpalen · 7 tradities · 10 labs · 5 thema's · 14 talen",
+  "quickThemeToggleAria": "Schakel tussen donker en licht thema",
+  "quickThemeToggleTitle": "Schakel tussen Observatorium (donker) / Archieffolio (licht)",
+  "themesMenuHeading": "5 redactionele thema's",
+  "themes": {
+    "obsidian": {
+      "name": "Observatorium",
+      "tagline": "Diepe grafietnacht, gepolijst messing en celadongroen"
+    },
+    "parchment": {
+      "name": "Archieffolio",
+      "tagline": "Warm lompenpapier, vermiljoenrubriek en Pruisisch blauw"
+    },
+    "swiss": {
+      "name": "Bauhaus-raster",
+      "tagline": "Galeriewit, strakke haarlijnen en signaalrood"
+    },
+    "botanical": {
+      "name": "Herbarium",
+      "tagline": "Saliekleurig linnenpapier, antiek oker en bibliotheekden"
+    },
+    "porcelain": {
+      "name": "Indigodruk",
+      "tagline": "Rijstpapieralbast, kobaltinkt en cinnaberzegel"
+    }
+  },
+  "stats": {
+    "milestones": "Mijlpalen",
+    "archivalImages": "Archiefbeelden",
+    "lineages": "Tradities",
+    "interactiveLabs": "Interactieve labs",
+    "themes": "Thema's"
+  },
+  "progress": {
+    "explored": "Verkend",
+    "surpriseMe": "Verras mij (R)",
+    "surpriseShortcut": "Sneltoets: druk op R"
+  },
+  "exhibition": {
+    "thesisEyebrow": "Tentoonstellingsthese · Vier historische lagen",
+    "layerPrefix": "Laag",
+    "exploreByThread": "Verken per lijn",
+    "sevenLineagesHeading": "Zeven convergerende intellectuele tradities",
+    "traceOnWorldMap": "Volg op de wereldkaart",
+    "handsOnStudio": "Praktijkstudio",
+    "openTenLabs": "Open 10 interactieve labs",
+    "labsPreviewList": "Turingmachine, Backprop-XOR, CNN, Bayes, Self-Attention",
+    "walkThroughTime": "Wandel door de tijd",
+    "cataloguedEntries": "gecatalogiseerde lemma's"
+  },
+  "historicalLayers": {
+    "myth": {
+      "roman": "I",
+      "title": "Mythe & Verbeelde handelingsbekwaamheid",
+      "period": "ca. 8e–4e eeuw v.Chr.",
+      "thesis": "De mensheid verbeeldde vervaardigde wezens met geest (noos), modulaire functionele organen en zelfwerkende arbeid millennia vóór de elektronica."
+    },
+    "formal": {
+      "roman": "II",
+      "title": "Formele systemen & Regels",
+      "period": "ca. 6e eeuw v.Chr. – 1308 n.Chr.",
+      "thesis": "Taal, logica, rekenen en combinatoriek werden geabstraheerd tot expliciete, herhaalbare regels los van menselijke intuïtie."
+    },
+    "compute": {
+      "roman": "III",
+      "title": "Berekening, Kansrekening & Neuronen",
+      "period": "1637 – 1950 n.Chr.",
+      "thesis": "Programmeerbare machines, booleaanse relais, universele berekenbaarheid, binaire logische neuronen, entropie en bayesiaanse inferentie smolten samen tot moderne theorie."
+    },
+    "discipline": {
+      "roman": "IV",
+      "title": "Benoemde wetenschappelijke discipline",
+      "period": "31 aug. 1955 / Zomer 1956",
+      "thesis": "McCarthy, Minsky, Rochester en Shannon muntten de term “artificial intelligence” en lanceerden een gecoördineerde onderzoeksagenda die tot 2026 voortduurt."
+    }
+  },
+  "lineages": {
+    "formal-logic": {
+      "label": "Formele logica",
+      "desc": "Regels, syllogismen, predicatenlogica & bewijsvoering"
+    },
+    "linguistics": {
+      "label": "Taalkunde",
+      "desc": "Generatieve grammatica, semantiek & taaltests"
+    },
+    "automata": {
+      "label": "Automaten",
+      "desc": "Mechanische lichamen, robotica & zelfwerkende werktuigen"
+    },
+    "control": {
+      "label": "Regeltechniek / RL",
+      "desc": "Terugkoppeling, cybernetica & beloningsoptimalisatie"
+    },
+    "computation": {
+      "label": "Berekening",
+      "desc": "Algoritmen, rekenmachines, relais & universaliteit"
+    },
+    "info-theory": {
+      "label": "Info & Kansrekening",
+      "desc": "Bayes, entropie, data & onzekerheidsmodellering"
+    },
+    "neural": {
+      "label": "Neurale netwerken",
+      "desc": "Drempelneuronen, backpropagation & deep learning"
+    }
+  },
+  "eras": {
+    "all": {
+      "label": "Alle tijdperken",
+      "range": "800 v.Chr.–2026"
+    },
+    "antiquity": {
+      "label": "Oudheid",
+      "range": "ca. 800 v.Chr.–200 n.Chr."
+    },
+    "medieval": {
+      "label": "Middeleeuwen",
+      "range": "500–1308 n.Chr."
+    },
+    "early-modern": {
+      "label": "Vroegmodern & 19e eeuw",
+      "range": "1637–1879"
+    },
+    "foundations": {
+      "label": "Formele grondslagen",
+      "range": "1931–1950"
+    },
+    "classical": {
+      "label": "Klassiek & AI-winters",
+      "range": "1951–1989"
+    },
+    "statistical": {
+      "label": "Statistische ML",
+      "range": "1997–2009"
+    },
+    "modern": {
+      "label": "Deep learning & Grensverleggend",
+      "range": "2012–2026"
+    }
+  },
+  "timeline": {
+    "loadingMap": "Cartografische atlas laden...",
+    "ribbonEyebrow": "Chronologisch lint · Horizontaal scrollen",
+    "everyMilestone": "Elke mijlpaal",
+    "spanLabel": "750 v.Chr. → 2026 n.Chr."
+  },
+  "catalogue": {
+    "primaryQuotes": "Primaire citaten",
+    "equations": "Vergelijkingen",
+    "readAll": "Gelezen: Alle",
+    "unreadOnly": "Alleen ongelezen",
+    "exploredOnly": "Alleen verkend",
+    "reset": "Herstel",
+    "grid": "Raster",
+    "list": "Lijst",
+    "showing": "Weergegeven",
+    "albumBadge": "Album",
+    "entryNoPrefix": "NR."
+  },
+  "command": {
+    "dialogLabel": "Snel zoeken",
+    "placeholder": "Spring naar een denker, jaartal, traktaat of DOI...",
+    "noMatches": "Geen overeenkomende mijlpalen."
+  },
+  "dossier": {
+    "keyFormula": "Kernachtige wiskundige formulering",
+    "citationPrefix": "Bronvermelding:",
+    "companionLabPrefix": "Bijbehorend praktijk-lab:",
+    "additionalLinks": "Aanvullende primaire & archieflinks",
+    "copyCitation": "Kopieer citatie",
+    "citationCopied": "✓ Citatie gekopieerd",
+    "copyBibtex": "Kopieer BibTeX",
+    "bibtexCopied": "✓ BibTeX gekopieerd",
+    "copyShareLink": "Kopieer deellink",
+    "linkCopied": "✓ Link gekopieerd",
+    "loadingLabs": "Interactieve labs laden..."
+  },
+  "eventToLab": {
+    "ramon-llull-1308": "Draai Llulls volvelle (Plaat I)",
+    "aristotle-prior-analytics": "Probeer de syllogismecontrole (Plaat III)",
+    "boole-1854": "Probeer booleaanse relaispoorten (Plaat III)",
+    "shannon-1937": "Probeer het schakelcircuitlab (Plaat III)",
+    "turing-1936": "Start de Turingmachinesimulator (Plaat IV)",
+    "church-1936": "Verken berekenbaarheid in het Turinglab (Plaat IV)",
+    "mcculloch-pitts-1943": "Vergelijk het neuron van 1943 vs. 1958 (Plaat II)",
+    "rosenblatt-1958": "Train het perceptron van 1958 (Plaat II)",
+    "minsky-papert-1969": "Los XOR op met 2-laags backprop (Plaat VI)",
+    "backprop-1986": "Train live een backprop-MLP (Plaat VI)",
+    "lecun-cnn-1989": "Verken het 2D-convolutielab (Plaat VII)",
+    "alexnet-2012": "Verken CNN-kenmerkkaarten (Plaat VII)",
+    "shannon-1948": "Meet Shannon-entropie (Plaat VIII)",
+    "bayes-1763": "Gebruik de bayesiaanse bijwerker (Plaat IX)",
+    "gpt3-2020": "Probeer de Softmax-temperatuursampler (Plaat IX)",
+    "transformer-2017": "Inspecteer self-attentiongewichten (Plaat X)"
+  },
+  "worldMap": {
+    "eyebrow": "Cartografie van ideeën · Geclusterde markeringen",
+    "headingPrefix": "Mondiale verspreiding",
+    "ofConnector": "van",
+    "milestonesSuffix": "mijlpalen",
+    "playHistory": "Speel geschiedenis af",
+    "pause": "Pauzeer",
+    "allLineages": "Alle tradities",
+    "arcsLabel": "Bogen:",
+    "arcModes": {
+      "lineage": "Traditie",
+      "chronological": "Chronologisch",
+      "none": "Geen"
+    },
+    "colocatedLabel": "Gedeelde locaties",
+    "uniqueLocations": "unieke locaties",
+    "caption": "Genummerde markeringen groeperen gedeelde centra (zoals MIT, Princeton en San Francisco). Klik op een markering om het dossier te bekijken.",
+    "scrubberAria": "Filter mijlpalen tot en met jaar",
+    "svgAria": "Wereldkaart met mijlpalen uit de geschiedenis van AI",
+    "clickToChoose": "klik om te kiezen"
+  },
+  "media": {
+    "kinds": {
+      "portrait": "Portret",
+      "manuscript": "Handschrift",
+      "machine": "Machine",
+      "diagram": "Diagram",
+      "software": "Software",
+      "event": "Historische locatie",
+      "book": "Publicatie",
+      "artifact": "Artefact"
+    },
+    "zoom": "⤢ Zoom",
+    "zoomAria": "Inspecteer afbeelding op volledig scherm",
+    "prevAria": "Vorige afbeelding",
+    "nextAria": "Volgende afbeelding",
+    "source": "Bron ↗",
+    "closeEsc": "Sluiten (ESC)",
+    "prevShort": "‹ Vorige",
+    "nextShort": "Volgende ›",
+    "commons": "Commons ↗"
+  },
+  "yearFormat": {
+    "bce": "v.Chr.",
+    "ce": "n.Chr.",
+    "bcCompact": "v.C."
+  },
+  "regions": {
+    "Ionia / Greece": "Ionië / Griekenland",
+    "Gandhāra (South Asia)": "Gandhāra (Zuid-Azië)",
+    "China": "China",
+    "Athens, Greece": "Athene, Griekenland",
+    "Aegean / Greece": "Egeïsche Zee / Griekenland",
+    "Alexandria, Egypt": "Alexandrië, Egypte",
+    "India": "India",
+    "Mesopotamia": "Mesopotamië",
+    "Baghdad (Bayt al-Ḥikma circle)": "Bagdad (kring rond Bayt al-Ḥikma)",
+    "Baghdad": "Bagdad",
+    "Diyarbakır (Artuqid)": "Diyarbakır (Artuqiden)",
+    "Mallorca, Catalonia": "Mallorca, Catalonië",
+    "Leiden / Paris": "Leiden / Parijs",
+    "Rouen / Paris, France": "Rouen / Parijs, Frankrijk",
+    "London / Paris": "Londen / Parijs",
+    "Leipzig / Hanover": "Leipzig / Hannover",
+    "Vienna / Hanover": "Wenen / Hannover",
+    "London, UK": "Londen, VK",
+    "Lyon, France": "Lyon, Frankrijk",
+    "Cork, Ireland": "Cork, Ierland",
+    "Jena, Germany": "Jena, Duitsland",
+    "Vienna, Austria": "Wenen, Oostenrijk",
+    "Princeton, NJ, USA": "Princeton, NJ, VS",
+    "Cambridge, UK": "Cambridge, VK",
+    "MIT, Cambridge, MA": "MIT, Cambridge, MA",
+    "Chicago, IL, USA": "Chicago, IL, VS",
+    "Bell Labs, NJ, USA": "Bell Labs, NJ, VS",
+    "Montreal, Canada": "Montreal, Canada",
+    "Manchester, UK": "Manchester, VK",
+    "Hanover, NH, USA": "Hanover, NH, VS",
+    "Pittsburgh / Santa Monica": "Pittsburgh / Santa Monica",
+    "Ithaca / Buffalo, NY": "Ithaca / Buffalo, NY",
+    "Poughkeepsie, NY (IBM)": "Poughkeepsie, NY (IBM)",
+    "Stanford, CA, USA": "Stanford, CA, VS",
+    "Menlo Park, CA (SRI)": "Menlo Park, CA (SRI)",
+    "Berkeley, CA, USA": "Berkeley, CA, VS",
+    "Maynard, MA (DEC)": "Maynard, MA (DEC)",
+    "Pasadena, CA (Caltech)": "Pasadena, CA (Caltech)",
+    "San Diego / Toronto": "San Diego / Toronto",
+    "Bell Labs, Holmdel, NJ": "Bell Labs, Holmdel, NJ",
+    "New York, NY (IBM)": "New York, NY (IBM)",
+    "Munich, Germany": "München, Duitsland",
+    "Princeton / Stanford": "Princeton / Stanford",
+    "Toronto, Canada": "Toronto, Canada",
+    "Mountain View, CA": "Mountain View, CA",
+    "London, UK (DeepMind)": "Londen, VK (DeepMind)",
+    "San Francisco / Mountain View": "San Francisco / Mountain View",
+    "San Francisco, CA": "San Francisco, CA",
+    "Stockholm, Sweden": "Stockholm, Zweden",
+    "Hangzhou, China": "Hangzhou, China",
+    "New York, NY (UN)": "New York, NY (VN)",
+    "Stanford, CA (Global)": "Stanford, CA (Mondiaal)",
+    "Palo Alto, CA / London, UK": "Palo Alto, CA / Londen, VK",
+    "Geneva, Switzerland (UN)": "Genève, Zwitserland (VN)",
+    "Brussels, Belgium (EU)": "Brussel, België (EU)",
+    "San Francisco / Cambridge, UK": "San Francisco / Cambridge, VK",
+    "San Francisco, CA / Cambridge, MA": "San Francisco, CA / Cambridge, MA",
+    "Washington, D.C. (Global)": "Washington, D.C. (Mondiaal)",
+    "Global (U.S. · China · EU)": "Mondiaal (VS · China · EU)"
+  }
 }

@@ -26,12 +26,13 @@ The atlas supports 14 locale routes with automatic English fallback and explicit
 
 | Locale | Status |
 | :--- | :--- |
-| `en` (English) | Complete source edition (`76/76` entries + UI) |
-| `fa` (Persian / فارسی) | Complete (`76/76` entries + UI, RTL) |
-| `ar` (Arabic / العربية) | Complete (`76/76` entries + UI, RTL) |
-| `de` (German / Deutsch) | Complete (`76/76` entries + UI) |
-| `nl` (Dutch / Nederlands) | Complete (`76/76` entries + UI) |
-| `fi`, `fr`, `hi`, `ja`, `ko`, `ru`, `tr`, `ur`, `zh` | Route & typography scaffolding ready; currently falls back to EN source |
+| `en` (English) | Complete source edition (`76/76` entries + full UI, monograph, labs & errata) |
+| `fa` (Persian / فارسی) | Complete (`76/76` entries + full UI, monograph, labs & errata, RTL) |
+| `ar` (Arabic / العربية) | Complete (`76/76` entries + full UI, monograph, labs & errata, RTL) |
+| `de` (German / Deutsch) | Complete (`76/76` entries + full UI, monograph, labs & errata) |
+| `fr` (French / Français) | Complete (`76/76` entries + full UI, monograph, labs & errata) |
+| `nl` (Dutch / Nederlands) | Complete (`76/76` entries + full UI, monograph, labs & errata) |
+| `fi`, `hi`, `ja`, `ko`, `ru`, `tr`, `ur`, `zh` | Route & typography scaffolding ready; currently falls back to EN source |
 
 ## Research Methodology & Documents
 

@@ -27,5 +27,307 @@
   "fallbackBadge": "EN-Quelle",
   "translationNotice": "Diese Ausgabe ist derzeit teilweise übersetzt und zeigt verifizierte englische Quelleneinträge an, wo Übersetzungen noch ausstehen.",
   "footerLine": "Eine offene, quellengestützte interaktive Monografie über die globalen Ursprünge intelligenter Maschinen.",
-  "footerStats": "Meilensteine · 7 Entwicklungslinien · 10 Labore · 5 Themen · 14 Sprachen"
+  "footerStats": "Meilensteine · 7 Entwicklungslinien · 10 Labore · 5 Themen · 14 Sprachen",
+  "quickThemeToggleAria": "Dunkles oder helles Thema umschalten",
+  "quickThemeToggleTitle": "Observatorium (dunkel) / Archiv-Folio (hell) umschalten",
+  "themesMenuHeading": "5 editorische Themen",
+  "themes": {
+    "obsidian": {
+      "name": "Observatorium",
+      "tagline": "Tiefe Graphitnacht, poliertes Messing & Seladon-Türkis"
+    },
+    "parchment": {
+      "name": "Archiv-Folio",
+      "tagline": "Warmes Büttenpapier, Zinnoberrubrik & Preußischblau"
+    },
+    "swiss": {
+      "name": "Bauhaus-Raster",
+      "tagline": "Galerieweiß, präzise Haarlinien & Signalrot"
+    },
+    "botanical": {
+      "name": "Herbarium",
+      "tagline": "Salbeileinenpapier, Antikocker & Bibliothekskiefer"
+    },
+    "porcelain": {
+      "name": "Indigodruck",
+      "tagline": "Reispapier-Alabaster, Kobalttinte & Zinnober-Siegel"
+    }
+  },
+  "stats": {
+    "milestones": "Meilensteine",
+    "archivalImages": "Archivbilder",
+    "lineages": "Entwicklungslinien",
+    "interactiveLabs": "Interaktive Labore",
+    "themes": "Themen"
+  },
+  "progress": {
+    "explored": "Erkundet",
+    "surpriseMe": "Überrasch mich (R)",
+    "surpriseShortcut": "Tastenkürzel: R drücken"
+  },
+  "exhibition": {
+    "thesisEyebrow": "Ausstellungsthese · Vier historische Schichten",
+    "layerPrefix": "Schicht",
+    "exploreByThread": "Nach Themenstrang erkunden",
+    "sevenLineagesHeading": "Sieben konvergierende Ideengeschichten",
+    "traceOnWorldMap": "Auf der Weltkarte verfolgen",
+    "handsOnStudio": "Praxis-Studio",
+    "openTenLabs": "10 interaktive Labore öffnen",
+    "labsPreviewList": "Turingmaschine, Backprop-XOR, CNN, Bayes, Attention",
+    "walkThroughTime": "Zeitreise durch die Epochen",
+    "cataloguedEntries": "katalogisierte Einträge"
+  },
+  "historicalLayers": {
+    "myth": {
+      "roman": "I",
+      "title": "Mythos & erdachte Handlungsmacht",
+      "period": "ca. 8.–4. Jh. v. Chr.",
+      "thesis": "Die Menschheit ersann gefertigte Wesen mit Geist (noos), modularen Funktionsorganen und selbsttätiger Arbeit Jahrtausende vor der Elektronik."
+    },
+    "formal": {
+      "roman": "II",
+      "title": "Formale Systeme & Regeln",
+      "period": "ca. 6. Jh. v. Chr. – 1308 n. Chr.",
+      "thesis": "Sprache, Logik, Rechnen und Kombinatorik wurden in explizite, wiederholbare Regeln abstrahiert – unabhängig von menschlicher Intuition."
+    },
+    "compute": {
+      "roman": "III",
+      "title": "Berechnung, Wahrscheinlichkeit & Neuronen",
+      "period": "1637 – 1950 n. Chr.",
+      "thesis": "Programmierbare Maschinen, boolesche Relais, universelle Berechenbarkeit, binäre Logikneuronen, Entropie und bayessche Inferenz vereinten sich zur modernen Theorie."
+    },
+    "discipline": {
+      "roman": "IV",
+      "title": "Benannte Wissenschaftsdisziplin",
+      "period": "31. Aug. 1955 / Sommer 1956",
+      "thesis": "McCarthy, Minsky, Rochester und Shannon prägten den Begriff „Artificial Intelligence“ und begründeten eine koordinierte Forschungsagenda bis ins Jahr 2026."
+    }
+  },
+  "lineages": {
+    "formal-logic": {
+      "label": "Formale Logik",
+      "desc": "Regeln, Syllogismen, Prädikatenkalkül & Beweis"
+    },
+    "linguistics": {
+      "label": "Linguistik",
+      "desc": "Generative Grammatik, Semantik & Sprachtests"
+    },
+    "automata": {
+      "label": "Automaten",
+      "desc": "Mechanische Körper, Robotik & selbsttätige Werkzeuge"
+    },
+    "control": {
+      "label": "Regelung / RL",
+      "desc": "Rückkopplung, Kybernetik & Belohnungsoptimierung"
+    },
+    "computation": {
+      "label": "Berechnung",
+      "desc": "Algorithmen, Rechenmaschinen, Relais & Universalität"
+    },
+    "info-theory": {
+      "label": "Info & Wahrscheinlichkeit",
+      "desc": "Bayes, Entropie, Daten & Unsicherheitsmodellierung"
+    },
+    "neural": {
+      "label": "Neuronale Netze",
+      "desc": "Schwellenwertneuronen, Backprop & Deep Learning"
+    }
+  },
+  "eras": {
+    "all": {
+      "label": "Alle Epochen",
+      "range": "800 v. Chr.–2026"
+    },
+    "antiquity": {
+      "label": "Antike",
+      "range": "ca. 800 v. Chr.–200 n. Chr."
+    },
+    "medieval": {
+      "label": "Mittelalter",
+      "range": "500–1308 n. Chr."
+    },
+    "early-modern": {
+      "label": "Frühe Neuzeit & 19. Jh.",
+      "range": "1637–1879"
+    },
+    "foundations": {
+      "label": "Formale Grundlagen",
+      "range": "1931–1950"
+    },
+    "classical": {
+      "label": "Klassische KI & KI-Winter",
+      "range": "1951–1989"
+    },
+    "statistical": {
+      "label": "Statistisches ML",
+      "range": "1997–2009"
+    },
+    "modern": {
+      "label": "Deep Learning & Frontier-KI",
+      "range": "2012–2026"
+    }
+  },
+  "timeline": {
+    "loadingMap": "Kartografischer Atlas wird geladen...",
+    "ribbonEyebrow": "Chronologisches Band · Horizontal scrollen",
+    "everyMilestone": "Jeder Meilenstein",
+    "spanLabel": "750 v. Chr. → 2026 n. Chr."
+  },
+  "catalogue": {
+    "primaryQuotes": "Primärzitate",
+    "equations": "Gleichungen",
+    "readAll": "Lesestatus: Alle",
+    "unreadOnly": "Nur ungelesene",
+    "exploredOnly": "Nur erkundete",
+    "reset": "Zurücksetzen",
+    "grid": "Raster",
+    "list": "Liste",
+    "showing": "Angezeigt",
+    "albumBadge": "Album",
+    "entryNoPrefix": "NR."
+  },
+  "command": {
+    "dialogLabel": "Schnellsuche",
+    "placeholder": "Zu Denker, Jahr, Traktat oder DOI springen...",
+    "noMatches": "Keine passenden Meilensteine."
+  },
+  "dossier": {
+    "keyFormula": "Zentrale mathematische Formulierung",
+    "citationPrefix": "Zitation:",
+    "companionLabPrefix": "Interaktives Begleitlabor:",
+    "additionalLinks": "Weitere Primär- & Archivlinks",
+    "copyCitation": "Zitation kopieren",
+    "citationCopied": "✓ Zitation kopiert",
+    "copyBibtex": "BibTeX kopieren",
+    "bibtexCopied": "✓ BibTeX kopiert",
+    "copyShareLink": "Link zum Teilen kopieren",
+    "linkCopied": "✓ Link kopiert",
+    "loadingLabs": "Interaktive Labore werden geladen..."
+  },
+  "eventToLab": {
+    "ramon-llull-1308": "Llulls Volvelle drehen (Tafel I)",
+    "aristotle-prior-analytics": "Syllogismus-Prüfer testen (Tafel III)",
+    "boole-1854": "Boolesche Relaisgatter testen (Tafel III)",
+    "shannon-1937": "Schaltkreis-Labor öffnen (Tafel III)",
+    "turing-1936": "Turingmaschinen-Simulator starten (Tafel IV)",
+    "church-1936": "Berechenbarkeit im Turing-Labor erkunden (Tafel IV)",
+    "mcculloch-pitts-1943": "Neuron 1943 vs. 1958 vergleichen (Tafel II)",
+    "rosenblatt-1958": "Perzeptron von 1958 trainieren (Tafel II)",
+    "minsky-papert-1969": "XOR mit 2-Schicht-Backprop lösen (Tafel VI)",
+    "backprop-1986": "Live-Backprop-MLP trainieren (Tafel VI)",
+    "lecun-cnn-1989": "2D-Faltungslabor erkunden (Tafel VII)",
+    "alexnet-2012": "CNN-Merkmalskarten erkunden (Tafel VII)",
+    "shannon-1948": "Shannon-Entropie messen (Tafel VIII)",
+    "bayes-1763": "Bayes-Aktualisierer starten (Tafel IX)",
+    "gpt3-2020": "Softmax-Temperatur-Sampler testen (Tafel IX)",
+    "transformer-2017": "Self-Attention-Gewichte prüfen (Tafel X)"
+  },
+  "worldMap": {
+    "eyebrow": "Kartografie der Ideen · Gruppierte Markierungen",
+    "headingPrefix": "Globale Verbreitung",
+    "ofConnector": "von",
+    "milestonesSuffix": "Meilensteinen",
+    "playHistory": "Geschichte abspielen",
+    "pause": "Pause",
+    "allLineages": "Alle Entwicklungslinien",
+    "arcsLabel": "Bögen:",
+    "arcModes": {
+      "lineage": "Entwicklungslinie",
+      "chronological": "Chronologisch",
+      "none": "Keine"
+    },
+    "colocatedLabel": "Meilensteine am selben Ort",
+    "uniqueLocations": "einzelne Standorte",
+    "caption": "Nummerierte Markierungen fassen Knotenpunkte am selben Ort zusammen (z. B. MIT, Princeton, San Francisco). Klicken Sie auf eine Markierung, um ihr Dossier einzusehen.",
+    "scrubberAria": "Meilensteine bis zu einem Jahr filtern",
+    "svgAria": "Weltkarte der Meilensteine in der Geschichte der KI",
+    "clickToChoose": "zum Auswählen klicken"
+  },
+  "media": {
+    "kinds": {
+      "portrait": "Porträt",
+      "manuscript": "Manuskript",
+      "machine": "Maschine",
+      "diagram": "Diagramm",
+      "software": "Software",
+      "event": "Historischer Ort",
+      "book": "Publikation",
+      "artifact": "Artefakt"
+    },
+    "zoom": "⤢ Vergrößern",
+    "zoomAria": "Bild im Vollbild betrachten",
+    "prevAria": "Vorheriges Bild",
+    "nextAria": "Nächstes Bild",
+    "source": "Quelle ↗",
+    "closeEsc": "Schließen (ESC)",
+    "prevShort": "‹ Zurück",
+    "nextShort": "Weiter ›",
+    "commons": "Commons ↗"
+  },
+  "yearFormat": {
+    "bce": "v. Chr.",
+    "ce": "n. Chr.",
+    "bcCompact": "v. Chr."
+  },
+  "regions": {
+    "Ionia / Greece": "Ionien / Griechenland",
+    "Gandhāra (South Asia)": "Gandhāra (Südasien)",
+    "China": "China",
+    "Athens, Greece": "Athen, Griechenland",
+    "Aegean / Greece": "Ägäis / Griechenland",
+    "Alexandria, Egypt": "Alexandria, Ägypten",
+    "India": "Indien",
+    "Mesopotamia": "Mesopotamien",
+    "Baghdad (Bayt al-Ḥikma circle)": "Bagdad (Kreis des Bayt al-Ḥikma)",
+    "Baghdad": "Bagdad",
+    "Diyarbakır (Artuqid)": "Diyarbakır (Artuqiden)",
+    "Mallorca, Catalonia": "Mallorca, Katalonien",
+    "Leiden / Paris": "Leiden / Paris",
+    "Rouen / Paris, France": "Rouen / Paris, Frankreich",
+    "London / Paris": "London / Paris",
+    "Leipzig / Hanover": "Leipzig / Hannover",
+    "Vienna / Hanover": "Wien / Hannover",
+    "London, UK": "London, Vereinigtes Königreich",
+    "Lyon, France": "Lyon, Frankreich",
+    "Cork, Ireland": "Cork, Irland",
+    "Jena, Germany": "Jena, Deutschland",
+    "Vienna, Austria": "Wien, Österreich",
+    "Princeton, NJ, USA": "Princeton, NJ, USA",
+    "Cambridge, UK": "Cambridge, Vereinigtes Königreich",
+    "MIT, Cambridge, MA": "MIT, Cambridge, MA",
+    "Chicago, IL, USA": "Chicago, IL, USA",
+    "Bell Labs, NJ, USA": "Bell Labs, NJ, USA",
+    "Montreal, Canada": "Montreal, Kanada",
+    "Manchester, UK": "Manchester, Vereinigtes Königreich",
+    "Hanover, NH, USA": "Hanover, NH, USA",
+    "Pittsburgh / Santa Monica": "Pittsburgh / Santa Monica",
+    "Ithaca / Buffalo, NY": "Ithaca / Buffalo, NY",
+    "Poughkeepsie, NY (IBM)": "Poughkeepsie, NY (IBM)",
+    "Stanford, CA, USA": "Stanford, CA, USA",
+    "Menlo Park, CA (SRI)": "Menlo Park, CA (SRI)",
+    "Berkeley, CA, USA": "Berkeley, CA, USA",
+    "Maynard, MA (DEC)": "Maynard, MA (DEC)",
+    "Pasadena, CA (Caltech)": "Pasadena, CA (Caltech)",
+    "San Diego / Toronto": "San Diego / Toronto",
+    "Bell Labs, Holmdel, NJ": "Bell Labs, Holmdel, NJ",
+    "New York, NY (IBM)": "New York, NY (IBM)",
+    "Munich, Germany": "München, Deutschland",
+    "Princeton / Stanford": "Princeton / Stanford",
+    "Toronto, Canada": "Toronto, Kanada",
+    "Mountain View, CA": "Mountain View, CA",
+    "London, UK (DeepMind)": "London, Vereinigtes Königreich (DeepMind)",
+    "San Francisco / Mountain View": "San Francisco / Mountain View",
+    "San Francisco, CA": "San Francisco, CA",
+    "Stockholm, Sweden": "Stockholm, Schweden",
+    "Hangzhou, China": "Hangzhou, China",
+    "New York, NY (UN)": "New York, NY (UN)",
+    "Stanford, CA (Global)": "Stanford, CA (Global)",
+    "Palo Alto, CA / London, UK": "Palo Alto, CA / London, Vereinigtes Königreich",
+    "Geneva, Switzerland (UN)": "Genf, Schweiz (UN)",
+    "Brussels, Belgium (EU)": "Brüssel, Belgien (EU)",
+    "San Francisco / Cambridge, UK": "San Francisco / Cambridge, Vereinigtes Königreich",
+    "San Francisco, CA / Cambridge, MA": "San Francisco, CA / Cambridge, MA",
+    "Washington, D.C. (Global)": "Washington, D.C. (Global)",
+    "Global (U.S. · China · EU)": "Global (USA · China · EU)"
+  }
 }

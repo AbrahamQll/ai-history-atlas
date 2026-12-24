@@ -1,9 +1,11 @@
 import { useEffect, useState } from 'react';
 import MathFormula from './MathFormula';
+import RichText from './RichText';
 import TuringMachineLab from '../labs/TuringMachineLab';
 import XorBackpropLab from '../labs/XorBackpropLab';
 import ConvolutionLab from '../labs/ConvolutionLab';
 import BayesSoftmaxLab from '../labs/BayesSoftmaxLab';
+import type { AtlasSections } from './constants';
 
 export type LabId =
   | 'llull'
@@ -17,57 +19,13 @@ export type LabId =
   | 'cnn'
   | 'bayes';
 
-const LAB_META: Array<{ id: LabId; plate: string; title: string; year: string }> = [
-  { id: 'llull', plate: 'Plate I', title: 'Llull Volvelle', year: '1308' },
-  { id: 'neuron', plate: 'Plate II', title: '1943 vs. 1958 Neuron', year: '1943 / 1958' },
-  { id: 'logic', plate: 'Plate III', title: 'Syllogism & Relay Gates', year: '350 BCE / 1937' },
-  { id: 'turing', plate: 'Plate IV', title: 'Turing Machine', year: '1936' },
-  { id: 'gradient', plate: 'Plate V', title: 'Gradient Descent', year: '1986' },
-  { id: 'backprop', plate: 'Plate VI', title: 'XOR Backprop MLP', year: '1986' },
-  { id: 'cnn', plate: 'Plate VII', title: '2D Convolution CNN', year: '1989 / 2012' },
-  { id: 'entropy', plate: 'Plate VIII', title: 'Shannon Entropy', year: '1948' },
-  { id: 'bayes', plate: 'Plate IX', title: 'Bayes & Softmax', year: '1763 / 2020s' },
-  { id: 'attention', plate: 'Plate X', title: 'Self-Attention', year: '2017' },
+const LAB_ORDER: LabId[] = [
+  'llull', 'neuron', 'logic', 'turing', 'gradient', 'backprop', 'cnn', 'entropy', 'bayes', 'attention',
 ];
 
-// Plate I — Llull
-const LLULL_A = ['Goodness', 'Greatness', 'Duration', 'Power', 'Wisdom', 'Will'];
-const LLULL_B = ['Difference', 'Concordance', 'Contrariety', 'Beginning', 'Middle', 'End'];
-const LLULL_C = ['God', 'Human', 'Heaven', 'Nature', 'Reason', 'Machine'];
-
-// Plate III — Syllogisms
-const SYLLOGISMS = [
-  {
-    name: 'Barbara (AAA-1)',
-    p1: 'All humans are mortal.',
-    p2: 'Socrates is human.',
-    c: 'Therefore, Socrates is mortal.',
-    valid: true,
-    note: 'Valid deductive form: the middle term (human) distributes cleanly across major and minor premises.',
-  },
-  {
-    name: 'Celarent (EAE-1)',
-    p1: 'No stone is conscious.',
-    p2: 'All flint is stone.',
-    c: 'Therefore, no flint is conscious.',
-    valid: true,
-    note: 'Valid universal negative deduction: structural exclusion holds regardless of subject matter.',
-  },
-  {
-    name: 'Undistributed Middle (Fallacy)',
-    p1: 'All neural nets use math.',
-    p2: 'A pocket calculator uses math.',
-    c: 'Therefore, a calculator is a neural net.',
-    valid: false,
-    note: 'Invalid! Both share a predicate (uses math), which fails to establish subset inclusion.',
-  },
-];
-
-// Plate IV — Loss function
 const lossFn = (x: number) => 0.28 * x * x + 0.45 * Math.sin(2.4 * x) + 0.6;
 const gradFn = (x: number) => 0.56 * x + 0.45 * 2.4 * Math.cos(2.4 * x);
 
-// Plate VI — Multi-language Attention
 const ATT_SAMPLES = {
   en: {
     label: 'English',
@@ -136,9 +94,11 @@ const XOR_DATA = [
 export default function InteractiveLabs({
   initialLab = 'turing',
   onLabChange,
+  copy,
 }: {
   initialLab?: LabId;
   onLabChange?: (lab: LabId) => void;
+  copy: AtlasSections['labs'];
 }) {
   const [plate, setPlate] = useState<LabId>(initialLab);
 
@@ -173,20 +133,18 @@ export default function InteractiveLabs({
   const [swB, setSwB] = useState(1);
   const [gateType, setGateType] = useState<'AND' | 'OR' | 'XOR' | 'NAND'>('AND');
 
-  // Plate IV state — Gradient Descent
+  // Plate V state — Gradient Descent
   const [lr, setLr] = useState(0.28);
   const [trail, setTrail] = useState<number[]>([-2.6]);
   const [autoTrain, setAutoTrain] = useState(false);
 
-  // Plate V state — Entropy
+  // Plate VIII state — Entropy
   const [logits, setLogits] = useState([60, 20, 12, 5, 3]);
-  const entTokens = ['mat', 'chair', 'floor', 'roof', 'keyboard'];
 
-  // Plate VI state — Attention
+  // Plate X state — Attention
   const [attLang, setAttLang] = useState<keyof typeof ATT_SAMPLES>('en');
   const [focusIdx, setFocusIdx] = useState(6);
 
-  // Auto-step gradient descent
   useEffect(() => {
     if (!autoTrain || plate !== 'gradient') return;
     const t = setInterval(() => {
@@ -253,17 +211,25 @@ export default function InteractiveLabs({
     (r) => (w1 * r.x1 + w2 * r.x2 + bias >= 0 ? 1 : 0) === targetVal(r.x1, r.x2)
   ).length;
 
+  const llull = copy.llull;
+  const neuron = copy.neuron;
+  const logic = copy.logic;
+  const grad = copy.gradient;
+  const ent = copy.entropy;
+  const att = copy.attention;
+
   return (
     <div className="space-y-6">
       {/* Lab Picker Strip */}
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
-        {LAB_META.map((p) => {
-          const active = plate === p.id;
+        {LAB_ORDER.map((id) => {
+          const p = copy.plates[id];
+          const active = plate === id;
           return (
             <button
-              key={p.id}
+              key={id}
               type="button"
-              onClick={() => selectPlate(p.id)}
+              onClick={() => selectPlate(id)}
               className="atlas-btn flex flex-col items-start px-3 py-2.5 text-start"
               style={
                 active
@@ -292,10 +258,10 @@ export default function InteractiveLabs({
             <svg viewBox="0 0 320 320" className="w-full max-w-sm">
               <g transform={`rotate(${-r1 * 60} 160 160)`} style={{ transition: 'transform 0.45s cubic-bezier(0.22,1,0.36,1)' }}>
                 <circle cx="160" cy="160" r="146" fill="var(--surface-alt)" stroke="var(--border-strong)" strokeWidth="1.6" />
-                {LLULL_A.map((word, i) => {
+                {llull.ringA.map((word, i) => {
                   const a = (i * 60 - 90) * (Math.PI / 180);
                   return (
-                    <text key={word} x={160 + 118 * Math.cos(a)} y={160 + 118 * Math.sin(a)} textAnchor="middle" dominantBaseline="middle" fill="var(--accent)" fontSize="11.5" fontFamily="var(--font-display)" fontWeight="600">
+                    <text key={word} x={160 + 118 * Math.cos(a)} y={160 + 118 * Math.sin(a)} textAnchor="middle" dominantBaseline="middle" fill="var(--accent)" fontSize="11" fontFamily="var(--font-display)" fontWeight="600">
                       {word}
                     </text>
                   );
@@ -303,7 +269,7 @@ export default function InteractiveLabs({
               </g>
               <g transform={`rotate(${-r2 * 60} 160 160)`} style={{ transition: 'transform 0.45s cubic-bezier(0.22,1,0.36,1)' }}>
                 <circle cx="160" cy="160" r="96" fill="var(--bg)" stroke="var(--border-strong)" strokeWidth="1.2" />
-                {LLULL_B.map((word, i) => {
+                {llull.ringB.map((word, i) => {
                   const a = (i * 60 - 90) * (Math.PI / 180);
                   return (
                     <text key={word} x={160 + 73 * Math.cos(a)} y={160 + 73 * Math.sin(a)} textAnchor="middle" dominantBaseline="middle" fill="var(--accent-2)" fontSize="9.5" fontFamily="var(--font-display)" fontWeight="500">
@@ -314,7 +280,7 @@ export default function InteractiveLabs({
               </g>
               <g transform={`rotate(${-r3 * 60} 160 160)`} style={{ transition: 'transform 0.45s cubic-bezier(0.22,1,0.36,1)' }}>
                 <circle cx="160" cy="160" r="51" fill="var(--surface)" stroke="var(--border-strong)" strokeWidth="1.2" />
-                {LLULL_C.map((word, i) => {
+                {llull.ringC.map((word, i) => {
                   const a = (i * 60 - 90) * (Math.PI / 180);
                   return (
                     <text key={word} x={160 + 31 * Math.cos(a)} y={160 + 31 * Math.sin(a)} textAnchor="middle" dominantBaseline="middle" fill="var(--ink)" fontSize="7.5" fontFamily="var(--font-display)">
@@ -328,18 +294,18 @@ export default function InteractiveLabs({
           </div>
           <div className="flex flex-col justify-center space-y-4">
             <span className="font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent)' }}>
-              Combinatorial Machine Reconstruction &middot; 1308
+              {llull.eyebrow}
             </span>
             <h3 className="font-editorial text-2xl font-semibold sm:text-3xl" style={{ color: 'var(--ink)' }}>
-              Ramon Llull’s <em>Ars Magna</em> Volvelle
+              {llull.titlePrefix} <em>{llull.titleEm}</em> {llull.titleSuffix}
             </h3>
             <p className="text-sm leading-relaxed" style={{ color: 'var(--ink-secondary)' }}>
-              Rotate the concentric parchment rings to align primitive symbolic terms—recreating Europe’s earliest mechanical combinatorial logic wheel that directly inspired Leibniz.
+              {llull.desc}
             </p>
             <div className="flex flex-wrap gap-2">
-              <button type="button" onClick={() => setR1((v) => (v + 1) % 6)} className="atlas-btn px-3 py-1.5 text-xs font-medium" style={{ borderColor: 'var(--accent)', color: 'var(--accent)' }}>Turn Outer</button>
-              <button type="button" onClick={() => setR2((v) => (v + 1) % 6)} className="atlas-btn px-3 py-1.5 text-xs font-medium" style={{ borderColor: 'var(--accent-2)', color: 'var(--accent-2)' }}>Turn Middle</button>
-              <button type="button" onClick={() => setR3((v) => (v + 1) % 6)} className="atlas-btn px-3 py-1.5 text-xs font-medium">Turn Inner</button>
+              <button type="button" onClick={() => setR1((v) => (v + 1) % 6)} className="atlas-btn px-3 py-1.5 text-xs font-medium" style={{ borderColor: 'var(--accent)', color: 'var(--accent)' }}>{llull.turnOuter}</button>
+              <button type="button" onClick={() => setR2((v) => (v + 1) % 6)} className="atlas-btn px-3 py-1.5 text-xs font-medium" style={{ borderColor: 'var(--accent-2)', color: 'var(--accent-2)' }}>{llull.turnMiddle}</button>
+              <button type="button" onClick={() => setR3((v) => (v + 1) % 6)} className="atlas-btn px-3 py-1.5 text-xs font-medium">{llull.turnInner}</button>
               <button
                 type="button"
                 onClick={() => {
@@ -349,38 +315,38 @@ export default function InteractiveLabs({
                 }}
                 className="atlas-btn-primary px-3 py-1.5 text-xs font-medium"
               >
-                Spin All
+                {llull.spinAll}
               </button>
             </div>
             <div className="atlas-card p-4 text-center" style={{ backgroundColor: 'var(--surface-alt)' }}>
               <div className="font-mono-archival text-[10px] uppercase tracking-[0.18em]" style={{ color: 'var(--ink-muted)' }}>
-                Aligned Proposition
+                {llull.alignedLabel}
               </div>
               <div className="font-editorial mt-2 text-2xl font-semibold">
-                <span style={{ color: 'var(--accent)' }}>{LLULL_A[r1]}</span>
+                <span style={{ color: 'var(--accent)' }}>{llull.ringA[r1]}</span>
                 <span style={{ color: 'var(--ink-muted)' }}> &middot; </span>
-                <span style={{ color: 'var(--accent-2)' }}>{LLULL_B[r2]}</span>
+                <span style={{ color: 'var(--accent-2)' }}>{llull.ringB[r2]}</span>
                 <span style={{ color: 'var(--ink-muted)' }}> &middot; </span>
-                <span style={{ color: 'var(--ink)' }}>{LLULL_C[r3]}</span>
+                <span style={{ color: 'var(--ink)' }}>{llull.ringC[r3]}</span>
               </div>
               <div className="mt-1 font-mono-archival text-[10px]" style={{ color: 'var(--ink-muted)' }}>
-                6 &times; 6 &times; 6 = 216 formal combinations
+                {llull.totalCombos}
               </div>
             </div>
           </div>
         </figure>
       )}
 
-      {/* PLATE II: 1943 vs 1958 Neuron + XOR proof */}
+      {/* PLATE II: 1943 vs 1958 Neuron */}
       {plate === 'neuron' && (
         <figure className="atlas-card space-y-6 p-6">
           <div className="flex flex-wrap items-center justify-between gap-3 border-b pb-4" style={{ borderColor: 'var(--border)' }}>
             <div>
               <span className="font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent)' }}>
-                Correcting a Classic Textbook Anachronism
+                {neuron.eyebrow}
               </span>
               <h3 className="font-editorial text-2xl font-semibold" style={{ color: 'var(--ink)' }}>
-                1943 McCulloch–Pitts vs. 1958 Rosenblatt Perceptron
+                {neuron.title}
               </h3>
             </div>
             <div className="flex flex-wrap gap-2">
@@ -390,7 +356,7 @@ export default function InteractiveLabs({
                 className="atlas-btn px-3 py-1.5 text-xs font-medium"
                 style={mode === '1943' ? { backgroundColor: 'var(--accent)', color: 'var(--accent-ink)', borderColor: 'var(--accent)' } : undefined}
               >
-                1943 &middot; Unweighted + Veto
+                {neuron.mode1943}
               </button>
               <button
                 type="button"
@@ -398,20 +364,19 @@ export default function InteractiveLabs({
                 className="atlas-btn px-3 py-1.5 text-xs font-medium"
                 style={mode === '1958' ? { backgroundColor: 'var(--accent-2)', color: '#fff', borderColor: 'var(--accent-2)' } : undefined}
               >
-                1958 &middot; Learnable Weights
+                {neuron.mode1958}
               </button>
             </div>
           </div>
 
           <div className="grid gap-6 lg:grid-cols-2">
-            {/* Controls */}
             <div className="space-y-4">
               <div className="flex flex-wrap gap-2">
                 <button type="button" onClick={() => setX1(x1 ? 0 : 1)} className="atlas-btn px-3 py-1.5 font-mono-archival text-xs font-semibold" style={x1 ? { borderColor: 'var(--accent-3)', backgroundColor: 'var(--accent-3-soft)', color: 'var(--accent-3)' } : undefined}>x₁ = {x1}</button>
                 <button type="button" onClick={() => setX2(x2 ? 0 : 1)} className="atlas-btn px-3 py-1.5 font-mono-archival text-xs font-semibold" style={x2 ? { borderColor: 'var(--accent-3)', backgroundColor: 'var(--accent-3-soft)', color: 'var(--accent-3)' } : undefined}>x₂ = {x2}</button>
                 {mode === '1943' && (
                   <button type="button" onClick={() => setInhib(inhib ? 0 : 1)} className="atlas-btn px-3 py-1.5 font-mono-archival text-xs font-semibold" style={inhib ? { borderColor: 'var(--accent)', backgroundColor: 'var(--accent-soft)', color: 'var(--accent)' } : undefined}>
-                    Inhibitory Veto = {inhib}
+                    {neuron.inhibitoryVeto} = {inhib}
                   </button>
                 )}
               </div>
@@ -419,40 +384,39 @@ export default function InteractiveLabs({
               {mode === '1943' ? (
                 <div className="space-y-3 text-sm">
                   <label className="block text-xs" style={{ color: 'var(--ink-muted)' }}>
-                    Threshold &theta; = <strong>{theta}</strong> (no weights, fixed firing rule!)
+                    {neuron.thresholdLabel} <strong>{theta}</strong> {neuron.thresholdNote}
                     <input type="range" min={1} max={2} step={1} value={theta} onChange={(e) => setTheta(Number(e.target.value))} className="atlas-range mt-1.5 w-full" />
                   </label>
                   <div className="atlas-card p-3" style={{ backgroundColor: 'var(--surface-alt)' }}>
                     <MathFormula display tex="y = \mathbf{1}\!\left[(x_1 + x_2 \ge \theta) \land (\text{inhib} = 0)\right]" />
                   </div>
                   <p className="text-xs leading-relaxed" style={{ color: 'var(--ink-secondary)' }}>
-                    Toggle <strong>Inhibitory Veto = 1</strong>: even with both excitatory inputs firing, a single inhibitory synapse unconditionally blocks output—there is no subtraction against weights.
+                    <RichText text={neuron.rule1943Hint} />
                   </p>
                 </div>
               ) : (
                 <div className="space-y-3 text-xs" style={{ color: 'var(--ink-muted)' }}>
                   <label className="block">w₁ = <strong>{w1.toFixed(2)}</strong><input type="range" min={-2} max={2} step={0.05} value={w1} onChange={(e) => setW1(Number(e.target.value))} className="atlas-range w-full" /></label>
                   <label className="block">w₂ = <strong>{w2.toFixed(2)}</strong><input type="range" min={-2} max={2} step={0.05} value={w2} onChange={(e) => setW2(Number(e.target.value))} className="atlas-range w-full" /></label>
-                  <label className="block">bias b = <strong>{bias.toFixed(2)}</strong><input type="range" min={-2} max={2} step={0.05} value={bias} onChange={(e) => setBias(Number(e.target.value))} className="atlas-range w-full" /></label>
+                  <label className="block">{neuron.biasLabel} <strong>{bias.toFixed(2)}</strong><input type="range" min={-2} max={2} step={0.05} value={bias} onChange={(e) => setBias(Number(e.target.value))} className="atlas-range w-full" /></label>
                   <div className="atlas-card p-3" style={{ backgroundColor: 'var(--surface-alt)' }}>
                     <MathFormula display tex={`z = (${w1.toFixed(2)})(${x1}) + (${w2.toFixed(2)})(${x2}) + (${bias.toFixed(2)}) = ${pScore.toFixed(2)}`} />
                   </div>
                   <div className="flex flex-wrap items-center gap-2 pt-1">
-                    <span className="font-mono-archival uppercase">Train Target:</span>
+                    <span className="font-mono-archival uppercase">{neuron.trainTarget}</span>
                     {(['AND', 'OR', 'XOR'] as const).map((g) => (
                       <button key={g} type="button" onClick={() => setTargetGate(g)} className="atlas-btn px-2 py-1 font-mono-archival" style={targetGate === g ? { borderColor: 'var(--accent-2)', color: 'var(--accent-2)', fontWeight: 700 } : undefined}>
                         {g}
                       </button>
                     ))}
                     <button type="button" onClick={trainOneEpoch} className="atlas-btn-primary ms-auto px-3 py-1 font-medium">
-                      Train 1 Epoch
+                      {neuron.trainOneEpoch}
                     </button>
                   </div>
                 </div>
               )}
             </div>
 
-            {/* Visual Output & Truth Table */}
             <div className="space-y-4">
               <div className="atlas-card flex items-center justify-center gap-6 p-5" style={{ backgroundColor: 'var(--surface-alt)' }}>
                 <svg viewBox="0 0 210 110" className="h-24 w-48 shrink-0">
@@ -474,9 +438,9 @@ export default function InteractiveLabs({
                   <text x="188" y="59" fontSize="11" fill="var(--ink-muted)" fontFamily="var(--font-mono)">y</text>
                 </svg>
                 <div>
-                  <div className="font-mono-archival text-[10px] uppercase tracking-[0.14em]" style={{ color: 'var(--ink-muted)' }}>Neuron Output</div>
+                  <div className="font-mono-archival text-[10px] uppercase tracking-[0.14em]" style={{ color: 'var(--ink-muted)' }}>{neuron.outputLabel}</div>
                   <div className="font-editorial text-xl font-semibold" style={{ color: fires ? 'var(--accent-3)' : 'var(--ink-muted)' }}>
-                    {fires ? 'Fires (1)' : 'Silent (0)'}
+                    {fires ? neuron.fires : neuron.silent}
                   </div>
                 </div>
               </div>
@@ -485,7 +449,7 @@ export default function InteractiveLabs({
                 <div className="overflow-x-auto border" style={{ borderColor: 'var(--border)', borderRadius: 'var(--radius-sm)' }}>
                   <table className="archival-table text-xs">
                     <thead>
-                      <tr><th>x₁</th><th>x₂</th><th>Target ({targetGate})</th><th>Predicted</th><th>Status</th></tr>
+                      <tr><th>x₁</th><th>x₂</th><th>{neuron.colTarget} ({targetGate})</th><th>{neuron.colPredicted}</th><th>{neuron.colStatus}</th></tr>
                     </thead>
                     <tbody>
                       {XOR_DATA.map((r) => {
@@ -495,17 +459,15 @@ export default function InteractiveLabs({
                         return (
                           <tr key={`${r.x1}-${r.x2}`} className="font-mono-archival">
                             <td>{r.x1}</td><td>{r.x2}</td><td>{tgt}</td><td>{pred}</td>
-                            <td style={{ color: ok ? 'var(--accent-3)' : 'var(--accent)', fontWeight: 600 }}>{ok ? 'Match' : 'Error'}</td>
+                            <td style={{ color: ok ? 'var(--accent-3)' : 'var(--accent)', fontWeight: 600 }}>{ok ? neuron.match : neuron.error}</td>
                           </tr>
                         );
                       })}
                     </tbody>
                   </table>
                   <div className="px-3 py-2 text-[11px]" style={{ backgroundColor: 'var(--surface-alt)', color: 'var(--ink-secondary)' }}>
-                    Score: <strong>{correctCount}/4</strong>.{' '}
-                    {targetGate === 'XOR'
-                      ? 'Minsky & Papert (1969) proved a single-layer perceptron can never reach 4/4 on XOR!'
-                      : 'Click "Train 1 Epoch" to watch the perceptron converge linearly.'}
+                    {neuron.scoreLabel} <strong>{correctCount}/4</strong>.{' '}
+                    {targetGate === 'XOR' ? neuron.xorNote : neuron.linearNote}
                   </div>
                 </div>
               )}
@@ -519,13 +481,13 @@ export default function InteractiveLabs({
         <figure className="atlas-card grid gap-6 p-6 md:grid-cols-2">
           <div className="space-y-4">
             <span className="font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent)' }}>
-              Aristotle (c. 350 BCE) &middot; Structural Validity
+              {logic.sylEyebrow}
             </span>
             <h3 className="font-editorial text-2xl font-semibold" style={{ color: 'var(--ink)' }}>
-              Syllogistic Inference Checker
+              {logic.sylTitle}
             </h3>
             <div className="flex flex-wrap gap-1.5">
-              {SYLLOGISMS.map((s, i) => (
+              {logic.syllogisms.map((s, i) => (
                 <button
                   key={s.name}
                   type="button"
@@ -538,24 +500,24 @@ export default function InteractiveLabs({
               ))}
             </div>
             <div className="atlas-card space-y-2 p-4 text-sm" style={{ backgroundColor: 'var(--surface-alt)' }}>
-              <div><strong style={{ color: 'var(--ink-muted)' }}>Premise 1:</strong> {SYLLOGISMS[sylIdx].p1}</div>
-              <div><strong style={{ color: 'var(--ink-muted)' }}>Premise 2:</strong> {SYLLOGISMS[sylIdx].p2}</div>
+              <div><strong style={{ color: 'var(--ink-muted)' }}>{logic.premise1}</strong> {logic.syllogisms[sylIdx].p1}</div>
+              <div><strong style={{ color: 'var(--ink-muted)' }}>{logic.premise2}</strong> {logic.syllogisms[sylIdx].p2}</div>
               <div className="border-t pt-2 font-editorial text-base font-semibold" style={{ borderColor: 'var(--border)', color: 'var(--ink)' }}>
-                {SYLLOGISMS[sylIdx].c}
+                {logic.syllogisms[sylIdx].c}
               </div>
-              <div className="pt-1 font-mono-archival text-xs font-semibold" style={{ color: SYLLOGISMS[sylIdx].valid ? 'var(--accent-3)' : 'var(--accent)' }}>
-                {SYLLOGISMS[sylIdx].valid ? '✓ Structurally Valid' : '✕ Invalid Form'}
+              <div className="pt-1 font-mono-archival text-xs font-semibold" style={{ color: logic.syllogisms[sylIdx].valid ? 'var(--accent-3)' : 'var(--accent)' }}>
+                {logic.syllogisms[sylIdx].valid ? logic.validLabel : logic.invalidLabel}
               </div>
-              <p className="text-xs" style={{ color: 'var(--ink-secondary)' }}>{SYLLOGISMS[sylIdx].note}</p>
+              <p className="text-xs" style={{ color: 'var(--ink-secondary)' }}>{logic.syllogisms[sylIdx].note}</p>
             </div>
           </div>
 
           <div className="space-y-4">
             <span className="font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent-2)' }}>
-              Boole (1854) &rarr; Shannon (1937) &middot; Relays
+              {logic.relayEyebrow}
             </span>
             <h3 className="font-editorial text-2xl font-semibold" style={{ color: 'var(--ink)' }}>
-              Boolean Switching Circuit
+              {logic.relayTitle}
             </h3>
             <div className="flex flex-wrap gap-1.5">
               {(['AND', 'OR', 'XOR', 'NAND'] as const).map((g) => (
@@ -572,14 +534,14 @@ export default function InteractiveLabs({
             </div>
             <div className="flex gap-2">
               <button type="button" onClick={() => setSwA((v) => (v ? 0 : 1))} className="atlas-btn flex-1 py-2 font-mono-archival text-xs font-semibold" style={swA ? { borderColor: 'var(--accent-3)', backgroundColor: 'var(--accent-3-soft)', color: 'var(--accent-3)' } : undefined}>
-                Switch A: {swA ? 'CLOSED (1)' : 'OPEN (0)'}
+                {logic.switchA} {swA ? logic.closed : logic.open}
               </button>
               <button type="button" onClick={() => setSwB((v) => (v ? 0 : 1))} className="atlas-btn flex-1 py-2 font-mono-archival text-xs font-semibold" style={swB ? { borderColor: 'var(--accent-3)', backgroundColor: 'var(--accent-3-soft)', color: 'var(--accent-3)' } : undefined}>
-                Switch B: {swB ? 'CLOSED (1)' : 'OPEN (0)'}
+                {logic.switchB} {swB ? logic.closed : logic.open}
               </button>
             </div>
             <div className="atlas-card flex items-center justify-between p-5" style={{ backgroundColor: 'var(--surface-alt)' }}>
-              <span className="font-mono-archival text-sm" style={{ color: 'var(--ink)' }}>
+              <span className="citation-ltr font-mono-archival text-sm" style={{ color: 'var(--ink)' }}>
                 {swA} {gateType} {swB} =
               </span>
               <span
@@ -591,7 +553,7 @@ export default function InteractiveLabs({
                   color: gateOut ? 'var(--accent-3)' : 'var(--ink-muted)',
                 }}
               >
-                {gateOut ? 'ON (1)' : 'OFF (0)'}
+                {gateOut ? logic.onLabel : logic.offLabel}
               </span>
             </div>
           </div>
@@ -599,18 +561,18 @@ export default function InteractiveLabs({
       )}
 
       {/* PLATE IV: Interactive Turing Machine (1936) */}
-      {plate === 'turing' && <TuringMachineLab />}
+      {plate === 'turing' && <TuringMachineLab copy={copy.turing} />}
 
       {/* PLATE VI: Live XOR Backpropagation MLP (1986) */}
-      {plate === 'backprop' && <XorBackpropLab />}
+      {plate === 'backprop' && <XorBackpropLab copy={copy.backprop} />}
 
       {/* PLATE VII: 2D Convolution & Max-Pooling Lab (1989 / 2012) */}
-      {plate === 'cnn' && <ConvolutionLab />}
+      {plate === 'cnn' && <ConvolutionLab copy={copy.cnn} />}
 
       {/* PLATE IX: Bayes' Theorem & Softmax Temperature Sampler */}
-      {plate === 'bayes' && <BayesSoftmaxLab />}
+      {plate === 'bayes' && <BayesSoftmaxLab copy={copy.bayes} />}
 
-      {/* PLATE IV: Gradient Descent */}
+      {/* PLATE V: Gradient Descent */}
       {plate === 'gradient' && (
         <figure className="atlas-card grid gap-6 p-6 lg:grid-cols-[1.3fr_1fr]">
           <div className="border p-3" style={{ borderColor: 'var(--border)', backgroundColor: 'var(--surface-alt)', borderRadius: 'var(--radius-sm)' }}>
@@ -659,22 +621,22 @@ export default function InteractiveLabs({
           </div>
           <div className="flex flex-col justify-center space-y-4">
             <span className="font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent)' }}>
-              Rumelhart, Hinton &amp; Williams (1986)
+              {grad.eyebrow}
             </span>
             <h3 className="font-editorial text-2xl font-semibold" style={{ color: 'var(--ink)' }}>
-              Gradient Descent Sandbox
+              {grad.title}
             </h3>
             <div className="atlas-card p-3" style={{ backgroundColor: 'var(--surface-alt)' }}>
               <MathFormula display tex="\theta_{t+1} = \theta_t - \eta\, \nabla_\theta L(\theta_t)" />
             </div>
             <label className="block text-xs" style={{ color: 'var(--ink-muted)' }}>
-              Learning rate &eta; = <strong>{lr.toFixed(2)}</strong>
+              {grad.lrLabel} <strong>{lr.toFixed(2)}</strong>
               <input type="range" min={0.05} max={1.35} step={0.05} value={lr} onChange={(e) => setLr(Number(e.target.value))} className="atlas-range mt-1.5 w-full" />
             </label>
             <div className="grid grid-cols-3 gap-2 font-mono-archival text-xs">
-              <div className="atlas-card p-2.5"><span className="block text-[9px] uppercase" style={{ color: 'var(--ink-muted)' }}>Step</span><strong>{trail.length - 1}</strong></div>
+              <div className="atlas-card p-2.5"><span className="block text-[9px] uppercase" style={{ color: 'var(--ink-muted)' }}>{grad.stepLabel}</span><strong>{trail.length - 1}</strong></div>
               <div className="atlas-card p-2.5"><span className="block text-[9px] uppercase" style={{ color: 'var(--ink-muted)' }}>&theta;</span><strong>{currX.toFixed(2)}</strong></div>
-              <div className="atlas-card p-2.5"><span className="block text-[9px] uppercase" style={{ color: 'var(--ink-muted)' }}>Loss</span><strong>{currL.toFixed(2)}</strong></div>
+              <div className="atlas-card p-2.5"><span className="block text-[9px] uppercase" style={{ color: 'var(--ink-muted)' }}>{grad.lossLabel}</span><strong>{currL.toFixed(2)}</strong></div>
             </div>
             <div className="flex flex-wrap gap-2">
               <button
@@ -685,10 +647,10 @@ export default function InteractiveLabs({
                 }}
                 className="atlas-btn px-3 py-1.5 text-xs font-medium"
               >
-                Step +1
+                {grad.stepPlus1}
               </button>
               <button type="button" onClick={() => setAutoTrain((a) => !a)} className="atlas-btn-primary px-3 py-1.5 text-xs font-medium">
-                {autoTrain ? 'Pause' : 'Auto-Train'}
+                {autoTrain ? grad.pause : grad.autoTrain}
               </button>
               <button
                 type="button"
@@ -698,32 +660,32 @@ export default function InteractiveLabs({
                 }}
                 className="atlas-btn px-3 py-1.5 text-xs"
               >
-                Reset
+                {grad.reset}
               </button>
             </div>
             <p className="text-xs" style={{ color: 'var(--ink-muted)' }}>
-              Try &eta; = 0.15 (smooth local minimum), &eta; = 0.45 (escapes bump), or &eta; = 1.15 (chaotic overshoot!).
+              {grad.hint}
             </p>
           </div>
         </figure>
       )}
 
-      {/* PLATE V: Shannon Entropy */}
+      {/* PLATE VIII: Shannon Entropy */}
       {plate === 'entropy' && (
         <figure className="atlas-card grid gap-6 p-6 md:grid-cols-2">
           <div className="space-y-4">
             <span className="font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent)' }}>
-              Claude Shannon (1948) &rarr; LLM Training Loss
+              {ent.eyebrow}
             </span>
             <h3 className="font-editorial text-2xl font-semibold" style={{ color: 'var(--ink)' }}>
-              Entropy &amp; Next-Token Uncertainty
+              {ent.title}
             </h3>
             <p className="text-xs" style={{ color: 'var(--ink-secondary)' }}>
-              Adjust unnormalized weights for the next word completing <em>&ldquo;The cat sat on the ___&rdquo;</em>:
+              {ent.descPrefix} <em>{ent.descPrompt}</em>:
             </p>
             <div className="space-y-2.5">
-              {entTokens.map((tok, i) => (
-                <div key={tok} className="space-y-1">
+              {ent.tokens.map((tok, i) => (
+                <div key={tok + i} className="space-y-1">
                   <div className="flex justify-between font-mono-archival text-xs">
                     <span style={{ color: 'var(--ink)' }}>&ldquo;{tok}&rdquo;</span>
                     <span style={{ color: 'var(--accent-2)' }}>{(probs[i] * 100).toFixed(1)}%</span>
@@ -743,9 +705,9 @@ export default function InteractiveLabs({
               ))}
             </div>
             <div className="flex flex-wrap gap-2">
-              <button type="button" onClick={() => setLogits([98, 1, 1, 0, 0])} className="atlas-btn px-2.5 py-1 text-xs">Confident</button>
-              <button type="button" onClick={() => setLogits([20, 20, 20, 20, 20])} className="atlas-btn px-2.5 py-1 text-xs">Uniform (Max)</button>
-              <button type="button" onClick={() => setLogits([60, 20, 12, 5, 3])} className="atlas-btn px-2.5 py-1 text-xs">Reset</button>
+              <button type="button" onClick={() => setLogits([98, 1, 1, 0, 0])} className="atlas-btn px-2.5 py-1 text-xs">{ent.confident}</button>
+              <button type="button" onClick={() => setLogits([20, 20, 20, 20, 20])} className="atlas-btn px-2.5 py-1 text-xs">{ent.uniformMax}</button>
+              <button type="button" onClick={() => setLogits([60, 20, 12, 5, 3])} className="atlas-btn px-2.5 py-1 text-xs">{ent.reset}</button>
             </div>
           </div>
           <div className="flex flex-col justify-center space-y-4">
@@ -754,13 +716,13 @@ export default function InteractiveLabs({
             </div>
             <div className="atlas-card p-6 text-center" style={{ backgroundColor: 'var(--surface-alt)' }}>
               <div className="font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--ink-muted)' }}>
-                Current Shannon Entropy
+                {ent.currentLabel}
               </div>
               <div className="font-editorial mt-2 text-5xl font-semibold" style={{ color: 'var(--accent)' }}>
-                {entropy.toFixed(2)} <span className="text-xl" style={{ color: 'var(--ink-muted)' }}>bits</span>
+                {entropy.toFixed(2)} <span className="text-xl" style={{ color: 'var(--ink-muted)' }}>{ent.bits}</span>
               </div>
               <div className="mt-2 font-mono-archival text-xs" style={{ color: 'var(--ink-muted)' }}>
-                Max possible: {maxEntropy.toFixed(2)} bits &middot; Certainty: {((1 - entropy / maxEntropy) * 100).toFixed(0)}%
+                {ent.maxPossible} {maxEntropy.toFixed(2)} {ent.bits} &middot; {ent.certainty} {((1 - entropy / maxEntropy) * 100).toFixed(0)}%
               </div>
               <div className="mt-4 h-3 w-full overflow-hidden rounded-full" style={{ backgroundColor: 'var(--border)' }}>
                 <div className="h-full transition-all" style={{ width: `${(entropy / maxEntropy) * 100}%`, backgroundColor: 'var(--accent)' }} />
@@ -770,16 +732,16 @@ export default function InteractiveLabs({
         </figure>
       )}
 
-      {/* PLATE VI: Multi-language Self-Attention */}
+      {/* PLATE X: Multi-language Self-Attention */}
       {plate === 'attention' && (
         <figure className="atlas-card space-y-5 p-6">
           <div className="flex flex-wrap items-center justify-between gap-3 border-b pb-4" style={{ borderColor: 'var(--border)' }}>
             <div>
               <span className="font-mono-archival text-[10px] uppercase tracking-[0.2em]" style={{ color: 'var(--accent)' }}>
-                Vaswani et al. (2017) &middot; Multilingual Tokens
+                {att.eyebrow}
               </span>
               <h3 className="font-editorial text-2xl font-semibold" style={{ color: 'var(--ink)' }}>
-                Simulated Self-Attention Weights
+                {att.title}
               </h3>
             </div>
             <div className="flex flex-wrap gap-1.5">
@@ -834,7 +796,7 @@ export default function InteractiveLabs({
             <MathFormula display tex="\mathrm{Attention}(Q,K,V) = \mathrm{softmax}\!\left(\frac{QK^T}{\sqrt{d_k}}\right)V" />
           </div>
           <p className="text-center text-xs italic" style={{ color: 'var(--ink-muted)' }}>
-            Click any token to inspect how self-attention distributes focus across words (illustrative weights across LTR &amp; RTL scripts).
+            {att.hint}
           </p>
         </figure>
       )}
